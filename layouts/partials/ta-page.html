@@ -1,0 +1,59 @@
+{{- /* Scroll-achtige pagina: boom links, inhoud midden, 'Op deze pagina' rechts. */ -}}
+{{- $p := . -}}
+{{- $t := hugo.Data.ta200_tree -}}
+{{- $slug := $p.Params.slug_ta | default "ta200" -}}
+<div class="ta" data-current="{{ $slug }}" data-ancestors="{{ delimit ($p.Params.ancestors | default slice) " " }}">
+  <aside class="ta__nav" aria-label="Afsprakenstelsel">
+    <div class="ta__navhead">
+      <a href="{{ "afsprakenstelsel/" | relURL }}" class="ta__home">Twiin Afsprakenstelsel</a>
+      <span class="ta__ver" title="Bron: release 2.0.0; werkversie 2.1.0 (concept)">TA200 → 2.1.0</span>
+    </div>
+    <input class="ta__filter" type="search" placeholder="Filter pagina's…" aria-label="Filter de paginaboom">
+    <nav class="ta-tree">{{ partialCached "ta-tree.html" . "ta-tree" }}</nav>
+  </aside>
+
+  <article class="ta__main" data-pagefind-body>
+    <div hidden data-pagefind-ignore><span data-pagefind-filter="type">Documentatie</span><span data-pagefind-meta="type">Documentatie</span></div>
+    <nav class="ta__crumbs" aria-label="Kruimelpad" data-pagefind-ignore="all">
+      <a href="{{ site.Home.RelPermalink }}">Home</a>
+      <span>/</span> <a href="{{ "afsprakenstelsel/" | relURL }}">Twiin Afsprakenstelsel</a>
+      {{ range $p.Params.ancestors }}<span>/</span> <a href="{{ relURL (printf "afsprakenstelsel/%s/" .) }}">{{ index $t.titles . }}</a>{{ end }}
+    </nav>
+    <h1 class="ta__title">{{ $p.Title }}</h1>
+
+    {{ with $p.Params.afspraak }}{{ with index hugo.Data.graph.nodes . }}
+    <div class="ta-panel ta-panel--info" data-pagefind-ignore="all">
+      <strong>Deze pagina is een afspraak in het register:</strong>
+      <a href="{{ relURL (strings.TrimPrefix "/" .url) }}">{{ .uid }} {{ .title }}</a> {{ partial "node-badge.html" .knooppunt }}{{ if .in_la }} <span class="badge badge--paars">Landelijk</span>{{ end }}
+      · bekijk relaties, versie en impact op de kaart.
+    </div>
+    {{ end }}{{ end }}
+    {{ with $p.Params.eisen_aantal }}
+    <div class="ta-panel ta-panel--eisen" data-pagefind-ignore="all">
+      De {{ . }} eis-tabellen op deze pagina zijn vervangen door verwijzingen naar het <a href="{{ "verkenner/?filter=type:Eis" | relURL }}">eisenregister</a>. Elke eis bestaat één keer; wijzigingen werken overal door.
+    </div>
+    {{ end }}
+
+    <div class="prose ta__content">{{ $p.Content }}</div>
+
+    <nav class="ta__pager" aria-label="Vorige en volgende" data-pagefind-ignore="all">
+      {{ with $p.Params.prev }}{{ $pp := cond (eq . "ta200") "afsprakenstelsel/" (printf "afsprakenstelsel/%s/" .) }}<a class="ta__prev" href="{{ relURL $pp }}"><span>Vorige</span>{{ index $t.titles . }}</a>{{ else }}<span></span>{{ end }}
+      {{ with $p.Params.next }}<a class="ta__next" href="{{ relURL (printf "afsprakenstelsel/%s/" .) }}"><span>Volgende</span>{{ index $t.titles . }}</a>{{ end }}
+    </nav>
+    <p class="muted ta__bron" data-pagefind-ignore="all">
+      {{ with $p.Params.bron }}Bron (TA200): <a href="{{ . }}" rel="external">{{ . }}</a> · {{ end }}
+      {{ with $p.OutputFormats.Get "markdown" }}<a href="{{ .RelPermalink }}">Markdown</a> · {{ end }}
+      <a href="{{ "admin/" | relURL }}#/collections/afsprakenstelsel/entries/{{ $p.File.ContentBaseName }}">Bewerken</a> ·
+      <a href="{{ site.Params.repo }}/blob/main/content/{{ $p.File.Path }}" rel="external">Bron in Git</a>
+    </p>
+  </article>
+
+  <aside class="ta__toc" aria-label="Op deze pagina" data-pagefind-ignore="all">
+    {{ if gt (len (findRE "<li" $p.TableOfContents)) 0 }}
+    <div class="ta__tocbox">
+      <p class="ta__tochead">Op deze pagina</p>
+      {{ $p.TableOfContents }}
+    </div>
+    {{ end }}
+  </aside>
+</div>

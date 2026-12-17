@@ -17,8 +17,9 @@ ingang_stelselversie: "2.0.0"
 versie: "1.0"
 beheerder: ["Twiin"]
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-netwerkbeveiliging.md"
+opgenomen_in: ["eisen-netwerkbeveiliging", "pve-netwerkbeveiliging", "z1-5-10-bgz-netwerkbeveiligingseisen"]
 referenties:
-  - { titel: "9.1 | Validatievoorwaarden Twiin Deelnemer", link: "https://afsprakenstelsel.twiin.nl/normatief/ta200/9-1-validatievoorwaarden-twiin-deelnemer.md" }
+  - { titel: "9.1 | Validatievoorwaarden Twiin Deelnemer", link: "/afsprakenstelsel/9-1-validatievoorwaarden-twiin-deelnemer/" }
 relaties:
   - { type: conform, doel: EXT-NEN7510-1, versie: "2024", toelichting: "Controls A.8.15" }
   - { type: conform, doel: EXT-NEN7513, versie: "2024" }
@@ -26,4 +27,3 @@ relaties:
 wijzigingssoort: "redactioneel"
 opvolging: []
 ---
-

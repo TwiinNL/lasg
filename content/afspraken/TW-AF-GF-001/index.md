@@ -18,12 +18,5 @@ relaties:
   - { type: verwijst_naar, doel: TW-AF-TA-001, toelichting: "Twiin kiest voor een versleuteld kanaal en een veilig netwerk." }
 wijzigingssoort: "redactioneel"
 opvolging: []
+tekst: "afsprakenstelsel/10-2-8-generieke-functie-netwerkbeveiliging"
 ---
-
-Hoe groter het risico, hoe zwaarder de beveiligingsmaatregelen moeten zijn; dat volgt onder andere uit de AVG. Dit geldt ook voor het versleutelen van gegevensuitwisseling (NEN 7512:2022). Volgens de norm dient er in het kader van vertrouwelijkheid een gelaagde beveiliging ('defence in depth') toegepast te worden op de gegevensuitwisseling. Hierbij onderkent de norm de volgende beveiligingslagen:
-
-* versleuteld bericht
-* versleuteld kanaal
-* veilig netwerk
-
-Afhankelijk van het risiconiveau van de gegevensuitwisseling dienen één tot drie van deze maatregelen te worden toegepast. Twiin kiest voor de toepassing van een versleuteld kanaal en een veilig netwerk ({{< ref-node "TW-AF-TA-001" >}}).

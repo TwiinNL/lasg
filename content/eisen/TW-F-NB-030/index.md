@@ -17,10 +17,10 @@ ingang_stelselversie: "2.0.0"
 versie: "1.0"
 beheerder: ["Twiin"]
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-netwerkbeveiliging.md"
+opgenomen_in: ["eisen-netwerkbeveiliging", "pve-netwerkbeveiliging", "z1-5-10-bgz-netwerkbeveiligingseisen"]
 relaties:
   - { type: geldt_voor, doel: TW-ZT-BGZC }
 wijzigingssoort: "redactioneel"
 opvolging: []
 ---
-
-Voor Windows-systemen kan dit worden gerealiseerd door het activeren van Windows Credential Guard en het beperken of uitschakelen van cached credentials, voor zover dit van toepassing en technisch mogelijk is. Voor andere besturingssystemen MOETEN gelijkwaardige beveiligingsmaatregelen worden toegepast.
+Voor Windows-systemen kan dit worden gerealiseerd door het activeren van Windows Credential Guard en het beperken of uitschakelen van cached credentials, voor zover dit van toepassing en technisch mogelijk is.Voor andere besturingssystemen MOETEN gelijkwaardige beveiligingsmaatregelen worden toegepast.

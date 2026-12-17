@@ -17,12 +17,12 @@ ingang_stelselversie: "2.0.0"
 versie: "1.0"
 beheerder: ["Twiin"]
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-netwerkbeveiliging.md"
+opgenomen_in: ["eisen-netwerkbeveiliging", "pve-netwerkbeveiliging", "z1-5-10-bgz-netwerkbeveiligingseisen"]
 relaties:
   - { type: geldt_voor, doel: TW-ZT-BGZC }
 wijzigingssoort: "redactioneel"
 opvolging: []
 ---
-
 Het doel is het voorkomen van manipulatie tijdens het opstartproces door aanvallers die persistentie proberen te verkrijgen via firmware-, bootloader- of OS-aanpassingen. Deze mitigatie kan worden geïmplementeerd via o.a. de volgende maatregelen:
 
 * Secure Boot afdwingen;

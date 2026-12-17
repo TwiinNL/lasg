@@ -1,16 +1,123 @@
 ---
 title: "PvE | Netwerkbeveiliging"
-weight: 20
+slug_ta: "pve-netwerkbeveiliging"
+weight: 125
+parent: "10-4-8-netwerk-level-security"
+ancestors: ["10-technische-kern", "10-4-kern-volume-1b-technical-agreements-gf", "10-4-8-netwerk-level-security"]
+prev: "10-4-8-netwerk-level-security"
+next: "10-5-kern-volume-2a-transactions-cp"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-netwerkbeveiliging.md"
-eisen_filter:
-  functie: "Netwerkbeveiliging"
+stelselversie: "2.0.0"
+eisen_aantal: 53
 ---
 De tekst in dit onderdeel bevat afspraken in opmaat naar het [Landelijk afsprakenstelsel voor gezondheidsgegevens](https://www.twiin.nl/landelijk-afsprakenstelsel).
 
-> **PoC.** Deze pagina bevat geen eisentabellen meer. De lijst hieronder wordt bij elke build **uit de index gegenereerd** (`eisen_filter: functie = Netwerkbeveiliging`). Een eis wijzigen, toevoegen of laten vervallen werkt dus vanzelf door. Een dynamische, filterbare variant staat in de [Eisen-verkenner](../../verkenner/?filter=functie:Netwerkbeveiliging).
+Toelichting over de opgenomen attributen is te vinden onder [1.3 \| Schrijfwijze van objecten](/afsprakenstelsel/1-3-schrijfwijze-van-objecten/).
 
-Specifieke eisen kunnen ook inline worden aangehaald, bijvoorbeeld {{< eis-ref "TW-F-NB-043" >}} (mTLS) en {{< eis-ref "TW-F-NB-054" >}} (TLS op het JWKS-endpoint), of als kaart:
+## Generieke functie: Netwerkbeveiliging
+
+{{< eis "TW-F-NB-001" >}}
+
+{{< eis "TW-F-NB-002" >}}
+
+{{< eis "TW-F-NB-003" >}}
+
+{{< eis "TW-F-NB-004" >}}
 
 {{< eis "TW-F-NB-005" >}}
 
-## Generieke functie: Netwerkbeveiliging
+{{< eis "TW-F-NB-006" >}}
+
+{{< eis "TW-F-NB-007" >}}
+
+{{< eis "TW-F-NB-008" >}}
+
+{{< eis "TW-F-NB-009" >}}
+
+{{< eis "TW-F-NB-010" >}}
+
+{{< eis "TW-F-NB-011" >}}
+
+{{< eis "TW-F-NB-012" >}}
+
+{{< eis "TW-F-NB-013" >}}
+
+{{< eis "TW-F-NB-014" >}}
+
+{{< eis "TW-F-NB-015" >}}
+
+{{< eis "TW-F-NB-016" >}}
+
+{{< eis "TW-F-NB-017" >}}
+
+{{< eis "TW-F-NB-018" >}}
+
+{{< eis "TW-F-NB-019" >}}
+
+{{< eis "TW-F-NB-020" >}}
+
+{{< eis "TW-F-NB-021" >}}
+
+{{< eis "TW-F-NB-022" >}}
+
+{{< eis "TW-F-NB-023" >}}
+
+{{< eis "TW-F-NB-024" >}}
+
+{{< eis "TW-F-NB-025" >}}
+
+{{< eis "TW-F-NB-026" >}}
+
+{{< eis "TW-F-NB-027" >}}
+
+{{< eis "TW-F-NB-028" >}}
+
+{{< eis "TW-F-NB-029" >}}
+
+{{< eis "TW-F-NB-030" >}}
+
+{{< eis "TW-F-NB-031" >}}
+
+{{< eis "TW-F-NB-032" >}}
+
+{{< eis "TW-F-NB-033" >}}
+
+{{< eis "TW-F-NB-034" >}}
+
+{{< eis "TW-F-NB-035" >}}
+
+{{< eis "TW-F-NB-036" >}}
+
+{{< eis "TW-F-NB-037" >}}
+
+{{< eis "TW-F-NB-038" >}}
+
+{{< eis "TW-F-NB-039" >}}
+
+{{< eis "TW-F-NB-040" >}}
+
+{{< eis "TW-F-NB-041" >}}
+
+{{< eis "TW-F-NB-042" >}}
+
+{{< eis "TW-F-NB-043" >}}
+
+{{< eis "TW-F-NB-044" >}}
+
+{{< eis "TW-F-NB-045" >}}
+
+{{< eis "TW-F-NB-046" >}}
+
+{{< eis "TW-F-NB-047" >}}
+
+{{< eis "TW-F-NB-048" >}}
+
+{{< eis "TW-F-NB-049" >}}
+
+{{< eis "TW-F-NB-050" >}}
+
+{{< eis "TW-F-NB-051" >}}
+
+{{< eis "TW-F-NB-053" >}}
+
+{{< eis "TW-F-NB-054" >}}

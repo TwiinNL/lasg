@@ -1,0 +1,13 @@
+{{- $s := .slug -}}{{- $t := .t -}}
+{{- $kids := index $t.children $s -}}
+{{- $url := relURL (printf "afsprakenstelsel/%s/" $s) -}}
+<li class="ta-tree__item" data-slug="{{ $s }}" role="treeitem">
+  {{- if $kids }}
+  <details>
+    <summary><a href="{{ $url }}">{{ index $t.titles $s }}</a></summary>
+    <ul class="ta-tree__list">{{ range $kids }}{{ partial "ta-tree-node.html" (dict "slug" . "t" $t "level" 2) }}{{ end }}</ul>
+  </details>
+  {{- else }}
+  <a class="ta-tree__leaf" href="{{ $url }}">{{ index $t.titles $s }}</a>
+  {{- end }}
+</li>

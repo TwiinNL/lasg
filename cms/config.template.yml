@@ -251,6 +251,14 @@ collections:
       - { name: title, label: Titel, widget: string }
       - { name: weight, label: Volgorde, widget: number, required: false }
       - { name: bron, label: Bron (TA200), widget: string, required: false }
+      - { name: slug_ta, label: Pagina-ID, widget: string, required: false, hint: "Uniek; gebruikt in de paginaboom (data/ta200_tree.json)." }
+      - { name: parent, label: Bovenliggende pagina, widget: string, required: false }
+      - { name: ancestors, widget: hidden, required: false }
+      - { name: prev, widget: hidden, required: false }
+      - { name: next, widget: hidden, required: false }
+      - { name: stelselversie, widget: hidden, required: false }
+      - { name: afspraak, label: Afspraak-knooppunt (UID), widget: string, required: false }
+      - { name: eisen_aantal, widget: hidden, required: false }
       - name: eisen_filter
         label: Gegenereerde eisenlijst
         widget: object
@@ -262,4 +270,4 @@ collections:
           - { name: rol, label: Rol, widget: select, required: false, options: {{vocab:eisrol}} }
           - { name: vereiste, label: Vereiste, widget: select, required: false, options: {{vocab:vereiste}} }
           - { name: bundel, label: Eisenbundel (UID), widget: string, required: false }
-      - { name: body, label: Tekst, widget: markdown, hint: "Verwijzen: {{< eis-ref \"TW-F-NB-043\" >}} · kaart: {{< eis \"TW-F-NB-005\" >}} · lijst: {{< eisen bundel=\"TW-EB-NB-TLS\" >}}" }
+      - { name: body, label: Tekst, widget: markdown, hint: "Eis-tabellen niet kopiëren: verwijs naar het register. Verwijzen: {{< eis-ref \"TW-F-NB-043\" >}} · kaart: {{< eis \"TW-F-NB-005\" >}} · lijst: {{< eisen bundel=\"TW-EB-NB-TLS\" >}}" }

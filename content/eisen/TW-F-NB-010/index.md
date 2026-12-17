@@ -17,8 +17,9 @@ ingang_stelselversie: "2.0.0"
 versie: "1.0"
 beheerder: ["Twiin"]
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-netwerkbeveiliging.md"
+opgenomen_in: ["eisen-netwerkbeveiliging", "pve-netwerkbeveiliging", "pve-netwerkbeveiliging-twiin-deelnemer", "z1-5-10-bgz-netwerkbeveiligingseisen"]
 referenties:
-  - { titel: "9.3 | Validatievoorwaarden GTK", link: "https://afsprakenstelsel.twiin.nl/normatief/ta200/9-3-validatievoorwaarden-gtk.md" }
+  - { titel: "9.3 | Validatievoorwaarden GTK", link: "/afsprakenstelsel/9-3-validatievoorwaarden-gtk/" }
 relaties:
   - { type: conform, doel: EXT-NEN7510-1, versie: "2024", toelichting: "Controls A.8.24, A.8.8" }
   - { type: vervangt, doel: TW-F-NB-041, toelichting: "PoC-aanname: 041 (vervallen) is verbreed naar 010 (ook Twiin Deelnemer)." }
@@ -26,4 +27,3 @@ relaties:
 wijzigingssoort: "redactioneel"
 opvolging: []
 ---
-

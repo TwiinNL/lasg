@@ -17,6 +17,7 @@ ingang_stelselversie: "2.0.0"
 versie: "1.0"
 beheerder: ["Twiin"]
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-netwerkbeveiliging.md"
+opgenomen_in: ["eisen-netwerkbeveiliging", "pve-netwerkbeveiliging", "z1-5-10-bgz-netwerkbeveiligingseisen"]
 relaties:
   - { type: verwijst_naar, doel: TW-F-NB-054 }
   - { type: verwijst_naar, doel: TW-AF-TA-001 }
@@ -24,5 +25,4 @@ relaties:
 wijzigingssoort: "redactioneel"
 opvolging: []
 ---
-
-Het betreft de systemen in de rol van token-server en -client, notification-server en -client en resource-server en -client. Voor het JWKS-endpoint geldt dit alleen voor het servercertificaat; een clientcertificaat wordt daar niet gevraagd (zie {{< eis-ref "TW-F-NB-054" >}}).
+Het betreft de systemen in de rol van token-server en -client, notification-server en -client en resource-server en -client. Voor het JWKS-endpoint geldt dit alleen voor het servercertificaat; een clientcertificaat wordt daar niet gevraagd (zie [TW-F-NB-054](/eisen/tw-f-nb-054/)).

@@ -2,7 +2,7 @@
 
 Proof of concept: de **tekst van het afsprakenstelsel**, **eisen als register-kaarten**, **(landelijke) afspraken**, **zorgtoepassingen** en **externe standaarden** in één Hugo-site. Alles hangt aan elkaar met **getypeerde relaties**. Er zijn **impactanalyse**, **zoeken/filteren met Pagefind** en een **visuele editor (Sveltia CMS)**.
 
-> Status: **draft / PoC**. Data is een selectie uit [TA200](https://afsprakenstelsel.twiin.nl/normatief/ta200) (release 2.0.0). Relaties met de toelichting *PoC-aanname* zijn ter demonstratie toegevoegd en **niet vastgesteld**. Vormgeving en elementen komen uit [TwiinNL/register](https://github.com/TwiinNL/register).
+> Status: **draft / PoC**. Inhoud: het **volledige** Twiin Afsprakenstelsel [TA200](https://afsprakenstelsel.twiin.nl/normatief/ta200) (release 2.0.0: 224 pagina's, 50 afbeeldingen, 96 eisen), geïmporteerd met `scripts/import_ta200_site.py`. Relaties met de toelichting *PoC-aanname* zijn ter demonstratie toegevoegd en **niet vastgesteld**. Vormgeving en elementen komen uit [TwiinNL/register](https://github.com/TwiinNL/register).
 
 ## Wat laat de PoC zien?
 
@@ -50,8 +50,8 @@ De regels staan in `data/vocab.yaml` (`relatie`). Daar staan ook alle andere keu
 
 ```
 content/
-  afsprakenstelsel/   tekst (selectie TA200), verwijst naar knooppunten
-  eisen/<UID>/        53 eisen uit PvE Netwerkbeveiliging (gegenereerd met scripts/import_ta200.py)
+  afsprakenstelsel/   alle 224 TA200-pagina's (Scroll-layout: boom | inhoud | op deze pagina)
+  eisen/<UID>/        96 eisen (één kaart per eis; pagina's verwijzen ernaar)
   afspraken/<UID>/    10.2.8, 10.4.8, 10.4.4 als afspraak-knooppunten
   bundels/<UID>/      eisenbundels
   register/<UID>/     landelijke afspraken (TW-LA-*)
@@ -59,7 +59,7 @@ content/
   extern/             normen, RFC's, informatiestandaarden, andere stelsels
 data/vocab.yaml       vocabulaires + relatietypen (één bron)
 scripts/
-  import_ta200.py     TA200-tabellen -> eis-bundles (src/eisen-*.json)
+  import_ta200_site.py  volledige TA200-import (pagina's, boom, afbeeldingen, eisen, rapport)
   lasg_graph.py       bouwt data/graph.json + static/graph.json, signaleringen, faalt bij fouten
   impact.py           impactrapport (PR of één UID)
   opvolging_issues.py opvolgacties -> GitHub-issues
@@ -67,6 +67,23 @@ scripts/
 static/admin/         Sveltia CMS + impact-preview.js
 .github/workflows/    deploy.yml (main -> /, concept -> /concept/), impact.yml
 ```
+
+## TA200 opnieuw importeren
+
+De import leest een export van de Scroll-site (alle `.md`-pagina's, de paginaboom en de afbeeldingen als één JSON) en schrijft:
+
+- `content/afsprakenstelsel/<slug>.md`: alle pagina's (zelfde slugs als op afsprakenstelsel.twiin.nl), boom in `data/ta200_tree.json`
+- `static/images/ta200/`: afbeeldingen
+- `content/eisen/<UID>/`: elke eis één keer. Eis-tabellen in pagina's worden `{{< eis "UID" >}}`-verwijzingen
+- `docs/import-ta200-rapport.md`: verschillen tussen dubbele eisen, dode links in de bron, bijlagen
+
+Interne Scroll-links worden links binnen deze site (ankers mee). Links naar een eis-anker gaan naar de eis-kaart; externe links blijven ongewijzigd.
+
+```bash
+python3 -I scripts/import_ta200_site.py ta200-export.json
+```
+
+De export (`ta200-export.json`, staat in `.gitignore`) is gemaakt in een browser op afsprakenstelsel.twiin.nl: alle `…/normatief/ta200/*.md` ophalen door links te volgen, plus de paginaboom uit de HTML en de afbeeldingen als data-URL. Let op: de import overschrijft `content/afsprakenstelsel/` en `content/eisen/`. Bewerk na de migratie in het CMS en importeer niet opnieuw.
 
 ## Lokaal draaien
 
@@ -96,6 +113,6 @@ python3 -I scripts/impact.py --uid TW-AF-TA-001 --soort brekend
 - **Sveltia CMS**: GitHub-login vereist een OAuth-helper (bv. `sveltia-cms-auth`) of een persoonlijk token. Lokaal kan *Work with Local Repository* (Chromium). Een editorial workflow ontbreekt in Sveltia; daarom de `concept`-branch + PR. Het impactpaneel gebruikt `CMS.registerPreviewTemplate` met `CMS.React` en is **experimenteel**; de fallback is `/impact/?uid=…`. Het veld `doel` is een tekstveld met patroon (een relatiewidget kan maar naar één collectie wijzen).
 - Versies worden als tekst vergeleken (geen semver).
 - Releases (2.0.0 bevroren vs. 2.1.0) via Git-tags en een versiewisselaar zijn nog niet uitgewerkt.
-- Alleen PvE Netwerkbeveiliging is volledig geïmporteerd; de andere hoofdstukken zijn een selectie.
+- Twee bijlagen (PDF en Excel van release 2.0.0) linken nog naar de Scroll-site. 18 links verwezen in de bron al naar niet-bestaande pagina's (zie het importrapport).
 
 Licentie inhoud: CC BY-SA 4.0 (zoals het register). Cytoscape.js (MIT) staat in `static/js/vendor/`.

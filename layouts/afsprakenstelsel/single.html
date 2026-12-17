@@ -1,12 +1,2 @@
-{{ define "main" }}
-<div class="wrap docs">
-  {{ partial "docs-nav.html" . }}
-  <article class="prose docs__body" data-pagefind-body>
-    <div hidden><span data-pagefind-filter="type">Documentatie</span><span data-pagefind-meta="type">Documentatie</span></div>
-    <h1>{{ .Title }}</h1>
-    {{ .Content }}
-    {{ with .Params.eisen_filter }}{{ $lbl := slice }}{{ range $k, $v := . }}{{ $lbl = $lbl | append (printf "%s = %s" $k $v) }}{{ end }}{{ partial "eisen-lijst.html" (merge . (dict "label" (delimit $lbl ", "))) }}{{ end }}
-    <p class="muted bron">{{ with .Params.bron }}Bron (TA200): <a href="{{ . }}" rel="external">{{ . }}</a> · {{ end }}{{ with .OutputFormats.Get "markdown" }}<a href="{{ .RelPermalink }}">Markdown</a> · {{ end }}<a href="{{ "admin/" | relURL }}#/collections/afsprakenstelsel">Bewerken</a></p>
-  </article>
-</div>
-{{ end }}
+{{ define "main" }}{{ partial "ta-page.html" . }}{{ end }}
+{{ define "scripts" }}<script src="{{ "js/ta-tree.js" | relURL }}"></script>{{ end }}

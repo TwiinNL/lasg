@@ -18,6 +18,6 @@ wijzigingssoort: "redactioneel"
 opvolging: []
 ---
 
-De zorgtoepassing bouwt voort op het generieke deel van het Twiin Afsprakenstelsel. Alle eisen
+Zie de [implementatiewijzer BgZ](/afsprakenstelsel/z1-bgz-implementatiewijzer-basisgegevensset-zorg/). De zorgtoepassing bouwt voort op het generieke deel van het Twiin Afsprakenstelsel. Alle eisen
 met `geldt_voor: TW-ZT-BGZC` verschijnen automatisch hieronder; de landelijke afspraken en
 afspraken waarvan de toepassing afhankelijk is, staan bij *Relaties en afhankelijkheden*.

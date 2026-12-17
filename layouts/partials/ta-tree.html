@@ -1,0 +1,5 @@
+{{- /* Volledige paginaboom (gecachet). Open/actief zetten gebeurt client-side (ta-tree.js). */ -}}
+{{- $t := hugo.Data.ta200_tree -}}
+<ul class="ta-tree__list" role="tree">
+  {{ range index $t.children $t.root }}{{ partial "ta-tree-node.html" (dict "slug" . "t" $t "level" 1) }}{{ end }}
+</ul>

@@ -17,6 +17,7 @@ ingang_stelselversie: "2.0.0"
 versie: "1.0"
 beheerder: ["Twiin"]
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-netwerkbeveiliging.md"
+opgenomen_in: ["eisen-netwerkbeveiliging", "pve-netwerkbeveiliging", "z1-5-10-bgz-netwerkbeveiligingseisen"]
 relaties:
   - { type: samenhang_met, doel: TW-F-NB-005 }
   - { type: samenhang_met, doel: TW-F-NB-018 }
@@ -24,4 +25,3 @@ relaties:
 wijzigingssoort: "redactioneel"
 opvolging: []
 ---
-

@@ -17,13 +17,13 @@ ingang_stelselversie: "2.0.0"
 versie: "1.0"
 beheerder: ["Twiin"]
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-netwerkbeveiliging.md"
+opgenomen_in: ["eisen-netwerkbeveiliging", "pve-netwerkbeveiliging", "z1-5-10-bgz-netwerkbeveiligingseisen"]
 relaties:
   - { type: conform, doel: EXT-NEN7510-1, versie: "2024", toelichting: "Controls A.8.19" }
   - { type: geldt_voor, doel: TW-ZT-BGZC }
 wijzigingssoort: "redactioneel"
 opvolging: []
 ---
-
 Regelmatige updates verminderen het aanvalsoppervlak en voorkomen dat aanvallers misbruik maken van bekende beveiligingslekken. Dit geldt voor besturingssystemen, applicaties, stuurprogramma's (drivers) en firmware. Het patchbeleid ZOU ten minste de volgende eisen MOETEN bevatten:
 
 * Security Updates worden maandelijks geïnstalleerd

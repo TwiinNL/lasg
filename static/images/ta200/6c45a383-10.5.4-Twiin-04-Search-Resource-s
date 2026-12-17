@@ -1,0 +1,611 @@
+
+				
+
+
+
+ 
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		
+<!DOCTYPE html>
+<html
+	lang="nl"
+	data-page-template="error"
+	
+ data-page-id="NOT_FOUND"
+		data-color-scheme="light"
+>
+<head>
+	<meta charset="UTF-8">
+	
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+		<meta name="color-scheme" content="light">
+
+		
+		<meta name="site-path" content="/">
+
+					<link rel="x-site-path" href="/">
+	<link rel="x-root-path" href="/">
+
+	<meta name="site-default-language" content="nl">
+		<meta name="site-languages" content="nl">
+	
+
+
+
+	<link rel="icon" href="/__site/bb5fd383-0850-45ba-ba9b-6c46d159e123/twiin-logo-rgb-64px-alpha.ico" type="image/svg+xml">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+		<title>Page not found | Twiin Afsprakenstelsel</title>
+		<meta property="og:title" content="Page not found | Twiin Afsprakenstelsel">
+		<meta property="twitter:title" content="Page not found | Twiin Afsprakenstelsel">
+
+		<link rel="canonical" href="https://afsprakenstelsel.twiin.nl/404.html">
+		<meta property="og:url" content="https://afsprakenstelsel.twiin.nl/404.html">
+
+		<meta name="description" content="NOT_FOUND">
+		<meta property="og:description" content="NOT_FOUND">
+		<meta property="twitter:description" content="NOT_FOUND">
+
+		<meta property="og:image" content="https://afsprakenstelsel.twiin.nl/__site/45bdbe71-e55a-44ff-b507-09a2e90fc112/Twiin-Logo-Landelijk-afsprakenstelsel-RGB.png">
+		<meta property="twitter:image" content="https://afsprakenstelsel.twiin.nl/__site/45bdbe71-e55a-44ff-b507-09a2e90fc112/Twiin-Logo-Landelijk-afsprakenstelsel-RGB.png">
+
+	<meta property="og:type" content="website">
+	<meta property="twitter:card" content="summary_large_image">
+
+
+		<script>
+		(function () {
+			const defaultLanguageMeta = /** @type {string|undefined} */(document.querySelector('meta[name="site-default-language"]')?.content);
+			const availableLanguagesMeta = /** @type {string|undefined} */(document.querySelector('meta[name="site-languages"]')?.content);
+			const fallbackLanguage = defaultLanguageMeta ?? 'en';
+			const supportedLanguagesFromMeta = availableLanguagesMeta?.split(',') ?? [];
+			const supportedLanguages = [...new Set([fallbackLanguage, ...supportedLanguagesFromMeta])].filter(Boolean);
+			const detectedLanguage = new URLSearchParams(self.location.search).get('l') || document.documentElement.lang;
+			const resolvedLanguage = supportedLanguages.includes(detectedLanguage) ? detectedLanguage : fallbackLanguage;
+			document.documentElement.lang = resolvedLanguage;
+			const sheet = new CSSStyleSheet();
+			document.adoptedStyleSheets.push(sheet);
+			// Hide any element with a `data-lang` attribute that does NOT match the detected language
+			sheet.replaceSync('[data-lang]:not([data-lang="' + resolvedLanguage + '"]) { display: none; }');
+		})();
+	</script>
+
+		<script>
+		(function() {
+			/** @typedef {'light'|'dark'} ColorScheme */
+			/** @type {ColorScheme[]} */
+			const availableColorSchemes = document.documentElement.querySelector('meta[name="color-scheme"]').content.split(' ').filter(Boolean);
+			/** @type {ColorScheme|'system'} */
+			const userPreference = localStorage?.getItem('color-scheme-preference') ?? 'system';
+			// Clean-up user preference in case there's nothing to choose from
+			// Fall back to the HTML document's default color theme
+			if (availableColorSchemes.length <= 1 || ![...availableColorSchemes, 'system'].includes(userPreference)) {
+				localStorage?.removeItem('color-scheme-preference');
+				return;
+			}
+			// Override default HTML document with client-side user preference
+			if (userPreference === 'system') {
+				updateThemeAttribute(self.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark')
+			} else {
+				updateThemeAttribute(userPreference)
+			}
+			/** @param {ColorScheme} colorScheme */
+			function updateThemeAttribute(colorScheme) {
+				document.documentElement.setAttribute('data-color-scheme', colorScheme);
+			}
+		})();
+	</script>
+
+	<script data-cfasync="false">
+	(() => {
+		if (!new URLSearchParams(location.search).has('disable-custom-overrides')) {
+			return;
+		}
+
+		new MutationObserver((records) => {
+			for (const { addedNodes } of records) {
+				for (const node of addedNodes) {
+					if (node.nodeType === Node.ELEMENT_NODE && node.hasAttribute('data-custom-overrides')) {
+						node.remove();
+					}
+				}
+			}
+		}).observe(document.documentElement, { childList: true, subtree: true });
+	})();
+</script>
+
+		<script>
+		
+		function sortContentSources(a, b) {
+			let result = a.precedence - b.precedence;
+
+			if (result === 0) {
+				result = a.value.localeCompare(b.value);
+			}
+
+			return result;
+		}
+
+		
+		function applyContentSourceOrderToElements({ parent, children }) {
+			const contentSourceElements = [...children];
+
+			contentSourceElements
+				.sort((a, b) => (
+					sortContentSources(
+						{ value: a.dataset.orderValue, precedence: a.dataset.orderPrecedence },
+						{ value: b.dataset.orderValue, precedence: b.dataset.orderPrecedence }
+					)
+				))
+				.forEach((element) => {
+					delete element.dataset.orderValue;
+					delete element.dataset.orderPrecedence;
+				});
+
+			parent.replaceChildren(...contentSourceElements);
+		}
+	</script>
+
+<script>
+	(() => {
+		if (isInAppHelpEnabled()) {
+			document.documentElement.dataset.inAppHelp = 'true';
+
+			if (isTitleHidden()) {
+				document.documentElement.dataset.hideTitle = 'true';
+			}
+		}
+
+		function isInAppHelpEnabled() {
+			return new URLSearchParams(location.search).get('inAppHelp') === 'true';
+		}
+
+		function isTitleHidden() {
+			return new URLSearchParams(location.search).get('title') === 'false';
+		}
+	})();
+</script>
+
+<link rel="stylesheet" href="/__theme/b_8ca5a7d7-80f3-41c8-bea7-75cce14ad14f/scroll-sites-help-center-theme/63/in-app-help.css"/>
+<script type="module" src="/__theme/b_8ca5a7d7-80f3-41c8-bea7-75cce14ad14f/scroll-sites-help-center-theme/63/in-app-help.js"></script>
+
+	<link rel="stylesheet" href="/__theme/b_8ca5a7d7-80f3-41c8-bea7-75cce14ad14f/scroll-sites-help-center-theme/63/styles.css">
+	<link rel="stylesheet" href="/__theme/b_8ca5a7d7-80f3-41c8-bea7-75cce14ad14f/scroll-sites-help-center-theme/63/fonts.css">
+	<link rel="stylesheet" href="/__theme/b_8ca5a7d7-80f3-41c8-bea7-75cce14ad14f/scroll-sites-help-center-theme/63/search-styles-bundle.css">
+
+	
+
+	<style>
+		@layer overrides {
+			:root {
+				--theme-headline-font: "Roboto";
+				--theme-text-font: "Roboto";
+				--theme-headline-scale: calc(100 / 100);
+				--theme-text-scale: calc(100 / 100);
+			}
+		}
+	</style>
+
+	<style>
+		@layer overrides {
+			:root, :host {
+					--theme-header-logo-size: 42px;
+					--theme-footer-logo-size: 31px;
+			}
+
+			:root[data-color-scheme='light'],
+			:host([data-color-scheme='light']) {
+					--theme-header-text-color: #000c34;
+					--theme-header-background-color: #ffffff;
+					--theme-footer-text-color: #FFFFFF;
+					--theme-footer-background-color: #3e4d5c;
+			}
+
+			:root[data-color-scheme='dark'],
+			:host([data-color-scheme='dark']) {
+					--theme-header-text-color: #FFFFFF;
+					--theme-header-background-color: #0a0b0c;
+					--theme-footer-text-color: #FFFFFF;
+					--theme-footer-background-color: #0a0b0c;
+			}
+		}
+	</style>
+
+	 
+
+
+
+
+
+<script data-site-data="content-sources" type="application/json">
+{
+	"collection": {
+		"members": [
+
+
+	{
+	"name": "Normatief",
+	"id": "0b9bac73-d2df-4e88-8bb1-7a08eb094c59",
+	"key": "Twiin",
+	"path": "/normatief/ta200",
+		"prefix": "/normatief/ta200",
+	"versions": {
+		"available": [
+				{
+					"name": "TA200"
+				},
+				{
+					"name": "TA150"
+				}
+		]
+	},
+	"variants": {
+		"available": [
+		]
+	},
+	"languages": {
+		"available": [
+		]
+	}
+}
+,
+
+
+	{
+	"name": "Uitgefaseerd",
+	"id": "e66f4aee-bb08-48ae-a505-3314752719ce",
+	"key": "Twiin",
+	"path": "/uitgefaseerd/ta141",
+		"prefix": "/uitgefaseerd/ta141",
+	"versions": {
+		"available": [
+				{
+					"name": "TA141"
+				},
+				{
+					"name": "TA140"
+				},
+				{
+					"name": "TA131"
+				},
+				{
+					"name": "TA130"
+				},
+				{
+					"name": "TA121"
+				},
+				{
+					"name": "TA120"
+				}
+		]
+	},
+	"variants": {
+		"available": [
+		]
+	},
+	"languages": {
+		"available": [
+		]
+	}
+}
+
+		]
+	}
+}
+</script>
+
+
+<script data-theme-placeholder="site" type="application/json">
+	{
+		"id": "197471c1-94b4-4cd9-b038-1c3202a501fb",
+		"path": "/",
+		"url": "/",
+		"domain": "afsprakenstelsel.twiin.nl",
+		"aiSearchEnabled": false,
+		"isMcpServerEnabled": false,
+		"visibleToSearchEngines": true,
+		"isProtectionEnabled": false,
+		"isPublished": true,
+		"isAiAssistantEnabled": false
+	}
+</script>
+
+ 
+<script data-config="cookieconsent" type="application/json">
+{
+	"enabled": false,
+	"mode": "opt-in",
+	"heading": "",
+	"description": "",
+	"links": [
+	]
+}
+</script>
+
+	<script type="module" src="/__theme/b_8ca5a7d7-80f3-41c8-bea7-75cce14ad14f/scroll-sites-help-center-theme/63/main.js"></script>
+	<script type="module" src="/__theme/b_8ca5a7d7-80f3-41c8-bea7-75cce14ad14f/scroll-sites-help-center-theme/63/page-tree.js" fetchpriority="high"></script>
+	<script type="module" src="/__theme/b_8ca5a7d7-80f3-41c8-bea7-75cce14ad14f/scroll-sites-help-center-theme/63/search-bundle.js"></script>
+
+						<script type="module">
+	if (self.i18n.exists('page.error.status.404.label')) {
+		document.title = self.i18n.t('page.error.status.404.label');
+	}
+</script>
+
+
+
+<template data-custom-overrides data-type="code-asset">
+	<link rel="stylesheet" href="/__site/e1e54c00-704b-4d75-8a5b-18b71e182e66/code_custom_css_override_asset.css">
+</template>
+
+<template data-custom-overrides data-type="code-asset">
+				<script data-cfasync="false" src="/__site/1d81fe00-69c8-46cb-80a8-9be1cb36d737/code_custom_js_override_asset.js"></script>
+</template>
+
+<script data-cfasync="false">
+	(() => {
+		document.querySelectorAll('template[data-custom-overrides]').forEach(template => {
+			const type = template.getAttribute('data-type');
+
+			if (type === 'code-asset') {
+				const assetElement = template.content.cloneNode(true).firstElementChild;
+				const appendAsset = () => document.head.appendChild(assetElement);
+
+				if (assetElement.tagName === 'SCRIPT') {
+															if (document.readyState === 'complete') {
+						appendAsset();
+					} else {
+												document.addEventListener('DOMContentLoaded', appendAsset, { once: true });
+					}
+				} else {
+					appendAsset();
+				}
+			}
+		});
+	})();
+</script>
+
+
+			
+
+
+
+
+
+
+
+
+
+
+
+
+			</head>
+<body>
+	<a href="#content" class="skip-link">
+		<i18n-message i18nkey="navigation.skip.to.main.label">Skip to main content</i18n-message>
+	</a>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	
+<header data-component="header" class="header">
+
+	<div class="header-site-branding">
+		<i18n-message id="920b8d07262e4e92-2" class="sr-only" i18nkey="header.home.label"></i18n-message>
+
+		<a href="/" aria-labelledby="920b8d07262e4e92-2">
+
+
+
+
+		<img class="header-logo header-logo--dark" src="/__site/45bdbe71-e55a-44ff-b507-09a2e90fc112/Twiin-Logo-Landelijk-afsprakenstelsel-RGB.png" alt="">
+
+		<img class="header-logo header-logo--light" src="/__site/45bdbe71-e55a-44ff-b507-09a2e90fc112/Twiin-Logo-Landelijk-afsprakenstelsel-RGB.png" alt="">
+
+		</a>
+
+	</div>
+	<div class="header-content">
+			<div class="header-links">
+				<ul>
+						<li><a href="https://www.twiin.nl" target="_blank" rel="noopener">Twiin</a></li>
+						<li><a href="https://ontwikkelsupplement.twiin.nl/" target="_blank" rel="noopener">Ontwikkelsupplement</a></li>
+				</ul>
+			</div>
+
+		<div class="header-pickers">
+
+		</div>
+
+
+
+						<button type="button" aria-controls="drawer-920b8d07262e4e92-1" aria-haspopup="dialog" aria-expanded="false" aria-labelledby="drawer-920b8d07262e4e92-1-open-label" class="header-nav-toggle" onclick="self['drawer-920b8d07262e4e92-1'].showModal()">
+	<svg role="img" aria-hidden="true" data-component="icon" class="icon icon-menu ">
+		<use href="/__theme/b_8ca5a7d7-80f3-41c8-bea7-75cce14ad14f/scroll-sites-help-center-theme/63/icons.svg#menu"></use>
+	</svg>
+			<theme-tooltip id="drawer-920b8d07262e4e92-1-open-label">
+				<i18n-message i18nkey="navigation.show.label">Show navigation</i18n-message>
+			</theme-tooltip>
+		</button>
+	</div>
+
+	
+
+
+
+
+
+<dialog id="drawer-920b8d07262e4e92-1" class="drawer">
+	<header data-component="header" class="header">
+
+	<div class="header-site-branding">
+		<i18n-message id="920b8d07262e4e92-3" class="sr-only" i18nkey="header.home.label"></i18n-message>
+
+		<a href="/" aria-labelledby="920b8d07262e4e92-3">
+
+
+
+
+		<img class="header-logo header-logo--dark" src="/__site/45bdbe71-e55a-44ff-b507-09a2e90fc112/Twiin-Logo-Landelijk-afsprakenstelsel-RGB.png" alt="">
+
+		<img class="header-logo header-logo--light" src="/__site/45bdbe71-e55a-44ff-b507-09a2e90fc112/Twiin-Logo-Landelijk-afsprakenstelsel-RGB.png" alt="">
+
+		</a>
+
+	</div>
+
+		<div class="header-content">
+			<button type="button" aria-controls="drawer-920b8d07262e4e92-1" aria-haspopup="dialog" aria-expanded="true" aria-labelledby="drawer-920b8d07262e4e92-1-close-label" autofocus class="drawer-toggle" onclick="self['drawer-920b8d07262e4e92-1'].close()">
+	<svg role="img" aria-hidden="true" data-component="icon" class="icon icon-close ">
+		<use href="/__theme/b_8ca5a7d7-80f3-41c8-bea7-75cce14ad14f/scroll-sites-help-center-theme/63/icons.svg#close"></use>
+	</svg>
+				<theme-tooltip id="drawer-920b8d07262e4e92-1-close-label">
+					<i18n-message i18nkey="action.close.label">Close</i18n-message>
+				</theme-tooltip>
+			</button>
+		</div>
+	</header>
+
+	<div class="drawer-section drawer-search">
+		<search-bar quicksearch></search-bar>
+	</div>
+
+
+	<nav id="drawer-nav" class="drawer-section drawer-nav tree" aria-labelledby="drawer-nav-label">
+		<i18n-message id="drawer-nav-label" class="sr-only" i18nkey="navigation.main.label">Main</i18n-message>
+
+			<theme-page-tree>
+<ul  >
+	
+		<li class="tree-item" data-lang="nl" data-order-value="Normatief" data-order-precedence="20">
+			<div class="tree-item-header">
+				<a id="920b8d07262e4e92-4" href="/normatief/ta200" >Normatief</a>
+			</div>
+
+		</li>
+	
+		<li class="tree-item" data-lang="nl" data-order-value="Uitgefaseerd" data-order-precedence="20">
+			<div class="tree-item-header">
+				<a id="920b8d07262e4e92-5" href="/uitgefaseerd/ta141" >Uitgefaseerd</a>
+			</div>
+
+		</li>
+</ul>
+			</theme-page-tree>
+	</nav>
+
+			<div class="drawer-section drawer-links tree">
+						<ul>
+					<li class="tree-item">
+						<div class="tree-item-header">
+							<a href="https://www.twiin.nl">Twiin</a>
+						</div>
+					</li>
+					<li class="tree-item">
+						<div class="tree-item-header">
+							<a href="https://ontwikkelsupplement.twiin.nl/">Ontwikkelsupplement</a>
+						</div>
+					</li>
+			</ul>
+		</div>
+</dialog>
+
+</header>
+		<main id="content" tabindex="-1" class="not-found-page body">
+		<hgroup>
+			<h1><i18n-message i18nkey="page.error.status.404.label"></i18n-message></h1>
+			<p><i18n-message i18nkey="page.error.heading.label" options='{ "sitename": "Twiin Afsprakenstelsel" }'></i18n-message></p>
+			<p><a href="/"><i18n-message i18nkey="page.error.homepage.label"></i18n-message></a></p>
+		</hgroup>
+		<search-bar variant="large" quicksearch openonfocus></search-bar>
+	</main>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer data-component="footer" class="footer">
+
+
+
+
+
+		<img class="footer-logo footer-logo--dark" src="/__site/5c0d4a49-9eb1-4d25-9524-9f1b69608629/88x31.png" alt="">
+
+		<img class="footer-logo footer-logo--light" src="/__site/5c0d4a49-9eb1-4d25-9524-9f1b69608629/88x31.png" alt="">
+		<ul class="footer-links">
+				<li><a href="https://creativecommons.org/licenses/by-sa/4.0/deed.nl">CC BY-SA</a></li>
+		</ul>
+	<ul class="footer-content">
+		<li><i18n-message i18nkey="footer.copyright.label">Copyright</i18n-message> <current-year></current-year></li>		<li><i18n-message i18nkey="footer.poweredBy.label">Powered by</i18n-message> <a href="https://www.k15t.com/go/scroll-sites-cloud" rel="external nofollow">Scroll&nbsp;Sites</a> & <a href="https://www.atlassian.com/software/confluence" rel="external nofollow">Atlassian&nbsp;Confluence</a></li>
+	</ul>
+
+</footer>
+
+
+	</body>
+</html>

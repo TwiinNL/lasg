@@ -33,7 +33,13 @@
     </dl>
   </section>
 
-  {{ if .Content }}<section class="kaart__block kaart__body"><h2>Omschrijving</h2>{{ .Content }}</section>{{ end }}
+  {{ with .Params.tekst }}{{ with site.GetPage . }}
+  <section class="kaart__block kaart__body">
+    <h2>Tekst <span class="muted">(uit het afsprakenstelsel: <a href="{{ .RelPermalink }}">{{ .Title }}</a>)</span></h2>
+    {{ .Content }}
+  </section>
+  {{ end }}{{ end }}
+  {{ if .Content }}<section class="kaart__block kaart__body">{{ if not .Params.tekst }}<h2>Omschrijving</h2>{{ end }}{{ .Content }}</section>{{ end }}
 
   {{ if eq $k "Eisenbundel" }}
   <section class="kaart__block"><h2>Eisen in deze bundel</h2>{{ partial "eisen-lijst.html" (dict "bundel" .Params.uid) }}</section>

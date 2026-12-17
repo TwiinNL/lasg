@@ -17,6 +17,7 @@ ingang_stelselversie: "2.0.0"
 versie: "1.0"
 beheerder: ["Twiin"]
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-netwerkbeveiliging.md"
+opgenomen_in: ["pve-netwerkbeveiliging", "pve-netwerkbeveiliging-twiin-deelnemer", "z1-5-10-bgz-netwerkbeveiligingseisen"]
 relaties:
   - { type: conform, doel: EXT-NEN7510-1, versie: "2024", toelichting: "Controls A.5.30" }
   - { type: vervangt, doel: TW-F-NB-004, toelichting: "PoC-aanname: de exitstrategie (004, vervallen) is opgenomen in de toelichting van 002." }
@@ -24,7 +25,6 @@ relaties:
 wijzigingssoort: "redactioneel"
 opvolging: []
 ---
-
 De Twiin Deelnemer ZOU een exitstrategie MOETEN opstellen om over te stappen naar een andere GTK Leverancier waarbij rekening gehouden is met:
 
 * Een opzegtermijn die voldoende is om te migreren

@@ -17,6 +17,7 @@ ingang_stelselversie: "2.0.0"
 versie: "1.0"
 beheerder: ["Twiin"]
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-netwerkbeveiliging.md"
+opgenomen_in: ["eisen-netwerkbeveiliging", "pve-netwerkbeveiliging", "z1-5-10-bgz-netwerkbeveiligingseisen"]
 relaties:
   - { type: vereist, doel: TW-F-NB-042 }
   - { type: vereist, doel: TW-F-NB-044 }
@@ -24,5 +25,4 @@ relaties:
 wijzigingssoort: "redactioneel"
 opvolging: []
 ---
-
-Het servercertificaat voldoet aan {{< eis-ref "TW-F-NB-042" >}} en de TLS-configuratie aan {{< eis-ref "TW-F-NB-044" >}}. De JWKS bevat alleen publieke sleutels, dus authenticatie van de client is niet nodig. Authenticatie van de server wel: wie de sleutelset kan vervalsen, kan tokens vervalsen.
+Het servercertificaat voldoet aan [TW-F-NB-042](/eisen/tw-f-nb-042/) en de TLS-configuratie aan [TW-F-NB-044](/eisen/tw-f-nb-044/). De JWKS bevat alleen publieke sleutels, dus authenticatie van de client is niet nodig. Authenticatie van de server wel: wie de sleutelset kan vervalsen, kan tokens vervalsen.

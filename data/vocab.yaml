@@ -127,6 +127,8 @@ vereiste:
     "MOET":        { label: "MOET",        kleur: "rood" }
     "ZOU MOETEN":  { label: "ZOU MOETEN",  kleur: "oranje" }
     "MAG":         { label: "MAG",         kleur: "blauw" }
+    "ZOU NIET MOETEN": { label: "ZOU NIET MOETEN", kleur: "oranje" }
+    "MAG NIET":    { label: "MAG NIET",    kleur: "rood" }
 
 eisrol:
   label: "Rol"
@@ -136,17 +138,24 @@ eisrol:
     "GTK":               { label: "GTK" }
     "GTK Leverancier":   { label: "GTK Leverancier" }
     "GTK Beheerder":     { label: "GTK Beheerder" }
+    "EPD Ontvanger":     { label: "EPD Ontvanger" }
+    "EPD Verzender":     { label: "EPD Verzender" }
 
 actor:
   label: "Actor"
   terms:
     "GTK Verzender": { label: "GTK Verzender" }
     "GTK Ontvanger": { label: "GTK Ontvanger" }
+    "EPD Verzender": { label: "EPD Verzender" }
+    "EPD Ontvanger": { label: "EPD Ontvanger" }
 
 toetsingscategorie:
   label: "Toetsingscategorie"
   terms:
     "Via Twiin": { label: "Via Twiin", kleur: "blauw" }
+    "Via Nictiz":    { label: "Via Nictiz",    kleur: "blauw" }
+    "Via programma": { label: "Via programma", kleur: "blauw" }
+    "Via (kwaliteits)richtlijn": { label: "Via (kwaliteits)richtlijn", kleur: "blauw" }
     "Geen":      { label: "Geen",      kleur: "grijs" }
 
 toetsingsvorm:
@@ -155,6 +164,7 @@ toetsingsvorm:
     "Externe verklaring": { label: "Externe verklaring" }
     "Zelfverklaring":     { label: "Zelfverklaring" }
     "Technisch":          { label: "Technisch" }
+    "(Keten)test":        { label: "(Keten)test" }
 
 niveau:
   label: "Niveau"

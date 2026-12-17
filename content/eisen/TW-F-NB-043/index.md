@@ -17,6 +17,7 @@ ingang_stelselversie: "2.0.0"
 versie: "1.0"
 beheerder: ["Twiin"]
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-netwerkbeveiliging.md"
+opgenomen_in: ["eisen-netwerkbeveiliging", "pve-netwerkbeveiliging", "z1-5-10-bgz-netwerkbeveiligingseisen"]
 relaties:
   - { type: verwijst_naar, doel: TW-F-NB-054 }
   - { type: conform, doel: EXT-RFC8705 }
@@ -25,5 +26,4 @@ relaties:
 wijzigingssoort: "redactioneel"
 opvolging: []
 ---
-
-Dit omvat in ieder geval het token-endpoint, het notification-endpoint en het resource-endpoint. Voor het JWKS-endpoint geldt {{< eis-ref "TW-F-NB-054" >}}.
+Dit omvat in ieder geval het token-endpoint, het notification-endpoint en het resource-endpoint. Voor het JWKS-endpoint geldt [TW-F-NB-054](/eisen/tw-f-nb-054/).

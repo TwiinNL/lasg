@@ -6,6 +6,7 @@
   {{ with $p.Params.status }}<span data-pagefind-filter="status">{{ . }}</span><span data-pagefind-meta="status">{{ . }}</span>{{ end }}
   {{ with $p.Params.vereiste }}<span data-pagefind-filter="vereiste">{{ . }}</span><span data-pagefind-meta="vereiste">{{ . }}</span>{{ end }}
   {{ range $p.Params.functie }}<span data-pagefind-filter="functie">{{ . }}</span>{{ end }}
+  {{ range $p.Params.patroon }}<span data-pagefind-filter="patroon">{{ . }}</span>{{ end }}
   {{ range $p.Params.rol }}<span data-pagefind-filter="rol">{{ . }}</span>{{ end }}
   {{ range $p.Params.actor }}<span data-pagefind-filter="actor">{{ . }}</span>{{ end }}
   {{ with $p.Params.toetsingscategorie }}<span data-pagefind-filter="toetsingscategorie">{{ . }}</span>{{ end }}

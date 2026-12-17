@@ -17,13 +17,13 @@ ingang_stelselversie: "2.0.0"
 versie: "1.0"
 beheerder: ["Twiin"]
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-netwerkbeveiliging.md"
+opgenomen_in: ["eisen-netwerkbeveiliging", "pve-netwerkbeveiliging", "z1-5-10-bgz-netwerkbeveiligingseisen"]
 relaties:
   - { type: conform, doel: EXT-NEN7510-1, versie: "2024", toelichting: "Controls A.8.3" }
   - { type: geldt_voor, doel: TW-ZT-BGZC }
 wijzigingssoort: "redactioneel"
 opvolging: []
 ---
-
 * Windows: User Account Control (UAC) activeren, reguliere gebruikers geen lokale administratorrechten geven en afzonderlijke beheerdersaccounts gebruiken.
 
 * Linux: Direct gebruik van het root-account beperken, beheertaken via sudo uitvoeren en reguliere gebruikers geen rootrechten geven.
