@@ -1,7 +1,7 @@
 ---
 title: "8.3.1 | Incidentmelding"
 slug_ta: "8-3-1-incidentmelding"
-weight: 81
+weight: 89
 parent: "8-3-ketenregie"
 ancestors: ["8-diensten", "8-3-ketenregie"]
 prev: "8-3-ketenregie"

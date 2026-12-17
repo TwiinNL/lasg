@@ -1,7 +1,7 @@
 ---
 title: "Z1.3.3 | Twiin-03 | Get BgZ workflow Task"
 slug_ta: "z1-3-3-twiin-03-get-bgz-workflow-task"
-weight: 186
+weight: 200
 parent: "z1-3-bgz-volume-2-transactions"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-3-bgz-volume-2-transactions"]
 prev: "z1-3-2-twiin-02-cancel-bgz-notification-task"
@@ -9,16 +9,20 @@ next: "z1-3-4-twiin-04-search-bgz-resource-s"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z1-3-3-twiin-03-get-bgz-workflow-task.md"
 stelselversie: "2.0.0"
 ---
-This page is the same as the generic [10.5.3 \| Twiin-03 \| Get Workflow Task](/afsprakenstelsel/10-5-3-twiin-03-get-workflow-task/)
+> [!NOTE]
+>
+> This page is the same as the generic [10.5.3 \| Twiin-03 \| Get Workflow Task](/afsprakenstelsel/10-5-3-twiin-03-get-workflow-task/)
 
 This section describes the transaction of the retrieval of the Workflow Task.
-If a workflow Task is used, its definitionReference shall be populated and shall reference a valid ActivityDefinition resource.
 
-This reference is used to provide additional context on the expected action and may be used for routing and processing purposes.
-
-The referenced ActivityDefinition may be retrieved by the requesting system using transaction [Twiin-08](/afsprakenstelsel/10-5-11-twiin-08-get-activitydefinition-plandefinition/).
-
-The retrieval of the ActivityDefinition is based on the reference provided in the definitionReference element. The requesting system may resolve this reference and perform a FHIR read interaction as specified in [Twiin-08](/afsprakenstelsel/10-5-11-twiin-08-get-activitydefinition-plandefinition/).
+> [!INFO]
+> If a workflow Task is used, its definitionReference shall be populated and shall reference a valid ActivityDefinition resource.
+>
+> This reference is used to provide additional context on the expected action and may be used for routing and processing purposes.
+>
+> The referenced ActivityDefinition may be retrieved by the requesting system using transaction [Twiin-08](/afsprakenstelsel/10-5-11-twiin-08-get-activitydefinition-plandefinition/).
+>
+> The retrieval of the ActivityDefinition is based on the reference provided in the definitionReference element. The requesting system may resolve this reference and perform a FHIR read interaction as specified in [Twiin-08](/afsprakenstelsel/10-5-11-twiin-08-get-activitydefinition-plandefinition/).
 
 ## Scope
 

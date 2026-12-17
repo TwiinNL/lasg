@@ -1,7 +1,7 @@
 ---
 title: "7.3 | Toepasselijke normen"
 slug_ta: "7-3-toepasselijke-normen"
-weight: 69
+weight: 77
 parent: "7-juridische-context"
 ancestors: ["7-juridische-context"]
 prev: "7-2-toelichting-verwerkingsverantwoordelijkheid"

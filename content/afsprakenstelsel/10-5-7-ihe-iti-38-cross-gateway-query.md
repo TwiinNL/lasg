@@ -1,24 +1,27 @@
 ---
 title: "10.5.7 | IHE ITI-38 | Cross Gateway Query"
 slug_ta: "10-5-7-ihe-iti-38-cross-gateway-query"
-weight: 133
+weight: 141
 parent: "10-5-kern-volume-2a-transactions-cp"
 ancestors: ["10-technische-kern", "10-5-kern-volume-2a-transactions-cp"]
 prev: "10-5-6-twiin-06-wado-ws"
-next: "10-5-8-ihe-iti-39-cross-gateway-retrieve"
+next: "ihe-iti-38-examples"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/10-5-7-ihe-iti-38-cross-gateway-query.md"
 stelselversie: "2.0.0"
 ---
 ## Scope
 
 This transaction is used by the Requesting GTK to retrieve metadata. The Requesting GTK sends this request to all Responding GTK's where information is available. Prior to this transaction the Requesting GTK first needs to retrieve information about where metadata can be retrieved. This is needed to prevent excessive usage of the transaction to GTK's where no information is available.
-The Mitz open question specifications can be found on their website: [Bijlage \| Architectuurdocumenten](https://vzvz.atlassian.net/wiki/spaces/MA11/pages/828314367/Bijlage+Architectuurdocumenten)
+
+> [!NOTE]
+> The Mitz open question specifications can be found on their website: [Bijlage \| Architectuurdocumenten](https://vzvz.atlassian.net/wiki/spaces/MA11/pages/828314367/Bijlage+Architectuurdocumenten)
 
 ## Use Case Roles
 
 ![10.5.7 IHE ITI-38 Cross Gateway Query.bmp](/images/ta200/13b0ea7e-10.5.7-IHE-ITI-38-Cross-Gateway-Query.bmp)
 
-This transaction uses SOAP v1.2 and Synchronous Web Services.
+> [!INFO]
+> This transaction uses SOAP v1.2 and Synchronous Web Services.
 
 ## Referenced standards
 
@@ -33,7 +36,8 @@ Implementers of this transaction shall comply with all requirements described in
 
 ### Cross Gateway Query
 
-For more technical specification, see the original document: <https://profiles.ihe.net/ITI/TF/Volume2/ITI-38.html>
+> [!NOTE]
+> For more technical specification, see the original document: <https://profiles.ihe.net/ITI/TF/Volume2/ITI-38.html>
 
 The ITI-38 transaction supports the optional $**targetCommunityIdList** parameter allowing an Initiating Gateway actor to request a response from one or more "home communities" that are served by the Responding Gateway actor. The follow behavior is expected
 

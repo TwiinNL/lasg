@@ -1,7 +1,7 @@
 ---
 title: "10.3.1.1 Notified Pull - Data interactions"
 slug_ta: "10-3-1-1-notified-pull-data-interactions"
-weight: 108
+weight: 116
 parent: "10-3-1-tta-fhir-notified-pull"
 ancestors: ["10-technische-kern", "10-3-kern-volume-1a-twiin-technical-agreements-cp", "10-3-1-tta-fhir-notified-pull"]
 prev: "10-3-1-tta-fhir-notified-pull"

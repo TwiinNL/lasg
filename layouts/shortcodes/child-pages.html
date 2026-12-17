@@ -1,0 +1,8 @@
+{{- /* {{< child-pages >}} : onderliggende pagina's (zoals de Scroll-macro), uit data/ta200_tree.json */ -}}
+{{- $t := hugo.Data.ta200_tree -}}
+{{- $s := .Page.Params.slug_ta | default "ta200" -}}
+{{- with index $t.children $s -}}
+<ul class="child-pages">
+  {{ range . }}<li><a href="{{ relURL (printf "afsprakenstelsel/%s/" .) }}">{{ index $t.titles . }}</a></li>{{ end }}
+</ul>
+{{- end -}}

@@ -1,7 +1,7 @@
 ---
 title: "10.2.3 | Generieke functie - Toestemming"
 slug_ta: "10-2-3-generieke-functie-toestemming"
-weight: 100
+weight: 108
 parent: "10-2-kern-volume-0b-generieke-functies"
 ancestors: ["10-technische-kern", "10-2-kern-volume-0b-generieke-functies"]
 prev: "10-2-2-generieke-functie-autorisatie"

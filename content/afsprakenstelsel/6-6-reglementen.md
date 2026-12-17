@@ -1,7 +1,7 @@
 ---
 title: "6.6 | Reglementen"
 slug_ta: "6-6-reglementen"
-weight: 62
+weight: 70
 parent: "6-governance"
 ancestors: ["6-governance"]
 prev: "6-5-releasebeleid"

@@ -1,7 +1,7 @@
 ---
 title: "8.5 | Handhaving"
 slug_ta: "8-5-handhaving"
-weight: 86
+weight: 94
 parent: "8-diensten"
 ancestors: ["8-diensten"]
 prev: "8-4-risicoanalyse"

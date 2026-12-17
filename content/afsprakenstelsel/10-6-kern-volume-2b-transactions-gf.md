@@ -1,10 +1,10 @@
 ---
 title: "10.6 | Kern Volume 2b - Transactions - GF"
 slug_ta: "10-6-kern-volume-2b-transactions-gf"
-weight: 139
+weight: 151
 parent: "10-technische-kern"
 ancestors: ["10-technische-kern"]
-prev: "10-5-12-ihe-iti-40-provide-x-user-assertion"
+prev: "ihe-iti-40-examples"
 next: "10-6-1-identification-and-authentication"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/10-6-kern-volume-2b-transactions-gf.md"
 stelselversie: "2.0.0"

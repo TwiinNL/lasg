@@ -1,7 +1,7 @@
 ---
 title: "Z1.4.2 | BgZ: FHIR Workflow Task implementation"
 slug_ta: "z1-4-2-bgz-fhir-workflow-task-implementation"
-weight: 192
+weight: 206
 parent: "z1-4-bgz-volume-3-content"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-4-bgz-volume-3-content"]
 prev: "z1-4-1-bgz-fhir-task-reference-codes"

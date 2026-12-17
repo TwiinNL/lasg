@@ -1,7 +1,7 @@
 ---
 title: "10.4.5 | TTA - Addressing"
 slug_ta: "10-4-5-tta-addressing"
-weight: 119
+weight: 127
 parent: "10-4-kern-volume-1b-technical-agreements-gf"
 ancestors: ["10-technische-kern", "10-4-kern-volume-1b-technical-agreements-gf"]
 prev: "pve-logging"

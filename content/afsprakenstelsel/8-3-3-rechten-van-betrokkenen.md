@@ -1,7 +1,7 @@
 ---
 title: "8.3.3 | Rechten van betrokkenen"
 slug_ta: "8-3-3-rechten-van-betrokkenen"
-weight: 83
+weight: 91
 parent: "8-3-ketenregie"
 ancestors: ["8-diensten", "8-3-ketenregie"]
 prev: "8-3-2-gepland-onderhoud"

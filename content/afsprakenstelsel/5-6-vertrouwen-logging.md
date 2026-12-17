@@ -1,7 +1,7 @@
 ---
 title: "5.6 | Vertrouwen: Logging"
 slug_ta: "5-6-vertrouwen-logging"
-weight: 54
+weight: 62
 parent: "5-vertrouwensmodel"
 ancestors: ["5-vertrouwensmodel"]
 prev: "5-5-vertrouwen-patienttoestemming"

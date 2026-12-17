@@ -1,7 +1,7 @@
 ---
 title: "9 | Voorwaarden"
 slug_ta: "9-voorwaarden"
-weight: 87
+weight: 95
 parent: "ta200"
 ancestors: []
 prev: "8-5-handhaving"
@@ -16,3 +16,5 @@ De voorwaarden volgen uit het vertrouwensmodel, de diensten en de governance, to
 * [9.1 \| Validatievoorwaarden Twiin Deelnemer](/afsprakenstelsel/9-1-validatievoorwaarden-twiin-deelnemer/)
 * [9.2 \| Voorwaarden Twiin Dienstverlener](/afsprakenstelsel/9-2-voorwaarden-twiin-dienstverlener/)
 * [9.3 \| Validatievoorwaarden GTK](/afsprakenstelsel/9-3-validatievoorwaarden-gtk/)
+
+{{< child-pages >}}

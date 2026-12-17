@@ -1,7 +1,7 @@
 ---
 title: "PvE | Notified Pull"
 slug_ta: "pve-notified-pull"
-weight: 109
+weight: 117
 parent: "10-3-1-tta-fhir-notified-pull"
 ancestors: ["10-technische-kern", "10-3-kern-volume-1a-twiin-technical-agreements-cp", "10-3-1-tta-fhir-notified-pull"]
 prev: "10-3-1-1-notified-pull-data-interactions"

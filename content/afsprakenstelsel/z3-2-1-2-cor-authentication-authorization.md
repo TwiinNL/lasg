@@ -1,7 +1,7 @@
 ---
 title: "Z3.2.1.2 | Cor: Authentication & Authorization"
 slug_ta: "z3-2-1-2-cor-authentication-authorization"
-weight: 213
+weight: 227
 parent: "z3-2-1-cor-tta-exchanging-correspondence-fhir-noti"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z3-cor-implementatiewijzer-correspondentie", "z3-2-cor-volume-1-twiin-technical-agreement", "z3-2-1-cor-tta-exchanging-correspondence-fhir-noti"]
 prev: "z3-2-1-1-cor-data-interactions"
@@ -9,8 +9,13 @@ next: "z3-2-2-cor-correspondence-implementation"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-2-1-2-cor-authentication-authorization.md"
 stelselversie: "2.0.0"
 ---
-Original page can be found at: [10.4.2 \| TTA FHIR - Authorization](/afsprakenstelsel/10-4-2-tta-fhir-authorization/)
-Attention! The specifications and requirements in this chapter are still a specific implementation for the Notified Pull communication pattern and have not yet been generalized to work for other communication patterns.
+> [!NOTE]
+>
+> Original page can be found at: [10.4.2 \| TTA FHIR - Authorization](/afsprakenstelsel/10-4-2-tta-fhir-authorization/)
+>
+
+> [!INFO]
+> Attention! The specifications and requirements in this chapter are still a specific implementation for the Notified Pull communication pattern and have not yet been generalized to work for other communication patterns.
 
 ## Resource server authorization: OAuth 2.0
 

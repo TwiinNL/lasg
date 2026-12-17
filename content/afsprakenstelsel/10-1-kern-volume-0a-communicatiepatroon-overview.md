@@ -1,7 +1,7 @@
 ---
 title: "10.1 | Kern Volume 0a - Communicatiepatroon Overview"
 slug_ta: "10-1-kern-volume-0a-communicatiepatroon-overview"
-weight: 92
+weight: 100
 parent: "10-technische-kern"
 ancestors: ["10-technische-kern"]
 prev: "10-technische-kern"
@@ -23,3 +23,5 @@ In de zorgtoepassingen wordt bepaald hoe een functionele use case het beste inge
 
 Een communicatiepatroon kan daarnaast verschillende technische uitwerkingen hebben namelijk SOAP (IHE XDS) gebaseerd of RESTful (HL7 FHIR) gebaseerd. In volume 1 worden wordt de technische uitwerking van de communicatiepatronen gedaan en eventuele technische varianten daarin.
 ![PushPull.png](/images/ta200/07b9c368-PushPull.png)
+
+{{< child-pages >}}

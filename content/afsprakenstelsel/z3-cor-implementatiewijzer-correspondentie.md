@@ -1,7 +1,7 @@
 ---
 title: "Z3 | Cor: Implementatiewijzer Correspondentie"
 slug_ta: "z3-cor-implementatiewijzer-correspondentie"
-weight: 207
+weight: 221
 parent: "twiin-implementatiewijzer-zorgtoepassingen"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen"]
 prev: "z2-bb-implementatiewijzer-beeldbeschikbaarheid"

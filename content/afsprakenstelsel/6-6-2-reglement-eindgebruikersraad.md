@@ -1,7 +1,7 @@
 ---
 title: "6.6.2 | Reglement Eindgebruikersraad"
 slug_ta: "6-6-2-reglement-eindgebruikersraad"
-weight: 64
+weight: 72
 parent: "6-6-reglementen"
 ancestors: ["6-governance", "6-6-reglementen"]
 prev: "6-6-1-reglement-overlegtafels"

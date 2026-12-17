@@ -1,7 +1,7 @@
 ---
 title: "Z1.5.5 | BgZ: Autorisatie-eisen"
 slug_ta: "z1-5-5-bgz-autorisatie-eisen"
-weight: 200
+weight: 214
 parent: "z1-5-bgz-eisen"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-5-bgz-eisen"]
 prev: "z1-5-4-bgz-identificatie-en-authenticatie-eisen"

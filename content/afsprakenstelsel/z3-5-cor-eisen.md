@@ -1,11 +1,11 @@
 ---
 title: "Z3.5 | Cor: Eisen"
 slug_ta: "z3-5-cor-eisen"
-weight: 223
+weight: 237
 parent: "z3-cor-implementatiewijzer-correspondentie"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z3-cor-implementatiewijzer-correspondentie"]
 prev: "z3-4-cor-volume-3-content"
-next: ""
+next: "z3-5-1-cor-validatie-eisen"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-cor-eisen.md"
 stelselversie: "2.0.0"
 ---
@@ -22,13 +22,15 @@ Het PvE is opgebouwd uit verschillende onderdelen.
 * Notified Pull-eisen: deze eisen zijn van belang voor de gegevensuitwisseling bij deze toepassing.
 
 Samen bieden deze onderdelen een volledig overzicht van de vereisten die nodig zijn voor een correcte implementatie:
-* [Z3.5.1 \| Cor: Validatie-eisen](https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-1-cor-validatie-eisen.md)
-* [Z3.5.2 \| Cor: Ketentest-eisen](https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-2-cor-ketentest-eisen.md)
-* [Z3.5.3 \| Cor: Notified Pull-eisen](https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-3-cor-notified-pull-eisen.md)
-* [Z3.5.4 \| Cor: Identificatie en authenticatie-eisen](https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-4-cor-identificatie-en-authenticatie-eisen.md)
-* [Z3.5.5 \| Cor: Autorisatie-eisen](https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-5-cor-autorisatie-eisen.md)
-* [Z3.5.6 \| Cor: Toestemmingseisen](https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-6-cor-toestemmingseisen.md)
-* [Z3.5.7 \| Cor: Adresseringseisen](https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-7-cor-adresseringseisen.md)
-* [Z3.5.8 \| Cor: Routeringseisen (Trial)](https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-8-cor-routeringseisen.md)
-* [Z3.5.9 \| Cor: Loggingeisen](https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-9-cor-loggingeisen.md)
-* [Z3.5.10 \| Cor: Netwerkbeveiligingseisen](https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-10-cor-netwerkbeveiligingseisen.md)
+* [Z3.5.1 \| Cor: Validatie-eisen](/afsprakenstelsel/z3-5-1-cor-validatie-eisen/)
+* [Z3.5.2 \| Cor: Ketentest-eisen](/afsprakenstelsel/z3-5-2-cor-ketentest-eisen/)
+* [Z3.5.3 \| Cor: Notified Pull-eisen](/afsprakenstelsel/z3-5-3-cor-notified-pull-eisen/)
+* [Z3.5.4 \| Cor: Identificatie en authenticatie-eisen](/afsprakenstelsel/z3-5-4-cor-identificatie-en-authenticatie-eisen/)
+* [Z3.5.5 \| Cor: Autorisatie-eisen](/afsprakenstelsel/z3-5-5-cor-autorisatie-eisen/)
+* [Z3.5.6 \| Cor: Toestemmingseisen](/afsprakenstelsel/z3-5-6-cor-toestemmingseisen/)
+* [Z3.5.7 \| Cor: Adresseringseisen](/afsprakenstelsel/z3-5-7-cor-adresseringseisen/)
+* [Z3.5.8 \| Cor: Routeringseisen (Trial)](/afsprakenstelsel/z3-5-8-cor-routeringseisen/)
+* [Z3.5.9 \| Cor: Loggingeisen](/afsprakenstelsel/z3-5-9-cor-loggingeisen/)
+* [Z3.5.10 \| Cor: Netwerkbeveiligingseisen](/afsprakenstelsel/z3-5-10-cor-netwerkbeveiligingseisen/)
+
+{{< child-pages >}}

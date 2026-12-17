@@ -1,7 +1,7 @@
 ---
 title: "10.2 | Kern Volume 0b - Generieke functies"
 slug_ta: "10-2-kern-volume-0b-generieke-functies"
-weight: 97
+weight: 105
 parent: "10-technische-kern"
 ancestors: ["10-technische-kern"]
 prev: "10-1-4-communicatiepatroon-notified-pull"
@@ -28,3 +28,5 @@ Overzicht van (in Twiin uitgewerkte) generieke functies:
 * [10.2.6 \| Generieke functie - Routering (Trial)](/afsprakenstelsel/10-2-6-generieke-functie-routering/)
 * [10.2.7 \| Generieke functie - Lokalisatie](/afsprakenstelsel/10-2-7-generieke-functie-lokalisatie/)
 * [10.2.8 \| Generieke functie - Netwerkbeveiliging](/afsprakenstelsel/10-2-8-generieke-functie-netwerkbeveiliging/)
+
+{{< child-pages >}}

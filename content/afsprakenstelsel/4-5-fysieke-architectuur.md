@@ -1,7 +1,7 @@
 ---
 title: "4.5 | Fysieke architectuur"
 slug_ta: "4-5-fysieke-architectuur"
-weight: 47
+weight: 55
 parent: "4-architectuur"
 ancestors: ["4-architectuur"]
 prev: "4-4-logische-architectuur"

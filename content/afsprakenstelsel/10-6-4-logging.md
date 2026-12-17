@@ -1,7 +1,7 @@
 ---
 title: "10.6.4| Logging"
 slug_ta: "10-6-4-logging"
-weight: 146
+weight: 158
 parent: "10-6-kern-volume-2b-transactions-gf"
 ancestors: ["10-technische-kern", "10-6-kern-volume-2b-transactions-gf"]
 prev: "10-6-3-patient-consent-mitz-transacties"

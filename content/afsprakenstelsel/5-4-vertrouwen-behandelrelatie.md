@@ -1,7 +1,7 @@
 ---
 title: "5.4 | Vertrouwen: Behandelrelatie"
 slug_ta: "5-4-vertrouwen-behandelrelatie"
-weight: 52
+weight: 60
 parent: "5-vertrouwensmodel"
 ancestors: ["5-vertrouwensmodel"]
 prev: "5-3-vertrouwen-autorisatie"

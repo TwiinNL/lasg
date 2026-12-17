@@ -1,7 +1,7 @@
 ---
 title: "8.4 | Risicoanalyse"
 slug_ta: "8-4-risicoanalyse"
-weight: 85
+weight: 93
 parent: "8-diensten"
 ancestors: ["8-diensten"]
 prev: "pve-ketenregie"

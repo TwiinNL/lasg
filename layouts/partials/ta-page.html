@@ -2,8 +2,10 @@
 {{- $p := . -}}
 {{- $t := hugo.Data.ta200_tree -}}
 {{- $slug := $p.Params.slug_ta | default "ta200" -}}
+<button class="ta__navtoggle" type="button" aria-controls="ta-nav" aria-expanded="false">☰ Inhoudsopgave</button>
 <div class="ta" data-current="{{ $slug }}" data-ancestors="{{ delimit ($p.Params.ancestors | default slice) " " }}">
-  <aside class="ta__nav" aria-label="Afsprakenstelsel">
+  <aside class="ta__nav" id="ta-nav" aria-label="Afsprakenstelsel">
+    <button class="ta__collapse" type="button" aria-label="Navigatie in- of uitklappen" title="Navigatie in-/uitklappen">‹</button>
     <div class="ta__navhead">
       <a href="{{ "afsprakenstelsel/" | relURL }}" class="ta__home">Twiin Afsprakenstelsel</a>
       <span class="ta__ver" title="Bron: release 2.0.0; werkversie 2.1.0 (concept)">TA200 → 2.1.0</span>
@@ -22,7 +24,7 @@
     <h1 class="ta__title">{{ $p.Title }}</h1>
 
     {{ with $p.Params.afspraak }}{{ with index hugo.Data.graph.nodes . }}
-    <div class="ta-panel ta-panel--info" data-pagefind-ignore="all">
+    <div class="ta-panel ta-panel--info ta-panel--banner" data-pagefind-ignore="all">
       <strong>Deze pagina is een afspraak in het register:</strong>
       <a href="{{ relURL (strings.TrimPrefix "/" .url) }}">{{ .uid }} {{ .title }}</a> {{ partial "node-badge.html" .knooppunt }}{{ if .in_la }} <span class="badge badge--paars">Landelijk</span>{{ end }}
       · bekijk relaties, versie en impact op de kaart.

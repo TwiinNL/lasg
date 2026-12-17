@@ -1,7 +1,7 @@
 ---
 title: "Z1.1.2 | Opvraging BgZ bij eerdere behandelaar"
 slug_ta: "z1-1-2-opvraging-bgz-bij-eerdere-behandelaar"
-weight: 174
+weight: 188
 parent: "z1-1-bgz-volume-0-functioneel-overzicht"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-1-bgz-volume-0-functioneel-overzicht"]
 prev: "z1-1-1-uitwisseling-bgz-bij-verwijzing-of-overdrac"
@@ -10,7 +10,9 @@ bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z1-1-2-opvraging-bgz-bi
 stelselversie: "2.0.0"
 ---
 Deze pagina beschrijft de uitwisseling in het geval van een opvraging van de BgZ bij een eerdere behandelaar. De [Z1.2.2 \| TTA Retrieving BgZ - FHIR Direct Pull (Informative)](/afsprakenstelsel/z1-2-2-tta-retrieving-bgz-fhir-direct-pull/) beschrijft de technische invulling van deze uitwisseling binnen Twiin.
-Proudly copied from Nictiz: <https://informatiestandaarden.nictiz.nl/wiki/BgZ:V1.1_BgZ_MSZ_Informatiestandaard#Use_case_2:_Opvraging_BgZ_bij_eerdere_behandelaar>
+
+> [!INFO]
+> Proudly copied from Nictiz: <https://informatiestandaarden.nictiz.nl/wiki/BgZ:V1.1_BgZ_MSZ_Informatiestandaard#Use_case_2:_Opvraging_BgZ_bij_eerdere_behandelaar>
 
 ## Doel en relevantie
 

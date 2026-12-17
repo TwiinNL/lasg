@@ -1,7 +1,7 @@
 ---
 title: "PvE | Netwerkbeveiliging"
 slug_ta: "pve-netwerkbeveiliging"
-weight: 125
+weight: 133
 parent: "10-4-8-netwerk-level-security"
 ancestors: ["10-technische-kern", "10-4-kern-volume-1b-technical-agreements-gf", "10-4-8-netwerk-level-security"]
 prev: "10-4-8-netwerk-level-security"
@@ -10,7 +10,9 @@ bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-netwerkbeveiliging.
 stelselversie: "2.0.0"
 eisen_aantal: 53
 ---
-De tekst in dit onderdeel bevat afspraken in opmaat naar het [Landelijk afsprakenstelsel voor gezondheidsgegevens](https://www.twiin.nl/landelijk-afsprakenstelsel).
+> [!INFO]
+>
+> De tekst in dit onderdeel bevat afspraken in opmaat naar het [Landelijk afsprakenstelsel voor gezondheidsgegevens](https://www.twiin.nl/landelijk-afsprakenstelsel).
 
 Toelichting over de opgenomen attributen is te vinden onder [1.3 \| Schrijfwijze van objecten](/afsprakenstelsel/1-3-schrijfwijze-van-objecten/).
 

@@ -1,7 +1,7 @@
 ---
 title: "7.2 | Toelichting verwerkingsverantwoordelijkheid"
 slug_ta: "7-2-toelichting-verwerkingsverantwoordelijkheid"
-weight: 68
+weight: 76
 parent: "7-juridische-context"
 ancestors: ["7-juridische-context"]
 prev: "7-1-juridisch-kader"

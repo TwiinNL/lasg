@@ -1,7 +1,7 @@
 ---
 title: "4.3 | Conceptuele architectuur"
 slug_ta: "4-3-conceptuele-architectuur"
-weight: 45
+weight: 53
 parent: "4-architectuur"
 ancestors: ["4-architectuur"]
 prev: "4-2-twiin-principes"

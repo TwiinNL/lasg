@@ -1,7 +1,7 @@
 ---
 title: "5 | Vertrouwensmodel"
 slug_ta: "5-vertrouwensmodel"
-weight: 48
+weight: 56
 parent: "ta200"
 ancestors: []
 prev: "4-5-fysieke-architectuur"
@@ -46,7 +46,9 @@ Zorgaanbieders moeten de zeven vertrouwensfuncties op eenduidige manier inrichte
 ### Verwerkingsverantwoordelijkheid
 
 De afspraken die gelden voor de zeven vertrouwensfuncties zijn uitgewerkt op de zeven onderliggende pagina's van dit hoofdstuk. Op die pagina's is - waar relevant - het verschil aangeduid tussen verzenden en raadpleegbaar maken. Verzenden en raadpleegbaar maken/raadplegen zijn twee verschillende typen gegevensuitwisselingen. Dit verschil is relevant vanwege de wettelijke eisen die gelden voor een elektronisch uitwisselingssysteem zoals bedoeld in de Wabvpz.
-Kort gezegd is een elektronisch uitwisselingssysteem zoals bedoeld in de Wabvpz een systeem om gegevens uit dossiers raadpleegbaar te maken, zie ook het [juridische kader](/afsprakenstelsel/7-1-juridisch-kader/).
+
+> [!INFO]
+> Kort gezegd is een elektronisch uitwisselingssysteem zoals bedoeld in de Wabvpz een systeem om gegevens uit dossiers raadpleegbaar te maken, zie ook het [juridische kader](/afsprakenstelsel/7-1-juridisch-kader/).
 
 De verdeling van de verantwoordelijkheid van de verschillende Twiin Deelnemers die betrokken zijn bij de uitwisseling verschilt ook per type uitwisseling. Per vertrouwensfunctie is die verdeling aangeduid in de schema's in de onderliggende hoofdstukken 5.1 t/m 5.7. Deze verdeling heeft ook betrekking op de verwerkingsverantwoordelijkheid van de Twiin Deelnemers die betrokken zijn bij een uitwisseling, zoals toegelicht in het hoofdstuk [Toelichting verwerkingsverantwoordelijkheid](/afsprakenstelsel/7-2-toelichting-verwerkingsverantwoordelijkheid/).
 
@@ -78,9 +80,10 @@ Het Twiin Afsprakenstelsel is daarbij het geheel van afspraken dat nodig is om h
 | **Routering** | n.v.t. | [9.1](/afsprakenstelsel/9-1-validatievoorwaarden-twiin-deelnemer/) \| TW-V-DNB-033 | [10.2.6 \| Generieke functie - Routering (Trial)](/afsprakenstelsel/10-2-6-generieke-functie-routering/) |
 | **Lokalisatie** | NEN 7519 | [9.1](/afsprakenstelsel/9-1-validatievoorwaarden-twiin-deelnemer/) \| TW-V-DNB-031 | [10.2.7 \| Generieke functie - Lokalisatie](/afsprakenstelsel/10-2-7-generieke-functie-lokalisatie/) |
 
-**Statement**
-
-Het Twiin Afsprakenstelsel volgt de ontwikkeling van de NEN-normering van de generieke functies en sluit hierop aan. Niet alle landelijke normen en technische afspraken zijn al gereed. Zie het hoofdstuk met het overzicht van de [toepasselijke normen](/afsprakenstelsel/7-3-toepasselijke-normen/). Waar dat nodig is om gegevensuitwisseling tot stand te brengen, bevat het Twiin Afsprakenstelsel nu nog een eigen invulling. Als deze normen en afspraken wel beschikbaar zijn, zullen deze worden overgenomen in een volgende versie van het afsprakenstelsel.
+> [!SUCCESS]
+> **Statement**
+>
+> Het Twiin Afsprakenstelsel volgt de ontwikkeling van de NEN-normering van de generieke functies en sluit hierop aan. Niet alle landelijke normen en technische afspraken zijn al gereed. Zie het hoofdstuk met het overzicht van de [toepasselijke normen](/afsprakenstelsel/7-3-toepasselijke-normen/). Waar dat nodig is om gegevensuitwisseling tot stand te brengen, bevat het Twiin Afsprakenstelsel nu nog een eigen invulling. Als deze normen en afspraken wel beschikbaar zijn, zullen deze worden overgenomen in een volgende versie van het afsprakenstelsel.
 
 #### Uitwisselingskompas
 

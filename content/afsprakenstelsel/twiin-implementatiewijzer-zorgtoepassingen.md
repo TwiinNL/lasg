@@ -1,7 +1,7 @@
 ---
 title: "Twiin Implementatiewijzer Zorgtoepassingen"
 slug_ta: "twiin-implementatiewijzer-zorgtoepassingen"
-weight: 170
+weight: 184
 parent: "ta200"
 ancestors: []
 prev: "eisen-netwerkbeveiliging"
@@ -23,3 +23,5 @@ In de onderliggende pagina's zijn de implementatiewijzers beschreven voor de dat
 * [Z1 \| BgZ: Implementatiewijzer Basisgegevensset Zorg](/afsprakenstelsel/z1-bgz-implementatiewijzer-basisgegevensset-zorg/)
 * [Z2 \| BB: Implementatiewijzer Beeldbeschikbaarheid](/afsprakenstelsel/z2-bb-implementatiewijzer-beeldbeschikbaarheid/)
 * [Z3 \| Cor: Implementatiewijzer Correspondentie](/afsprakenstelsel/z3-cor-implementatiewijzer-correspondentie/)
+
+{{< child-pages >}}

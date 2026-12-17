@@ -1,7 +1,7 @@
 ---
 title: "PvE | Toestemming GTK"
 slug_ta: "pve-toestemming-gtk"
-weight: 165
+weight: 179
 parent: "eisen-gtk"
 ancestors: ["twiin-implementatiewijzer-generiek", "eisen-gtk"]
 prev: "pve-autorisatie-gtk"

@@ -1,0 +1,11 @@
+{{- /* GitHub/Obsidian-stijl alerts (> [!INFO]) als Scroll-panelen; gewone blockquotes ongewijzigd. */ -}}
+{{- if eq .Type "alert" -}}
+{{- $t := lower .AlertType -}}
+{{- $icons := dict "info" "i" "note" "✎" "warning" "!" "success" "✓" "tip" "✓" "important" "!" "caution" "!" -}}
+<div class="ta-panel ta-panel--{{ $t }}" role="note">
+  <span class="ta-panel__icon" aria-hidden="true">{{ index $icons $t | default "i" }}</span>
+  <div class="ta-panel__body">{{ with .AlertTitle }}<p class="ta-panel__title">{{ . }}</p>{{ end }}{{ .Text }}</div>
+</div>
+{{- else -}}
+<blockquote>{{ .Text }}</blockquote>
+{{- end -}}

@@ -1,7 +1,7 @@
 ---
 title: "10.4.7 | TTA - Localisation"
 slug_ta: "10-4-7-tta-localisation"
-weight: 123
+weight: 131
 parent: "10-4-kern-volume-1b-technical-agreements-gf"
 ancestors: ["10-technische-kern", "10-4-kern-volume-1b-technical-agreements-gf"]
 prev: "pve-routing"

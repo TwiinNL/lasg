@@ -1,7 +1,7 @@
 ---
 title: "8.2.2 | Validatie GTK"
 slug_ta: "8-2-2-validatie-gtk"
-weight: 79
+weight: 87
 parent: "8-2-valideren"
 ancestors: ["8-diensten", "8-2-valideren"]
 prev: "8-2-1-validatie-twiin-deelnemer"

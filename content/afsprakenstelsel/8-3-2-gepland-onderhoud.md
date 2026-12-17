@@ -1,7 +1,7 @@
 ---
 title: "8.3.2 | Gepland onderhoud"
 slug_ta: "8-3-2-gepland-onderhoud"
-weight: 82
+weight: 90
 parent: "8-3-ketenregie"
 ancestors: ["8-diensten", "8-3-ketenregie"]
 prev: "8-3-1-incidentmelding"

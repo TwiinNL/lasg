@@ -1,7 +1,7 @@
 ---
 title: "8.1.2 | Aansluiten Twiin Dienstverlener"
 slug_ta: "8-1-2-aansluiten-twiin-dienstverlener"
-weight: 74
+weight: 82
 parent: "8-1-aansluiten"
 ancestors: ["8-diensten", "8-1-aansluiten"]
 prev: "8-1-1-aansluiten-twiin-deelnemer"

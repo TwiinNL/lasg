@@ -1,7 +1,7 @@
 ---
 title: "6.3 | Verklaring GTK Beheerder"
 slug_ta: "6-3-verklaring-gtk-beheerder"
-weight: 59
+weight: 67
 parent: "6-governance"
 ancestors: ["6-governance"]
 prev: "6-2-verklaring-twiin-dienstverlener"

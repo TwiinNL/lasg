@@ -1,7 +1,7 @@
 ---
 title: "PvE | Autorisatie"
 slug_ta: "pve-autorisatie"
-weight: 114
+weight: 122
 parent: "10-4-2-tta-fhir-authorization"
 ancestors: ["10-technische-kern", "10-4-kern-volume-1b-technical-agreements-gf", "10-4-2-tta-fhir-authorization"]
 prev: "10-4-2-tta-fhir-authorization"

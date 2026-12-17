@@ -1,7 +1,7 @@
 ---
 title: "9.2 | Voorwaarden Twiin Dienstverlener"
 slug_ta: "9-2-voorwaarden-twiin-dienstverlener"
-weight: 89
+weight: 97
 parent: "9-voorwaarden"
 ancestors: ["9-voorwaarden"]
 prev: "9-1-validatievoorwaarden-twiin-deelnemer"

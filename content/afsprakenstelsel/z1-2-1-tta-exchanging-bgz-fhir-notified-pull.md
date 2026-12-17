@@ -1,7 +1,7 @@
 ---
 title: "Z1.2.1 | TTA Exchanging BgZ - FHIR Notified Pull"
 slug_ta: "z1-2-1-tta-exchanging-bgz-fhir-notified-pull"
-weight: 176
+weight: 190
 parent: "z1-2-bgz-volume-1-twiin-technical-agreement"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-2-bgz-volume-1-twiin-technical-agreement"]
 prev: "z1-2-bgz-volume-1-twiin-technical-agreement"
@@ -10,7 +10,9 @@ bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z1-2-1-tta-exchanging-b
 stelselversie: "2.0.0"
 ---
 For this use case the exchange pattern Notified Pull with FHIR is used. Below you will find the description of this exchange pattern.
-Original page can be found at [10.3.1 \| TTA FHIR - Notified pull](/afsprakenstelsel/10-3-1-tta-fhir-notified-pull/)
+
+> [!NOTE]
+> Original page can be found at [10.3.1 \| TTA FHIR - Notified pull](/afsprakenstelsel/10-3-1-tta-fhir-notified-pull/)
 
 This Twiin Technical Agreement (TTA) describes and specifies the technical responsibilities to which parties agree when connecting to exchange transactions to facilitate the Notified Pull. This TTA is based on the [TA Notified Pull](https://www.twiin.nl/tanp), with the normative specifications remaining unchanged. The informative specifications, however, have been described using a specific implementation.
 

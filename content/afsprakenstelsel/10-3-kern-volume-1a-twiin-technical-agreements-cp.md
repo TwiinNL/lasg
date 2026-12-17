@@ -1,7 +1,7 @@
 ---
 title: "10.3 | Kern Volume 1a - Technical Agreements - CP"
 slug_ta: "10-3-kern-volume-1a-twiin-technical-agreements-cp"
-weight: 106
+weight: 114
 parent: "10-technische-kern"
 ancestors: ["10-technische-kern"]
 prev: "10-2-8-generieke-functie-netwerkbeveiliging"

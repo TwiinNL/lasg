@@ -1,7 +1,7 @@
 ---
 title: "6 | Governance"
 slug_ta: "6-governance"
-weight: 56
+weight: 64
 parent: "ta200"
 ancestors: []
 prev: "5-7-vertrouwen-transparantie"

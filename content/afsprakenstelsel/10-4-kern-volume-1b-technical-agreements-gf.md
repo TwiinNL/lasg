@@ -1,7 +1,7 @@
 ---
 title: "10.4 | Kern Volume 1b - Technical Agreements - GF"
 slug_ta: "10-4-kern-volume-1b-technical-agreements-gf"
-weight: 110
+weight: 118
 parent: "10-technische-kern"
 ancestors: ["10-technische-kern"]
 prev: "pve-notified-pull"
@@ -18,3 +18,5 @@ In this section the following technical agreements for the generic functions (GF
 * [10.4.6 \| TTA - Routing (Trial)](/afsprakenstelsel/10-4-6-tta-routing/)
 * [10.4.7 \| TTA - Localisation](/afsprakenstelsel/10-4-7-tta-localisation/)
 * [10.4.8 \| Network level security](/afsprakenstelsel/10-4-8-netwerk-level-security/)
+
+{{< child-pages >}}

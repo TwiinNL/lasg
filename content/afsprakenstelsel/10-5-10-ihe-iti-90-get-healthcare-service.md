@@ -1,10 +1,10 @@
 ---
 title: "10.5.10 | IHE ITI-90 | Get Healthcare Service"
 slug_ta: "10-5-10-ihe-iti-90-get-healthcare-service"
-weight: 136
+weight: 147
 parent: "10-5-kern-volume-2a-transactions-cp"
 ancestors: ["10-technische-kern", "10-5-kern-volume-2a-transactions-cp"]
-prev: "10-5-9-ihe-rad-75-cross-gateway-retrieve-imaging-d"
+prev: "ihe-rad-75-examples"
 next: "10-5-11-twiin-08-get-activitydefinition-plandefinition"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/10-5-10-ihe-iti-90-get-healthcare-service.md"
 stelselversie: "2.0.0"
@@ -39,7 +39,8 @@ This transaction is based on the IHE ITI-90 transaction (mCSD RESTful Query).
 
 ## Messages
 
-For more technical specification, see the original document: [Find Matching Care Services \[ITI-90\]](https://profiles.ihe.net/ITI/mCSD/ITI-90.html)
+> [!NOTE]
+> For more technical specification, see the original document: [Find Matching Care Services \[ITI-90\]](https://profiles.ihe.net/ITI/mCSD/ITI-90.html)
 
 ### Request message
 

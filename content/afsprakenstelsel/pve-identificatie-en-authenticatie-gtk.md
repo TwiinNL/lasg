@@ -1,7 +1,7 @@
 ---
 title: "PvE | Identificatie en authenticatie GTK"
 slug_ta: "pve-identificatie-en-authenticatie-gtk"
-weight: 163
+weight: 177
 parent: "eisen-gtk"
 ancestors: ["twiin-implementatiewijzer-generiek", "eisen-gtk"]
 prev: "eisen-gtk"

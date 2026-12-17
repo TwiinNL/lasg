@@ -1,7 +1,7 @@
 ---
 title: "10.2.5 | Generieke functie - Adressering"
 slug_ta: "10-2-5-generieke-functie-adressering"
-weight: 102
+weight: 110
 parent: "10-2-kern-volume-0b-generieke-functies"
 ancestors: ["10-technische-kern", "10-2-kern-volume-0b-generieke-functies"]
 prev: "10-2-4-generieke-functie-logging"

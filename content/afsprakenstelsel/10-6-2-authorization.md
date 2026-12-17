@@ -1,7 +1,7 @@
 ---
 title: "10.6.2 | Authorization"
 slug_ta: "10-6-2-authorization"
-weight: 142
+weight: 154
 parent: "10-6-kern-volume-2b-transactions-gf"
 ancestors: ["10-technische-kern", "10-6-kern-volume-2b-transactions-gf"]
 prev: "ihe-iti-40-provide-x-user-assertion"

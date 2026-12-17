@@ -121,3 +121,5 @@ Begrippen in deze lijst krijgen in lopende tekst een kleine letter en per pagina
 * [Begrip: Zorgtoepassing](/afsprakenstelsel/begrip-zorgtoepassing/)
 
   Een (deels) geautomatiseerde oplossing voor gegevensbeschikbaarheid die een specifiek zorgproces ondersteunt.
+
+{{< child-pages >}}

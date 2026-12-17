@@ -1,7 +1,7 @@
 ---
 title: "Z3.2.1.1 | Cor - Data interactions"
 slug_ta: "z3-2-1-1-cor-data-interactions"
-weight: 212
+weight: 226
 parent: "z3-2-1-cor-tta-exchanging-correspondence-fhir-noti"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z3-cor-implementatiewijzer-correspondentie", "z3-2-cor-volume-1-twiin-technical-agreement", "z3-2-1-cor-tta-exchanging-correspondence-fhir-noti"]
 prev: "z3-2-1-cor-tta-exchanging-correspondence-fhir-noti"
@@ -9,7 +9,9 @@ next: "z3-2-1-2-cor-authentication-authorization"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-2-1-1-cor-data-interactions.md"
 stelselversie: "2.0.0"
 ---
-Original page can be found at: [10.3.1.1 Notified Pull - Data interactions](/afsprakenstelsel/10-3-1-1-notified-pull-data-interactions/)
+> [!NOTE]
+>
+> Original page can be found at: [10.3.1.1 Notified Pull - Data interactions](/afsprakenstelsel/10-3-1-1-notified-pull-data-interactions/)
 
 This chapter describes all relevant interactions for the Notified Pull interaction sequence on data level.
 

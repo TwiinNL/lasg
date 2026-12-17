@@ -1,7 +1,7 @@
 ---
 title: "Z3.2.2 | Cor Correspondence implementation"
 slug_ta: "z3-2-2-cor-correspondence-implementation"
-weight: 214
+weight: 228
 parent: "z3-2-cor-volume-1-twiin-technical-agreement"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z3-cor-implementatiewijzer-correspondentie", "z3-2-cor-volume-1-twiin-technical-agreement"]
 prev: "z3-2-1-2-cor-authentication-authorization"

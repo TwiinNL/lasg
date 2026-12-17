@@ -1,7 +1,7 @@
 ---
 title: "Z1.2.1.1 | BgZ - data interactions"
 slug_ta: "z1-2-1-1-bgz-data-interactions"
-weight: 177
+weight: 191
 parent: "z1-2-1-tta-exchanging-bgz-fhir-notified-pull"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-2-bgz-volume-1-twiin-technical-agreement", "z1-2-1-tta-exchanging-bgz-fhir-notified-pull"]
 prev: "z1-2-1-tta-exchanging-bgz-fhir-notified-pull"
@@ -9,7 +9,9 @@ next: "z1-2-1-2-bgz-authentication-authorization"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z1-2-1-1-bgz-data-interactions.md"
 stelselversie: "2.0.0"
 ---
-Original page can be found at: [10.3.1.1 Notified Pull - Data interactions](/afsprakenstelsel/10-3-1-1-notified-pull-data-interactions/)
+> [!NOTE]
+>
+> Original page can be found at: [10.3.1.1 Notified Pull - Data interactions](/afsprakenstelsel/10-3-1-1-notified-pull-data-interactions/)
 
 This chapter describes all relevant interactions for the Notified Pull interaction sequence on data level.
 

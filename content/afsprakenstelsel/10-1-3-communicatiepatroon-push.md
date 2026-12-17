@@ -1,7 +1,7 @@
 ---
 title: "10.1.3 | Communicatiepatroon:  Push"
 slug_ta: "10-1-3-communicatiepatroon-push"
-weight: 95
+weight: 103
 parent: "10-1-kern-volume-0a-communicatiepatroon-overview"
 ancestors: ["10-technische-kern", "10-1-kern-volume-0a-communicatiepatroon-overview"]
 prev: "10-1-2-communicatiepatroon-indexed-pull"
@@ -13,7 +13,8 @@ stelselversie: "2.0.0"
 
 Vanuit Twiin zijn verschillende communicatiepatronen beschreven voor gegevensuitwisseling. Hieronder staat een use case beschreven, waarin van het communicatiepatroon Push gebruik kan worden gemaakt. Dit is een invulling van 'Gericht Verzenden'.
 
-Een zorgverlener besluit de cliënt die op dat moment bij hem/haar op bezoek is door te verwijzen. De zorgverlener stuurt bij de verwijzing direct de gegevens mee die hij/zij acht van belang te zijn bij de voortzetting van de behandeling.
+> [!INFO]
+> Een zorgverlener besluit de cliënt die op dat moment bij hem/haar op bezoek is door te verwijzen. De zorgverlener stuurt bij de verwijzing direct de gegevens mee die hij/zij acht van belang te zijn bij de voortzetting van de behandeling.
 
 ## Applicatiediagram
 

@@ -1,7 +1,7 @@
 ---
 title: "5.1 | Vertrouwen: Identificatie"
 slug_ta: "5-1-vertrouwen-identificatie"
-weight: 49
+weight: 57
 parent: "5-vertrouwensmodel"
 ancestors: ["5-vertrouwensmodel"]
 prev: "5-vertrouwensmodel"

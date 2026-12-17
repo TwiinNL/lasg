@@ -1,7 +1,7 @@
 ---
 title: "6.1 | Deelnemersovereenkomst"
 slug_ta: "6-1-deelnemersovereenkomst"
-weight: 57
+weight: 65
 parent: "6-governance"
 ancestors: ["6-governance"]
 prev: "6-governance"

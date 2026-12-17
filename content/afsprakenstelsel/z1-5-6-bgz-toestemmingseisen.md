@@ -1,7 +1,7 @@
 ---
 title: "Z1.5.6 | BgZ: Toestemmingseisen"
 slug_ta: "z1-5-6-bgz-toestemmingseisen"
-weight: 201
+weight: 215
 parent: "z1-5-bgz-eisen"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-5-bgz-eisen"]
 prev: "z1-5-5-bgz-autorisatie-eisen"

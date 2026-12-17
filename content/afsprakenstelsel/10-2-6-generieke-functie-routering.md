@@ -1,7 +1,7 @@
 ---
 title: "10.2.6 | Generieke functie - Routering (Trial)"
 slug_ta: "10-2-6-generieke-functie-routering"
-weight: 103
+weight: 111
 parent: "10-2-kern-volume-0b-generieke-functies"
 ancestors: ["10-technische-kern", "10-2-kern-volume-0b-generieke-functies"]
 prev: "10-2-5-generieke-functie-adressering"
@@ -9,7 +9,9 @@ next: "10-2-7-generieke-functie-lokalisatie"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/10-2-6-generieke-functie-routering.md"
 stelselversie: "2.0.0"
 ---
-**Trial**
+> [!WARNING]
+>
+> **Trial**
 
 De generieke functie Routering staat als 'trail' implementatie in het Twiin Afsprakenstelsel. Dit betekent dat dit nog *niet normatief* is maar GTKs hier wel implementaties mee kunnen beproeven.
 

@@ -1,7 +1,7 @@
 ---
 title: "Z1.2.3 | TTA Retrieving BgZ - SOAP Indexed Pull"
 slug_ta: "z1-2-3-tta-retrieving-bgz-soap-indexed-pull"
-weight: 181
+weight: 195
 parent: "z1-2-bgz-volume-1-twiin-technical-agreement"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-2-bgz-volume-1-twiin-technical-agreement"]
 prev: "z1-2-2-tta-retrieving-bgz-fhir-direct-pull"
@@ -9,28 +9,36 @@ next: "z1-2-4-tta-exchanging-bgz-soap-push"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z1-2-3-tta-retrieving-bgz-soap-indexed-pull.md"
 stelselversie: "2.0.0"
 ---
-Informative only. Please contact [info@twiin.nl](mailto:info@twiin.nl) if you are implementing this exchange pattern.
+> [!WARNING]
+>
+> Informative only. Please contact [info@twiin.nl](mailto:info@twiin.nl) if you are implementing this exchange pattern.
 
 For this use-case the exchange pattern Index pull via SOAP is used. Below you will find the description of this exchange pattern.
-Original page can be found at: [TTA SOAP - Pull - Indexed Pull](https://vzvz.atlassian.net/wiki/spaces/Twiin/pages/124027061/10.3.2+TTA+SOAP+-+Indexed+Pull+IHE)
-**Doel:** Deze TTA beschrijft en specificeert de technische verantwoordelijkheden voor partijen die het communicatiepatroon Geïndexeerde bevraging (Indexed Pull) inzetten voor een koppelvlak op basis van IHE XCA-profielen (ITI-38, ITI-39, RAD-75). De afspraak borgt gestandaardiseerde uitwisseling van medische data tussen GTK-applicaties, met inzet van Mitz voor toestemming en ZORG-AB voor adressering.
 
-**Status:** gereed, m.u.v. (tijdelijke) afspraken over authenticatie passend binnen het wettelijk kader.
+> [!NOTE]
+> Original page can be found at: [TTA SOAP - Pull - Indexed Pull](https://vzvz.atlassian.net/wiki/spaces/Twiin/pages/124027061/10.3.2+TTA+SOAP+-+Indexed+Pull+IHE)
 
-**Planning voor opname in Twiin:** VWS wil het kader voor de invulling van authenticatie (zie ook [10.3.1 \| TTA FHIR - Harmonized Notified Pull (v2.x)](https://vzvz.atlassian.net/wiki/spaces/Twiin/pages/2126119058/10.3.1+TTA+FHIR+-+Harmonized+Notified+Pull+v2.x)) in 2026 opleveren. Het streven van Twiin is om in de eerste helft van 2027 de TTA Indexed Pull toe te kunnen voegen aan het Twiin Afsprakenstelsel.
-
-**(Verwachte) impact:** Gemiddeld. De TTA sluit aan op bestaande IHE-implementaties, maar vereist van GTK's aanpassingen voor de integratie met Mitz (open en gesloten bevraging) en ZORG-AB (endpoint-opvraging), alsmede ondersteuning van SAML-tokens conform de Twiin-specificaties.
-
-**Benodigde acties voor opname Twiin Afsprakenstelsel:** Het maken van tijdelijke afspraken rondom authenticatie die zijn toegestaan door VWS, passend binnen de huidige overgangssituatie ten aanzien van UZI en de transitie naar DEZI-conforme middelen.
+> [!INFO]
+> **Doel:** Deze TTA beschrijft en specificeert de technische verantwoordelijkheden voor partijen die het communicatiepatroon Geïndexeerde bevraging (Indexed Pull) inzetten voor een koppelvlak op basis van IHE XCA-profielen (ITI-38, ITI-39, RAD-75). De afspraak borgt gestandaardiseerde uitwisseling van medische data tussen GTK-applicaties, met inzet van Mitz voor toestemming en ZORG-AB voor adressering.
+>
+> **Status:** gereed, m.u.v. (tijdelijke) afspraken over authenticatie passend binnen het wettelijk kader.
+>
+> **Planning voor opname in Twiin:** VWS wil het kader voor de invulling van authenticatie (zie ook [10.3.1 \| TTA FHIR - Harmonized Notified Pull (v2.x)](https://vzvz.atlassian.net/wiki/spaces/Twiin/pages/2126119058/10.3.1+TTA+FHIR+-+Harmonized+Notified+Pull+v2.x)) in 2026 opleveren. Het streven van Twiin is om in de eerste helft van 2027 de TTA Indexed Pull toe te kunnen voegen aan het Twiin Afsprakenstelsel.
+>
+> **(Verwachte) impact:** Gemiddeld. De TTA sluit aan op bestaande IHE-implementaties, maar vereist van GTK's aanpassingen voor de integratie met Mitz (open en gesloten bevraging) en ZORG-AB (endpoint-opvraging), alsmede ondersteuning van SAML-tokens conform de Twiin-specificaties.
+>
+> **Benodigde acties voor opname Twiin Afsprakenstelsel:** Het maken van tijdelijke afspraken rondom authenticatie die zijn toegestaan door VWS, passend binnen de huidige overgangssituatie ten aanzien van UZI en de transitie naar DEZI-conforme middelen.
 
 This Twiin Technical Agreement (TTA) describes and specifies technical responsibilities to which parties agree when connecting to exchange transactions to facilitate the Indexed Pull.
 
 The Indexed Pull starts with several transactions required to locate where data is to be retrieved, as well as the required endpoints where this data can be retrieved.
-MITZ localization and consent are used, and Zorg-AB is deployed to retrieve endpoints. The goal is to move toward this approach in a later version of the Twiin Technical Agreement. The transactions are already shown for reference.
 
-**MITZ, Steps 1 and 2**
-
-This concerns the "Open Query," which performs an initial check to determine where data can be requested. This prevents so-called over-querying. Twiin Participants are responsible for ensuring that when a healthcare provider requests data, only Twiin Participants known to have data available are queried. A Twiin Participant will be expected to demonstrate that this is being done; however, how this is achieved is currently outside the scope of Twiin.
+> [!INFO]
+> MITZ localization and consent are used, and Zorg-AB is deployed to retrieve endpoints. The goal is to move toward this approach in a later version of the Twiin Technical Agreement. The transactions are already shown for reference.
+>
+> **MITZ, Steps 1 and 2**
+>
+> This concerns the "Open Query," which performs an initial check to determine where data can be requested. This prevents so-called over-querying. Twiin Participants are responsible for ensuring that when a healthcare provider requests data, only Twiin Participants known to have data available are queried. A Twiin Participant will be expected to demonstrate that this is being done; however, how this is achieved is currently outside the scope of Twiin.
 
 **Zorg-AB, Steps 3 and 4**
 

@@ -1,7 +1,7 @@
 ---
 title: "PvE | Logging GTK"
 slug_ta: "pve-logging-gtk"
-weight: 166
+weight: 180
 parent: "eisen-gtk"
 ancestors: ["twiin-implementatiewijzer-generiek", "eisen-gtk"]
 prev: "pve-toestemming-gtk"

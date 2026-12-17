@@ -336,3 +336,57 @@ code { font-family:var(--mono); }
 .ta__content li > p { margin:.15rem 0; }
 .ta__content li { margin:.25rem 0; }
 .ta__content h2 { margin-top:2rem; }
+
+/* --- Afsprakenstelsel: verfijning naar Scroll-stijl --- */
+.ta__content.prose { padding-block:0; max-width:78ch; color:var(--text); font-size:16px; line-height:1.65; }
+.ta__content h2 { font-size:1.5rem; margin:2.2rem 0 .8rem; }
+.ta__content h3 { font-size:1.2rem; margin:1.8rem 0 .6rem; }
+.ta__content h4 { font-size:1.05rem; margin:1.4rem 0 .5rem; }
+.ta__content table { display:block; overflow-x:auto; border-collapse:collapse; width:max-content; max-width:100%; margin:1rem 0 1.4rem; font-size:.88rem; line-height:1.5; }
+.ta__content th, .ta__content td { border:1px solid var(--border); padding:.55rem .7rem; vertical-align:top; text-align:left; min-width:6rem; }
+.ta__content thead th { background:var(--bg-alt); font-weight:600; }
+.ta__content tbody tr:nth-child(even) td { background:color-mix(in srgb, var(--bg-alt) 45%, transparent); }
+.ta__content pre { background:var(--bg-alt); border:1px solid var(--border); border-radius:8px; padding:.8rem 1rem; font-size:.82rem; line-height:1.5; }
+.ta__content code { font-size:.88em; }
+.ta__content a.img-link { display:inline-block; }
+.child-pages { columns:2; column-gap:2rem; padding-left:1.1rem; }
+@media (max-width:820px){ .child-pages{ columns:1; } }
+
+/* panelen (> [!INFO] e.d.) */
+.ta-panel { display:flex; gap:.7rem; align-items:flex-start; border-radius:8px; padding:.85rem 1rem; margin:1rem 0 1.3rem; font-size:.95rem; border:1px solid transparent; }
+.ta-panel__icon { flex:0 0 1.35rem; height:1.35rem; border-radius:50%; display:inline-flex; align-items:center; justify-content:center; font-size:.8rem; font-weight:700; color:#fff; margin-top:.15rem; }
+.ta-panel__body > :first-child { margin-top:0; } .ta-panel__body > :last-child { margin-bottom:0; }
+.ta-panel__body { min-width:0; }
+.ta-panel--info    { background:#e9f2ff; border-color:#cce0ff; color:#0b2a5b; } .ta-panel--info .ta-panel__icon { background:#1868db; }
+.ta-panel--note    { background:#f3f0ff; border-color:#dfd8fd; color:#352c63; } .ta-panel--note .ta-panel__icon { background:#6e5dc6; }
+.ta-panel--warning { background:#fff7d6; border-color:#f8e6a0; color:#533f04; } .ta-panel--warning .ta-panel__icon { background:#b38600; }
+.ta-panel--success { background:#dcfff1; border-color:#baf3db; color:#164b35; } .ta-panel--success .ta-panel__icon { background:#1f845a; }
+.ta-panel--eisen   { background:var(--c-groen-bg); color:var(--c-groen-fg); display:block; }
+[data-theme="dark"] .ta-panel--info { background:#14284a; color:#cfe0f7; border-color:#24406e; }
+[data-theme="dark"] .ta-panel--note { background:#2a2350; color:#ddd6ff; border-color:#3d3470; }
+[data-theme="dark"] .ta-panel--warning { background:#3d3206; color:#f8e6a0; border-color:#5c4b0a; }
+[data-theme="dark"] .ta-panel--success { background:#0f3a29; color:#baf3db; border-color:#1c5a40; }
+
+/* navigatie: inklappen (desktop) en uitschuiven (mobiel) */
+.ta__nav { position:sticky; }
+.ta__collapse { position:absolute; right:.5rem; top:.85rem; width:26px; height:26px; border-radius:50%; border:1px solid var(--border); background:var(--surface); color:var(--muted); cursor:pointer; line-height:1; z-index:2; }
+.ta__navhead { padding-right:2rem; }
+.ta.nav-collapsed { grid-template-columns:44px minmax(0,1fr) 240px; }
+.ta.nav-collapsed .ta__nav > :not(.ta__collapse) { display:none; }
+.ta.nav-collapsed .ta__collapse { transform:rotate(180deg); right:.55rem; }
+.ta__navtoggle { display:none; }
+@media (max-width:1200px){ .ta.nav-collapsed { grid-template-columns:44px minmax(0,1fr); } }
+@media (max-width:820px){
+  .ta, .ta.nav-collapsed { grid-template-columns:1fr; }
+  .ta__navtoggle { display:block; position:sticky; top:64px; z-index:20; width:100%; text-align:left; padding:.6rem 1rem; border:none; border-bottom:1px solid var(--border); background:var(--surface); color:var(--text); font:inherit; font-weight:600; cursor:pointer; }
+  .ta__nav { position:fixed; top:64px; left:0; bottom:0; width:min(86vw,340px); height:auto; max-height:none; z-index:30; transform:translateX(-105%); transition:transform .2s; box-shadow:var(--shadow); border-right:1px solid var(--border); }
+  .ta.nav-open .ta__nav { transform:none; }
+  .ta__collapse { display:none; }
+  .ta.nav-collapsed .ta__nav > :not(.ta__collapse) { display:revert; }
+}
+
+.ta-panel--banner { display:block; }
+@media (max-width:820px){
+  .ta__navtoggle { top:var(--hdr,64px); }
+  .ta__nav { top:var(--hdr,64px); }
+}

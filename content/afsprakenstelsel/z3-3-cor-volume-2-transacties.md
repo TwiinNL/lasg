@@ -1,7 +1,7 @@
 ---
 title: "Z3.3 | Cor Volume 2 - Transactions"
 slug_ta: "z3-3-cor-volume-2-transacties"
-weight: 215
+weight: 229
 parent: "z3-cor-implementatiewijzer-correspondentie"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z3-cor-implementatiewijzer-correspondentie"]
 prev: "z3-2-2-cor-correspondence-implementation"
@@ -17,3 +17,5 @@ The correspondence is communicated using the transactions described under this p
 * [Z3.3.4 \| Twiin-04 \| Search Cor Resource(s)](/afsprakenstelsel/z3-3-4-twiin-04-search-cor-resource-s/)
 * [Z3.3.5 \| Twiin-05 \| Retrieve Cor Resource](/afsprakenstelsel/z3-3-5-twiin-05-retrieve-cor-resource/)
 * [Z3.3.7 \| Twiin-07 \| Token Request](/afsprakenstelsel/z3-3-7-twiin-07-token-request/)
+
+{{< child-pages >}}

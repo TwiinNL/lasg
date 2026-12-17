@@ -1,7 +1,7 @@
 ---
 title: "8.1.3 | Aansluiten GTK Beheerder"
 slug_ta: "8-1-3-aansluiten-gtk-beheerder"
-weight: 75
+weight: 83
 parent: "8-1-aansluiten"
 ancestors: ["8-diensten", "8-1-aansluiten"]
 prev: "8-1-2-aansluiten-twiin-dienstverlener"

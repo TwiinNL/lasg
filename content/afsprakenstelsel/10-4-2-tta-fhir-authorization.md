@@ -1,7 +1,7 @@
 ---
 title: "10.4.2 | TTA FHIR - Authorization"
 slug_ta: "10-4-2-tta-fhir-authorization"
-weight: 113
+weight: 121
 parent: "10-4-kern-volume-1b-technical-agreements-gf"
 ancestors: ["10-technische-kern", "10-4-kern-volume-1b-technical-agreements-gf"]
 prev: "pve-identificatie-en-authenticatie"
@@ -9,7 +9,9 @@ next: "pve-autorisatie"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/10-4-2-tta-fhir-authorization.md"
 stelselversie: "2.0.0"
 ---
-Attention! The specifications and requirements in this chapter are still a specific implementation for the Notified Pull communication pattern and have not yet been generalized to work for other communication patterns.
+> [!INFO]
+>
+> Attention! The specifications and requirements in this chapter are still a specific implementation for the Notified Pull communication pattern and have not yet been generalized to work for other communication patterns.
 
 ## Resource server authorization: OAuth 2.0
 

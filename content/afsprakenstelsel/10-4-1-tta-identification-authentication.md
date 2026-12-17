@@ -1,7 +1,7 @@
 ---
 title: "10.4.1 | TTA - Identification & Authentication"
 slug_ta: "10-4-1-tta-identification-authentication"
-weight: 111
+weight: 119
 parent: "10-4-kern-volume-1b-technical-agreements-gf"
 ancestors: ["10-technische-kern", "10-4-kern-volume-1b-technical-agreements-gf"]
 prev: "10-4-kern-volume-1b-technical-agreements-gf"

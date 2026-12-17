@@ -1,7 +1,7 @@
 ---
 title: "Z1.5.9 | BgZ: Loggingeisen"
 slug_ta: "z1-5-9-bgz-loggingeisen"
-weight: 204
+weight: 218
 parent: "z1-5-bgz-eisen"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-5-bgz-eisen"]
 prev: "z1-5-8-bgz-routeringseisen"

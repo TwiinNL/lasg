@@ -1,10 +1,10 @@
 ---
 title: "3 | Missie, visie en doelstellingen"
 slug_ta: "3-missie-visie-doelstellingen"
-weight: 41
+weight: 49
 parent: "ta200"
 ancestors: []
-prev: "2-release-informatie"
+prev: "voorgaande-releases"
 next: "4-architectuur"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/3-missie-visie-doelstellingen.md"
 stelselversie: "2.0.0"

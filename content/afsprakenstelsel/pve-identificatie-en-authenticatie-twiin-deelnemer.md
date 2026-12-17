@@ -1,7 +1,7 @@
 ---
 title: "PvE | Identificatie en authenticatie Twiin Deelnemer"
 slug_ta: "pve-identificatie-en-authenticatie-twiin-deelnemer"
-weight: 159
+weight: 173
 parent: "eisen-twiin-deelnemer"
 ancestors: ["twiin-implementatiewijzer-generiek", "eisen-twiin-deelnemer"]
 prev: "eisen-twiin-deelnemer"

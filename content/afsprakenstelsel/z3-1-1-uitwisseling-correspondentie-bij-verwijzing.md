@@ -1,7 +1,7 @@
 ---
 title: "Z3.1.1 | Uitwisseling correspondentie bij verwijzing of overdracht"
 slug_ta: "z3-1-1-uitwisseling-correspondentie-bij-verwijzing"
-weight: 209
+weight: 223
 parent: "z3-1-cor-volume-0-functioneel-overzicht"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z3-cor-implementatiewijzer-correspondentie", "z3-1-cor-volume-0-functioneel-overzicht"]
 prev: "z3-1-cor-volume-0-functioneel-overzicht"
@@ -10,7 +10,9 @@ bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-1-1-uitwisseling-cor
 stelselversie: "2.0.0"
 ---
 Deze pagina beschrijft de uitwisseling in het geval van het versturen van de Correspondentie behorende bij een verwijzing of overdracht. De [Z3.2.1 \| Cor TTA Exchanging correspondence - FHIR Notified Pull](/afsprakenstelsel/z3-2-1-cor-tta-exchanging-correspondence-fhir-noti/) beschrijft de technische invulling van deze uitwisseling binnen Twiin.
-Gebaseerd op het functionele ontwerp Nictiz: <https://informatiestandaarden.nictiz.nl/wiki/BgZ:V1.0_BgZ_MSZ_Informatiestandaard#Use_case_1:_Uitwisseling_BgZ_bij_verwijzing_of_overdracht>
+
+> [!INFO]
+> Gebaseerd op het functionele ontwerp Nictiz: <https://informatiestandaarden.nictiz.nl/wiki/BgZ:V1.0_BgZ_MSZ_Informatiestandaard#Use_case_1:_Uitwisseling_BgZ_bij_verwijzing_of_overdracht>
 
 ## Doel en relevantie
 

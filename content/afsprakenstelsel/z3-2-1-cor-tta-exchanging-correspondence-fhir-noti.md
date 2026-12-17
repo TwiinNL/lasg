@@ -1,7 +1,7 @@
 ---
 title: "Z3.2.1 | Cor TTA Exchanging correspondence - FHIR Notified Pull"
 slug_ta: "z3-2-1-cor-tta-exchanging-correspondence-fhir-noti"
-weight: 211
+weight: 225
 parent: "z3-2-cor-volume-1-twiin-technical-agreement"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z3-cor-implementatiewijzer-correspondentie", "z3-2-cor-volume-1-twiin-technical-agreement"]
 prev: "z3-2-cor-volume-1-twiin-technical-agreement"
@@ -10,7 +10,9 @@ bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-2-1-cor-tta-exchangi
 stelselversie: "2.0.0"
 ---
 For this use-case the exchange pattern Notified Pull with FHIR is used. Below you will find the description of this exchange pattern.
-Original page can be found at [10.3.1 \| TTA FHIR - Notified pull](/afsprakenstelsel/10-3-1-tta-fhir-notified-pull/)
+
+> [!NOTE]
+> Original page can be found at [10.3.1 \| TTA FHIR - Notified pull](/afsprakenstelsel/10-3-1-tta-fhir-notified-pull/)
 
 This Twiin Technical Agreement (TTA) describes and specifies the technical responsibilities to which parties agree when connecting to exchange transactions to facilitate the Notified Pull. This TTA is based on the [TA Notified Pull](https://www.twiin.nl/tanp), with the normative specifications remaining unchanged. The informative specifications, however, have been described using a specific implementation.
 

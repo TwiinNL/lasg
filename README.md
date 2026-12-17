@@ -80,7 +80,7 @@ De import leest een export van de Scroll-site (alle `.md`-pagina's, de paginaboo
 Interne Scroll-links worden links binnen deze site (ankers mee). Links naar een eis-anker gaan naar de eis-kaart; externe links blijven ongewijzigd.
 
 ```bash
-python3 -I scripts/import_ta200_site.py ta200-export.json
+python3 -I scripts/import_ta200_site.py ta200-export2.json
 ```
 
 De export (`ta200-export.json`, staat in `.gitignore`) is gemaakt in een browser op afsprakenstelsel.twiin.nl: alle `…/normatief/ta200/*.md` ophalen door links te volgen, plus de paginaboom uit de HTML en de afbeeldingen als data-URL. Let op: de import overschrijft `content/afsprakenstelsel/` en `content/eisen/`. Bewerk na de migratie in het CMS en importeer niet opnieuw.

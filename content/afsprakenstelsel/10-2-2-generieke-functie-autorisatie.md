@@ -1,7 +1,7 @@
 ---
 title: "10.2.2 | Generieke functie - Autorisatie"
 slug_ta: "10-2-2-generieke-functie-autorisatie"
-weight: 99
+weight: 107
 parent: "10-2-kern-volume-0b-generieke-functies"
 ancestors: ["10-technische-kern", "10-2-kern-volume-0b-generieke-functies"]
 prev: "10-2-1-generieke-functie-identificatie-en-authenti"

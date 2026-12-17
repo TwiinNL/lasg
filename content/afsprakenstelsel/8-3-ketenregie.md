@@ -1,7 +1,7 @@
 ---
 title: "8.3 | Ketenregie"
 slug_ta: "8-3-ketenregie"
-weight: 80
+weight: 88
 parent: "8-diensten"
 ancestors: ["8-diensten"]
 prev: "8-2-2-validatie-gtk"

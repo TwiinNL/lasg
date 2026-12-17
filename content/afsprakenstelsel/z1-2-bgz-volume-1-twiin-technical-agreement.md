@@ -1,7 +1,7 @@
 ---
 title: "Z1.2 | BgZ Volume 1 - Twiin Technical Agreement"
 slug_ta: "z1-2-bgz-volume-1-twiin-technical-agreement"
-weight: 175
+weight: 189
 parent: "z1-bgz-implementatiewijzer-basisgegevensset-zorg"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg"]
 prev: "z1-1-2-opvraging-bgz-bij-eerdere-behandelaar"
@@ -23,3 +23,5 @@ Due to the nature of the dataset, the natural pull is the exchange pattern direc
 * [Z1.2.2 \| TTA Retrieving BgZ - FHIR Direct Pull (Informative)](/afsprakenstelsel/z1-2-2-tta-retrieving-bgz-fhir-direct-pull/)
 * [Z1.2.3 \| TTA Retrieving BgZ - SOAP Indexed Pull](/afsprakenstelsel/z1-2-3-tta-retrieving-bgz-soap-indexed-pull/)
 * [Z1.2.4 \| TTA Exchanging BgZ - SOAP PUSH](/afsprakenstelsel/z1-2-4-tta-exchanging-bgz-soap-push/)
+
+{{< child-pages >}}

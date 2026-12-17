@@ -1,7 +1,7 @@
 ---
 title: "Eisen GTK"
 slug_ta: "eisen-gtk"
-weight: 162
+weight: 176
 parent: "twiin-implementatiewijzer-generiek"
 ancestors: ["twiin-implementatiewijzer-generiek"]
 prev: "pve-netwerkbeveiliging-twiin-deelnemer"
@@ -18,3 +18,5 @@ Dit onderdeel bevat verschillende Programma's van Eisen (PvE) waarin functionele
 * [PvE \| Adressering GTK](/afsprakenstelsel/pve-adressering-gtk/)
 * [PvE \| Routering GTK (Trial)](/afsprakenstelsel/pve-routering-gtk/)
 * [PvE \| Netwerkbeveiliging GTK](/afsprakenstelsel/eisen-netwerkbeveiliging/)
+
+{{< child-pages >}}

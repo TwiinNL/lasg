@@ -1,7 +1,7 @@
 ---
 title: "8 | Diensten"
 slug_ta: "8-diensten"
-weight: 71
+weight: 79
 parent: "ta200"
 ancestors: []
 prev: "7-4-informatiebeveiligingsbeleid"
@@ -28,3 +28,5 @@ Diensten zoals uitgewerkt in dit hoofdstuk 8 zijn ingericht op basis van de volg
 * [8.3 \| Ketenregie](/afsprakenstelsel/8-3-ketenregie/)
 * [8.4 \| Risicoanalyse](/afsprakenstelsel/8-4-risicoanalyse/)
 * [8.5 \| Handhaving](/afsprakenstelsel/8-5-handhaving/)
+
+{{< child-pages >}}

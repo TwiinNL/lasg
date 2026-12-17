@@ -1,7 +1,7 @@
 ---
 title: "Z1.1 | BgZ Volume 0 - Functioneel overzicht"
 slug_ta: "z1-1-bgz-volume-0-functioneel-overzicht"
-weight: 172
+weight: 186
 parent: "z1-bgz-implementatiewijzer-basisgegevensset-zorg"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg"]
 prev: "z1-bgz-implementatiewijzer-basisgegevensset-zorg"
@@ -56,3 +56,5 @@ Binnen het Twiin Afsprakenstelsel hergebruiken we graag relevante informatie. [W
 Deze zijn overgenomen in de onderliggende pagina's.
 * [Z1.1.1 \| Uitwisseling BgZ bij verwijzing of overdracht](/afsprakenstelsel/z1-1-1-uitwisseling-bgz-bij-verwijzing-of-overdrac/)
 * [Z1.1.2 \| Opvraging BgZ bij eerdere behandelaar](/afsprakenstelsel/z1-1-2-opvraging-bgz-bij-eerdere-behandelaar/)
+
+{{< child-pages >}}

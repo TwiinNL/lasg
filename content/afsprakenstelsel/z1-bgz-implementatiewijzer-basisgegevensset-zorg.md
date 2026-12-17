@@ -1,7 +1,7 @@
 ---
 title: "Z1 | BgZ: Implementatiewijzer Basisgegevensset Zorg"
 slug_ta: "z1-bgz-implementatiewijzer-basisgegevensset-zorg"
-weight: 171
+weight: 185
 parent: "twiin-implementatiewijzer-zorgtoepassingen"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen"]
 prev: "twiin-implementatiewijzer-zorgtoepassingen"

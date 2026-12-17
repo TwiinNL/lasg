@@ -1,7 +1,7 @@
 ---
 title: "6.6.1 | Reglement Overlegtafels"
 slug_ta: "6-6-1-reglement-overlegtafels"
-weight: 63
+weight: 71
 parent: "6-6-reglementen"
 ancestors: ["6-governance", "6-6-reglementen"]
 prev: "6-6-reglementen"

@@ -1,7 +1,7 @@
 ---
 title: "10.6.5 | Addressing - ZORG-AB Transacties"
 slug_ta: "10-6-5-addressering-zorg-ab-transacties"
-weight: 150
+weight: 162
 parent: "10-6-kern-volume-2b-transactions-gf"
 ancestors: ["10-technische-kern", "10-6-kern-volume-2b-transactions-gf"]
 prev: "ihe-iti-82-retrieve-syslog-event"
@@ -10,7 +10,9 @@ bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/10-6-5-addressering-zor
 stelselversie: "2.0.0"
 ---
 Beschreven in de "VZVZ ZORG-AB Implementatiehandleiding".
-Dit is een externe transactie. Zie voor meer informatie: <https://www.vzvz.nl/diensten/gemeenschappelijke-diensten/zorg-ab/implementeren-leveranciers>
+
+> [!NOTE]
+> Dit is een externe transactie. Zie voor meer informatie: <https://www.vzvz.nl/diensten/gemeenschappelijke-diensten/zorg-ab/implementeren-leveranciers>
 
 Binnen Twiin worden de volgende transacties gebruikt:
 

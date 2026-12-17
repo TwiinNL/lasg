@@ -1,7 +1,7 @@
 ---
 title: "PvE | Toestemming"
 slug_ta: "pve-toestemming"
-weight: 116
+weight: 124
 parent: "10-4-3-tta-patient-consent"
 ancestors: ["10-technische-kern", "10-4-kern-volume-1b-technical-agreements-gf", "10-4-3-tta-patient-consent"]
 prev: "10-4-3-tta-patient-consent"

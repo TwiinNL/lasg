@@ -12,6 +12,15 @@
     const a = item.querySelector('a'); if (a) a.setAttribute('aria-current', 'page');
     requestAnimationFrame(() => { const r = item.getBoundingClientRect(); const box = root.querySelector('.ta__nav'); if (r.top > box.clientHeight * 0.6) box.scrollTop += r.top - box.clientHeight / 3; });
   }
+  const hdr = document.querySelector('.site-header');
+  const setH = () => document.documentElement.style.setProperty('--hdr', (hdr ? hdr.offsetHeight : 64) + 'px');
+  setH(); window.addEventListener('resize', setH);
+  // mobiel: uitschuifmenu; desktop: navigatie inklappen (onthouden)
+  const tog = document.querySelector('.ta__navtoggle');
+  tog && tog.addEventListener('click', () => { const open = root.classList.toggle('nav-open'); tog.setAttribute('aria-expanded', open); });
+  const col = root.querySelector('.ta__collapse');
+  try { if (localStorage.getItem('ta-nav-collapsed') === '1') root.classList.add('nav-collapsed'); } catch (e) {}
+  col && col.addEventListener('click', () => { const c = root.classList.toggle('nav-collapsed'); try { localStorage.setItem('ta-nav-collapsed', c ? '1' : '0'); } catch (e) {} });
   // filter
   const f = root.querySelector('.ta__filter');
   f && f.addEventListener('input', () => {

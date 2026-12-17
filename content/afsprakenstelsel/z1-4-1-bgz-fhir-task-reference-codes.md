@@ -1,7 +1,7 @@
 ---
 title: "Z1.4.1 | BgZ: FHIR Task reference codes"
 slug_ta: "z1-4-1-bgz-fhir-task-reference-codes"
-weight: 191
+weight: 205
 parent: "z1-4-bgz-volume-3-content"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-4-bgz-volume-3-content"]
 prev: "z1-4-bgz-volume-3-content"
@@ -9,7 +9,9 @@ next: "z1-4-2-bgz-fhir-workflow-task-implementation"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z1-4-1-bgz-fhir-task-reference-codes.md"
 stelselversie: "2.0.0"
 ---
-This list contains the SNOMED CT and LOINC codes for typing Task.input as described in [Z1.3.1 \| Twiin-01 \| Send BgZ Notification Task](/afsprakenstelsel/z1-3-1-twiin-01-send-bgz-notification-task/), where FHIR profile typing is preferred. The list will be withdrawn when 10.3.1 \| TTA FHIR - Harmonized Notified Pull (v2.x) is included in the Twiin afsprakenstelsel.
+> [!WARNING]
+>
+> This list contains the SNOMED CT and LOINC codes for typing Task.input as described in [Z1.3.1 \| Twiin-01 \| Send BgZ Notification Task](/afsprakenstelsel/z1-3-1-twiin-01-send-bgz-notification-task/), where FHIR profile typing is preferred. The list will be withdrawn when 10.3.1 \| TTA FHIR - Harmonized Notified Pull (v2.x) is included in the Twiin afsprakenstelsel.
 
 Every input reference in the FHIR Tasks for BgZ can be coded specific to the part. The codes of all HCIMs used in the BgZ are in the table below.
 

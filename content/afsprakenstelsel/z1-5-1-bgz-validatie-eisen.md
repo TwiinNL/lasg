@@ -1,7 +1,7 @@
 ---
 title: "Z1.5.1 | BgZ: Validatie-eisen"
 slug_ta: "z1-5-1-bgz-validatie-eisen"
-weight: 196
+weight: 210
 parent: "z1-5-bgz-eisen"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-5-bgz-eisen"]
 prev: "z1-5-bgz-eisen"
@@ -84,7 +84,11 @@ De eisen hieronder zijn validatie-eisen geldend voor de BgZ. Toelichting over de
 |---|---|
 | **Status** | Normatief |
 | **Omschrijving** | GTK Ontvanger MOET een Notificatie-task die voldoet aan het afgesproken profiel kunnen interpreteren. |
-| **Toelichting** | Voor typering van Task.input met SNOMED CT- of LOINC-codes geldt de lijst in Z1.4.1. Deze lijst vervalt bij opname van de TTA FHIR - Harmonized Notified Pull (v2.x); typering op FHIR-profiel heeft de voorkeur (zie Z1.3.1). |
+| **Toelichting** | Voor typering van Task.input met SNOMED CT- of LOINC-codes geldt de lijst in Z1.4.1.
+
+> [!INFO]
+> Deze lijst vervalt bij opname van de TTA FHIR - Harmonized Notified Pull (v2.x); typering op FHIR-profiel heeft de voorkeur (zie Z1.3.1).                                                                                                     |
+
 | **Vereiste** | MOET |
 | **Rol** | GTK |
 | **Actor** | GTK Ontvanger |

@@ -17,7 +17,7 @@ ingang_stelselversie: "2.0.0"
 versie: "1.0"
 beheerder: ["Twiin"]
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-logging.md"
-opgenomen_in: ["pve-logging", "pve-logging-gtk", "z1-5-9-bgz-loggingeisen"]
+opgenomen_in: ["pve-logging", "pve-logging-gtk", "z1-5-9-bgz-loggingeisen", "z3-5-9-cor-loggingeisen"]
 relaties:
   - { type: geldt_voor, doel: TW-ZT-BGZC }
 wijzigingssoort: "redactioneel"

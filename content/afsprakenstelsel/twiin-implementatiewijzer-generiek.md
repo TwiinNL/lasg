@@ -1,7 +1,7 @@
 ---
 title: "Twiin Implementatiewijzer Generiek"
 slug_ta: "twiin-implementatiewijzer-generiek"
-weight: 157
+weight: 171
 parent: "ta200"
 ancestors: []
 prev: "11-register-landelijke-afspraken"
@@ -20,3 +20,5 @@ In de onderliggende pagina's zijn functionele en technische eisen beschreven om 
 * [Eisen GTK](/afsprakenstelsel/eisen-gtk/)
 
 Dit zijn specifieke weergaves van verschillende eisen vanuit het stelsel, gebundeld per rol.
+
+{{< child-pages >}}

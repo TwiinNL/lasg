@@ -1,7 +1,7 @@
 ---
 title: "Z1.2.1.2 | BgZ: Authentication & Authorization"
 slug_ta: "z1-2-1-2-bgz-authentication-authorization"
-weight: 178
+weight: 192
 parent: "z1-2-1-tta-exchanging-bgz-fhir-notified-pull"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-2-bgz-volume-1-twiin-technical-agreement", "z1-2-1-tta-exchanging-bgz-fhir-notified-pull"]
 prev: "z1-2-1-1-bgz-data-interactions"
@@ -9,8 +9,13 @@ next: "z1-2-1-3-bgz-routing"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z1-2-1-2-bgz-authentication-authorization.md"
 stelselversie: "2.0.0"
 ---
-Original page can be found at: [10.4.2 \| TTA FHIR - Authorization](/afsprakenstelsel/10-4-2-tta-fhir-authorization/)
-Attention! The specifications and requirements in this chapter are still a specific implementation for the Notified Pull communication pattern and have not yet been generalized to work for other communication patterns.
+> [!NOTE]
+>
+> Original page can be found at: [10.4.2 \| TTA FHIR - Authorization](/afsprakenstelsel/10-4-2-tta-fhir-authorization/)
+>
+
+> [!INFO]
+> Attention! The specifications and requirements in this chapter are still a specific implementation for the Notified Pull communication pattern and have not yet been generalized to work for other communication patterns.
 
 ## Resource server authorization: OAuth 2.0
 

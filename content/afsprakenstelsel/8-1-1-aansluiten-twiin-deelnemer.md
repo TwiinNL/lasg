@@ -1,7 +1,7 @@
 ---
 title: "8.1.1 | Aansluiten Twiin Deelnemer"
 slug_ta: "8-1-1-aansluiten-twiin-deelnemer"
-weight: 73
+weight: 81
 parent: "8-1-aansluiten"
 ancestors: ["8-diensten", "8-1-aansluiten"]
 prev: "8-1-aansluiten"

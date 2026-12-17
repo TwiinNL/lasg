@@ -1,11 +1,11 @@
 ---
 title: "10.5.8 | IHE ITI-39 | Cross Gateway Retrieve"
 slug_ta: "10-5-8-ihe-iti-39-cross-gateway-retrieve"
-weight: 134
+weight: 143
 parent: "10-5-kern-volume-2a-transactions-cp"
 ancestors: ["10-technische-kern", "10-5-kern-volume-2a-transactions-cp"]
-prev: "10-5-7-ihe-iti-38-cross-gateway-query"
-next: "10-5-9-ihe-rad-75-cross-gateway-retrieve-imaging-d"
+prev: "ihe-iti-38-examples"
+next: "ihe-iti-39-examples"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/10-5-8-ihe-iti-39-cross-gateway-retrieve.md"
 stelselversie: "2.0.0"
 ---
@@ -17,7 +17,8 @@ This transaction is used by the Requesting GTK to retrieve one of more documents
 
 ![10.5.8 IHE ITI-39 Cross Gateway Retrieve.bmp](/images/ta200/fb2716f8-10.5.8-IHE-ITI-39-Cross-Gateway-Retrieve.bmp)
 
-This transaction uses SOAP v1.2 and Synchronous Web Services.
+> [!INFO]
+> This transaction uses SOAP v1.2 and Synchronous Web Services.
 
 ## Referenced standards
 
@@ -33,7 +34,8 @@ Implementers of this transaction shall comply with all requirements described in
 
 ### Cross Gateway Retrieve
 
-For more technical specification, see the original document: <https://profiles.ihe.net/ITI/TF/Volume2/ITI-39.html>
+> [!NOTE]
+> For more technical specification, see the original document: <https://profiles.ihe.net/ITI/TF/Volume2/ITI-39.html>
 
 NB: This transaction is always performed in combination with the [transaction ITI-40](/afsprakenstelsel/ihe-iti-40-provide-x-user-assertion/) where user data is added in a SAML token.
 

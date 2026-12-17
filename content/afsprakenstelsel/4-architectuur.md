@@ -1,7 +1,7 @@
 ---
 title: "4 | Architectuur"
 slug_ta: "4-architectuur"
-weight: 42
+weight: 50
 parent: "ta200"
 ancestors: []
 prev: "3-missie-visie-doelstellingen"

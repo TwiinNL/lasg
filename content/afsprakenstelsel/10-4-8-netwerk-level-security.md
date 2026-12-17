@@ -1,7 +1,7 @@
 ---
 title: "10.4.8 | Network level security"
 slug_ta: "10-4-8-netwerk-level-security"
-weight: 124
+weight: 132
 parent: "10-4-kern-volume-1b-technical-agreements-gf"
 ancestors: ["10-technische-kern", "10-4-kern-volume-1b-technical-agreements-gf"]
 prev: "10-4-7-tta-localisation"

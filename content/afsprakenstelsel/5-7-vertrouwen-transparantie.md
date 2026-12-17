@@ -1,7 +1,7 @@
 ---
 title: "5.7 | Vertrouwen: Transparantie"
 slug_ta: "5-7-vertrouwen-transparantie"
-weight: 55
+weight: 63
 parent: "5-vertrouwensmodel"
 ancestors: ["5-vertrouwensmodel"]
 prev: "5-6-vertrouwen-logging"

@@ -1,7 +1,7 @@
 ---
 title: "Z1.2.1.3 | BgZ: Routing (Trial)"
 slug_ta: "z1-2-1-3-bgz-routing"
-weight: 179
+weight: 193
 parent: "z1-2-1-tta-exchanging-bgz-fhir-notified-pull"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-2-bgz-volume-1-twiin-technical-agreement", "z1-2-1-tta-exchanging-bgz-fhir-notified-pull"]
 prev: "z1-2-1-2-bgz-authentication-authorization"
@@ -9,7 +9,9 @@ next: "z1-2-2-tta-retrieving-bgz-fhir-direct-pull"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z1-2-1-3-bgz-routing.md"
 stelselversie: "2.0.0"
 ---
-**Trial**
+> [!WARNING]
+>
+> **Trial**
 
 De generieke functie Routering staat als 'trail' implementatie in het Twiin Afsprakenstelsel. Dit betekent dat dit nog *niet normatief* is maar GTKs hier wel implementaties mee kunnen beproeven.
 

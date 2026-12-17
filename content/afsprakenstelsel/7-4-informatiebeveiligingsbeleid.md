@@ -1,7 +1,7 @@
 ---
 title: "7.4 | Informatiebeveiligingsbeleid"
 slug_ta: "7-4-informatiebeveiligingsbeleid"
-weight: 70
+weight: 78
 parent: "7-juridische-context"
 ancestors: ["7-juridische-context"]
 prev: "7-3-toepasselijke-normen"

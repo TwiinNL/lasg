@@ -1,7 +1,7 @@
 ---
 title: "10.5 | Kern Volume 2a - Transactions - CP"
 slug_ta: "10-5-kern-volume-2a-transactions-cp"
-weight: 126
+weight: 134
 parent: "10-technische-kern"
 ancestors: ["10-technische-kern"]
 prev: "pve-netwerkbeveiliging"

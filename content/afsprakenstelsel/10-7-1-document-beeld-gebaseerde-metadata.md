@@ -1,7 +1,7 @@
 ---
 title: "10.7.1 | Document/beeld gebaseerde Metadata"
 slug_ta: "10-7-1-document-beeld-gebaseerde-metadata"
-weight: 155
+weight: 169
 parent: "10-7-kern-volume-3-content"
 ancestors: ["10-technische-kern", "10-7-kern-volume-3-content"]
 prev: "10-7-kern-volume-3-content"
@@ -11,10 +11,11 @@ stelselversie: "2.0.0"
 ---
 ## Metadata geïndexeerde bevraging
 
-**Disclaimer**
-
-Voor de vulling van metadata is gebruik gemaakt van de Nictiz Metadataset: [XDS metadata - Nictiz](https://www.nictiz.nl/overzicht-van-standaarden/xds-metadata/). De Nictiz metadata set is document gebaseerd en niet 1 op 1 van toepassing op b.v. resource gebaseerde uitwisseling.
-**Disclaimer**
+> [!INFO]
+> **Disclaimer**
+>
+> Voor de vulling van metadata is gebruik gemaakt van de Nictiz Metadataset: [XDS metadata - Nictiz](https://www.nictiz.nl/overzicht-van-standaarden/xds-metadata/). De Nictiz metadata set is document gebaseerd en niet 1 op 1 van toepassing op b.v. resource gebaseerde uitwisseling.
+> **Disclaimer**
 
 Bij Twiin beschrijven we de transacties **tussen** de GTK's, dit betekent dat er achter een GTK niet bepaald wordt 'hoe' documenten geclassificeerd moeten worden. Wanneer een GTK een antwoord teruggeeft op een [ITI-38 query](/afsprakenstelsel/10-5-7-ihe-iti-38-cross-gateway-query/), wordt er verwacht dat onderstaande metadata toegepast wordt.
 

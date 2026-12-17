@@ -1,7 +1,7 @@
 ---
 title: "6.2 | Verklaring Twiin Dienstverlener"
 slug_ta: "6-2-verklaring-twiin-dienstverlener"
-weight: 58
+weight: 66
 parent: "6-governance"
 ancestors: ["6-governance"]
 prev: "6-1-deelnemersovereenkomst"

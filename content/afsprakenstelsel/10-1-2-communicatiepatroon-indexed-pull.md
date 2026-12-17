@@ -1,7 +1,7 @@
 ---
 title: "10.1.2 | Communicatiepatroon: Indexed Pull"
 slug_ta: "10-1-2-communicatiepatroon-indexed-pull"
-weight: 94
+weight: 102
 parent: "10-1-kern-volume-0a-communicatiepatroon-overview"
 ancestors: ["10-technische-kern", "10-1-kern-volume-0a-communicatiepatroon-overview"]
 prev: "10-1-1-communicatiepatroon-pull"
@@ -13,7 +13,8 @@ stelselversie: "2.0.0"
 
 Vanuit Twiin zijn verschillende communicatiepatronen beschreven voor gegevensuitwisseling. Hieronder staat een use case beschreven, waarin van het communicatiepatroon Index Pull gebruik kan worden gemaakt. Dit is een invulling van 'Ongericht Bevragen'.
 
-Een uroloog in ziekenhuis A wil alle reeds bekende labuitslagen van de patiënt die bij haar onder behandeling is opvragen, om hiermee een zo compleet mogelijk dossier voor de patiënt op te bouwen.
+> [!INFO]
+> Een uroloog in ziekenhuis A wil alle reeds bekende labuitslagen van de patiënt die bij haar onder behandeling is opvragen, om hiermee een zo compleet mogelijk dossier voor de patiënt op te bouwen.
 
 ## Applicatiediagram
 

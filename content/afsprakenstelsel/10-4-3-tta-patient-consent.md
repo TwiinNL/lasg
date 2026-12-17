@@ -1,7 +1,7 @@
 ---
 title: "10.4.3 | TTA - Patient Consent"
 slug_ta: "10-4-3-tta-patient-consent"
-weight: 115
+weight: 123
 parent: "10-4-kern-volume-1b-technical-agreements-gf"
 ancestors: ["10-technische-kern", "10-4-kern-volume-1b-technical-agreements-gf"]
 prev: "pve-autorisatie"

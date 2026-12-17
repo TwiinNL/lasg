@@ -1,7 +1,7 @@
 ---
 title: "10.5.4 | Twiin-04 | Search Resource(s)"
 slug_ta: "10-5-4-twiin-04-search-resource"
-weight: 130
+weight: 138
 parent: "10-5-kern-volume-2a-transactions-cp"
 ancestors: ["10-technische-kern", "10-5-kern-volume-2a-transactions-cp"]
 prev: "10-5-3-twiin-03-get-workflow-task"
@@ -10,27 +10,34 @@ bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/10-5-4-twiin-04-search-
 stelselversie: "2.0.0"
 ---
 This section describes the transaction of the retrieval of the FHIR® resources.
-In the communication pattern notified pull these resources are referenced in the input field of the Notification or Workflow Task.
 
-These input fields contain valueString in the input slice: query-available-resources.
+> [!NOTE]
+>
 
-## Scope
-
-![10.5.4 Twiin-04 Search Resource(s).bmp](/images/ta200/6c45a383-10.5.4-Twiin-04-Search-Resource-s).bmp?cb=bc057ec5db41db8f6bddbab51b2f1ad0)
-
-This transaction supports the request of resources by the Requesting GTK to the Resource Server.
-
-## Use Case Roles
-
-**Actor:**Requesting GTK
-
-**Role:**Sends a request for resources on behalf of a retrieving user
-In the communication pattern notified pull, this is the Receiving GTK.
+> [!NOTE]
+> In the communication pattern notified pull these resources are referenced in the input field of the Notification or Workflow Task.
+> >
+> > These input fields contain valueString in the input slice: query-available-resources.
+>
+> ## Scope
+>
+> ![10.5.4 Twiin-04 Search Resource(s).bmp](/images/ta200/6c45a383-10.5.4-Twiin-04-Search-Resource-s).bmp?cb=bc057ec5db41db8f6bddbab51b2f1ad0)
+>
+> This transaction supports the request of resources by the Requesting GTK to the Resource Server.
+>
+> ## Use Case Roles
+>
+> **Actor:**Requesting GTK
+>
+> **Role:**Sends a request for resources on behalf of a retrieving user
+> In the communication pattern notified pull, this is the Receiving GTK.
 
 **Actor:**Responding GTK
 
 **Role:** Processes the request and responds with the requested resources
-Note: In the communication pattern notified pull, this is the Sending GTK.
+
+> [!NOTE]
+> Note: In the communication pattern notified pull, this is the Sending GTK.
 
 ## Referenced Standards
 
@@ -44,13 +51,14 @@ The requesting GTK wants to obtain the resources that were referenced in the Tas
 
     GET [base]/<ResourceType>?parameter=value
 
-**Percent-encoding of query parameters**
-
-When constructing URLs that include query parameters (e.g., code=...), it is important to percent-encode any reserved characters that could cause syntactic ambiguity, in accordance with <https://datatracker.ietf.org/doc/html/rfc3986>.
-
-**Exception**
-
-The slash character (/) may appear unencoded in query parameter values, as it is explicitly allowed in the query component of a URI per RFC 3986 (see Appendix A), and is commonly accepted by web servers and FHIR implementations.
+> [!WARNING]
+> **Percent-encoding of query parameters**
+>
+> When constructing URLs that include query parameters (e.g., code=...), it is important to percent-encode any reserved characters that could cause syntactic ambiguity, in accordance with <https://datatracker.ietf.org/doc/html/rfc3986>.
+>
+> **Exception**
+>
+> The slash character (/) may appear unencoded in query parameter values, as it is explicitly allowed in the query component of a URI per RFC 3986 (see Appendix A), and is commonly accepted by web servers and FHIR implementations.
 
 The requesting GTK may provide the HTTP Accept header. Valid values for this header are *application/fhir+json* or *application/fhir+xml*. If none is set, the resource server will use its default.
 

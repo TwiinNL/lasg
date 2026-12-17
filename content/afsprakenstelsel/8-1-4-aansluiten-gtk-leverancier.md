@@ -1,7 +1,7 @@
 ---
 title: "8.1.4 | Aansluiten GTK Leverancier"
 slug_ta: "8-1-4-aansluiten-gtk-leverancier"
-weight: 76
+weight: 84
 parent: "8-1-aansluiten"
 ancestors: ["8-diensten", "8-1-aansluiten"]
 prev: "8-1-3-aansluiten-gtk-beheerder"

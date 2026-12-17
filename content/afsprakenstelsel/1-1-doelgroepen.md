@@ -12,9 +12,11 @@ stelselversie: "2.0.0"
 **Relevante onderdelen afsprakenstelsel per doelgroep**
 
 In dit hoofdstuk is per doelgroep aangegeven welke onderdelen van het Twiin Afsprakenstel vooral relevant zijn.
-**Gebruik van termen cliënt en patiënt**
 
-In dit afsprakenstelsel verwijst *cliënt* naar mensen die zorg ontvangen, ongeacht het zorgdomein. De term *patiënt* verwijst specifiek naar mensen in een medische behandelrelatie, bijvoorbeeld binnen de huisartsenzorg of ziekenhuiszorg.
+> [!INFO]
+> **Gebruik van termen cliënt en patiënt**
+>
+> In dit afsprakenstelsel verwijst *cliënt* naar mensen die zorg ontvangen, ongeacht het zorgdomein. De term *patiënt* verwijst specifiek naar mensen in een medische behandelrelatie, bijvoorbeeld binnen de huisartsenzorg of ziekenhuiszorg.
 
 | ****Doelgroep**** | ****Rol**** | ****Relevante onderdelen**** |
 | **Cliënten** | | [5 \| Vertrouwensmodel](/afsprakenstelsel/5-vertrouwensmodel/) |

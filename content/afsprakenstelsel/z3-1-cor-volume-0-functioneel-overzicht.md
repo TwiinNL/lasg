@@ -1,7 +1,7 @@
 ---
 title: "Z3.1 | Cor: Volume 0 - Functioneel overzicht"
 slug_ta: "z3-1-cor-volume-0-functioneel-overzicht"
-weight: 208
+weight: 222
 parent: "z3-cor-implementatiewijzer-correspondentie"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z3-cor-implementatiewijzer-correspondentie"]
 prev: "z3-cor-implementatiewijzer-correspondentie"

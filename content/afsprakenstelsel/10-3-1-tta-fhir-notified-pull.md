@@ -1,7 +1,7 @@
 ---
 title: "10.3.1 | TTA FHIR - Notified pull"
 slug_ta: "10-3-1-tta-fhir-notified-pull"
-weight: 107
+weight: 115
 parent: "10-3-kern-volume-1a-twiin-technical-agreements-cp"
 ancestors: ["10-technische-kern", "10-3-kern-volume-1a-twiin-technical-agreements-cp"]
 prev: "10-3-kern-volume-1a-twiin-technical-agreements-cp"

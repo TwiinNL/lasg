@@ -133,12 +133,15 @@ class Importer:
         self.pages = export["pages"]
         self.tree = export["tree"]
         self.images = export.get("images", {})
+        self.panels = export.get("panels", {})          # slug -> [{a: soort, b: [tekst per blok]}]
+        self.childpages = set(export.get("childpages", []))
         self.report = defaultdict(list)
         self.img_map = {}
         self.eisen = {}          # uid -> {title, rows, bron, pages:set}
         self.eis_anchor = {}     # (slug, anchor) -> uid
         self.parent, self.order = {}, []
         self.titles = {}
+        self.n_panels = 0
 
     # ---------- boom ----------
     def build_tree(self):
@@ -215,6 +218,87 @@ class Importer:
             text = text.replace(url, local)
         return text
 
+    # ---------- panelen (info/note/warning/success) ----------
+    @staticmethod
+    def plain(md):
+        t = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", md)
+        t = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", t)
+        t = re.sub(r"^\s*(?:[*+-]|\d+\.)\s+", "", t, flags=re.M)
+        t = re.sub(r"^#+\s*", "", t, flags=re.M)
+        t = t.replace("\\", "").replace("**", "").replace("`", "")
+        t = re.sub(r"(?<!\w)[*_](?!\s)|(?<!\s)[*_](?!\w)", "", t)
+        return re.sub(r"\s+", " ", t).strip().lower()
+
+    def wrap_panels(self, text, slug):
+        panels = self.panels.get(slug)
+        if not panels:
+            return text
+        blocks = re.split(r"\n{2,}", text)
+        plains = [self.plain(b) for b in blocks]
+        used = set()
+        for pnl in panels:
+            want = [self.plain(x) for x in pnl["b"] if self.plain(x)]
+            if not want:
+                continue
+            key = want[0][:60]
+            start = next((i for i, pl in enumerate(plains) if i not in used and pl and (pl.startswith(key) or key.startswith(pl[:60]))), None)
+            if start is None:
+                # Paneeltekst is in de export aan een alinea vastgeplakt: zoek op woorden en splits de alinea.
+                text2 = "\n\n".join(b for b in blocks if b != "")
+                span = self.find_span(text2, pnl["b"])
+                if not span:
+                    self.report["Paneel niet teruggevonden"].append(f"{slug}: {pnl['b'][0][:70]}")
+                    continue
+                a, z = span
+                kind = {"info": "INFO", "note": "NOTE", "warning": "WARNING", "success": "SUCCESS"}.get(pnl["a"], "INFO")
+                inner = text2[a:z].strip()
+                quoted = "\n".join(("> " + ln) if ln.strip() else ">" for ln in inner.split("\n"))
+                text2 = text2[:a].rstrip() + f"\n\n> [!{kind}]\n{quoted}\n\n" + text2[z:].lstrip()
+                blocks = re.split(r"\n{2,}", text2)
+                plains = [self.plain(b) for b in blocks]
+                used = {i for i, b in enumerate(blocks) if b.startswith("> [!")}
+                self.n_panels += 1
+                continue
+            joined, end = " ".join(want), start
+            while end + 1 < len(blocks) and plains[end + 1] and plains[end + 1][:50] in joined and (end + 1) not in used:
+                end += 1
+            kind = {"info": "INFO", "note": "NOTE", "warning": "WARNING", "success": "SUCCESS"}.get(pnl["a"], "INFO")
+            body = "\n\n".join(blocks[start:end + 1])
+            quoted = "\n".join(("> " + ln) if ln.strip() else ">" for ln in body.split("\n"))
+            blocks[start] = f"> [!{kind}]\n" + quoted
+            for i in range(start + 1, end + 1):
+                blocks[i] = ""
+            used.update(range(start, end + 1))
+            self.n_panels += 1
+        return "\n\n".join(b for b in blocks if b != "")
+
+    @staticmethod
+    def word_rx(words):
+        sep = r"(?:[^\w\n]|\]\([^)]*\)|\n(?!\n))+?"
+        return sep.join(re.escape(w) for w in words)
+
+    def find_span(self, text, blocks):
+        first = re.findall(r"\w+", blocks[0])[:6]
+        last = re.findall(r"\w+", blocks[-1])[-5:]
+        if len(first) < 3:
+            return None
+        m = re.search(self.word_rx(first), text)
+        if not m:
+            return None
+        a = m.start()
+        # begin op het begin van een eventueel opmaakteken/lijstitem op dezelfde regel
+        while a > 0 and text[a - 1] in "*_[`":
+            a -= 1
+        z = m.end()
+        if len(last) >= 3:
+            m2 = re.compile(self.word_rx(last)).search(text, a)
+            if m2:
+                z = m2.end()
+        # tot het einde van de zin/regel
+        nl = text.find("\n", z)
+        z = len(text) if nl == -1 else nl
+        return a, z
+
     # ---------- pagina's ----------
     def convert_page(self, slug):
         t = self.pages[slug]
@@ -228,7 +312,10 @@ class Importer:
             return f'{{{{< eis "{m.group(1)}" >}}}}\n'
         t = EIS_TABLE.sub(eis_repl, t)
         t = t.replace("<!-- -->", "")
+        t = self.wrap_panels(t, slug)
         t = self.rewrite_links(t, slug)
+        if slug in self.childpages:
+            t = t.rstrip() + "\n\n{{< child-pages >}}\n"
         # compacte tabellen
         out = []
         for line in t.splitlines():
@@ -369,7 +456,8 @@ class Importer:
         out = ["# Importrapport TA200 → LASG", "",
                f"- Pagina's: {npages}", f"- Afbeeldingen: {len(self.img_map)}",
                f"- Eis-tabellen vervangen door verwijzingen: {ntables}",
-               f"- Unieke eisen in het register: {len(self.eisen)}", "",
+               f"- Unieke eisen in het register: {len(self.eisen)}",
+               f"- Panelen (info/note/warning/success) teruggezet: {self.n_panels} van {sum(len(v) for v in self.panels.values())}", "",
                "Bij dubbele eisen is de bron gekozen in deze volgorde: algemene PvE-pagina > PvE per rol > eisen-pagina > zorgtoepassing.", ""]
         for k, v in self.report.items():
             out += [f"## {k} ({len(v)})", ""] + [f"- {x}" for x in v] + [""]

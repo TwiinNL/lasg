@@ -1,7 +1,7 @@
 ---
 title: "PvE | Adressering"
 slug_ta: "pve-adressering"
-weight: 120
+weight: 128
 parent: "10-4-5-tta-addressing"
 ancestors: ["10-technische-kern", "10-4-kern-volume-1b-technical-agreements-gf", "10-4-5-tta-addressing"]
 prev: "10-4-5-tta-addressing"

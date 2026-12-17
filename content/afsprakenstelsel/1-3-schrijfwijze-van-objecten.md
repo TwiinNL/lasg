@@ -34,7 +34,11 @@ Objecten die zijn opgenomen in Twiin kennen verschillende attributen om helderhe
 | Omschrijving | Omschrijving van het object met vereiste-niveau in de lopende tekst. | |
 | Toelichting | Toelichting op het object met mogelijk aanvullende eisen, maatregelen en best practices. | |
 | Vereiste | Deze waarde geeft het vereiste-niveau aan van het object. Zie hiervoor [Vereiste-niveaus](/afsprakenstelsel/1-3-schrijfwijze-van-objecten/#vereiste-niveaus). | MOET ZOU MOETEN MAG NIET ZOU NIET MOETEN MAG |
-| Implicatie bij toepassing | Aanvullende informatie wanneer het object onderdeel is van een (zorg)toepassing, zoals BgZ. Als aanvullende informatie beschikbaar is, zal dit attribuut zichtbaar zijn. | |
+| Implicatie bij toepassing | Aanvullende informatie wanneer het object onderdeel is van een (zorg)toepassing, zoals BgZ.
+
+> [!INFO]
+> Als aanvullende informatie beschikbaar is, zal dit attribuut zichtbaar zijn.                                                                                                                                                                                                                                                                            |                                                                                                                                                                                     |
+
 | Rol | Niet elk object is van toepassing bij elke rol. Het atribuut 'rol' geeft duiding aan wie dit dient te ondersteunen of implementeren. | GTK GTK Beheerder GTK LEVERANCIER Twiin Organisatie Twiin Deelnemer Twiin Dienstverlener |
 | Bedrijfsrol | Bij een toepassing kunnen ook aanvullende rollen betrokken zijn. Deze worden weergegeven via dit attribuut. | Nieuwe behandelaar Verwijzer Dossierhouder |
 | Functie (F) | Dit attribuut geeft aan op welke generieke functie het object betrekking heeft. | Identificatie Authenticatie Autorisatie Behandelrelatie Toestemming Logging Adressering Localisatie Transparantie Netwerkbeveiliging Routering |

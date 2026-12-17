@@ -1,7 +1,7 @@
 ---
 title: "8.2 | Valideren"
 slug_ta: "8-2-valideren"
-weight: 77
+weight: 85
 parent: "8-diensten"
 ancestors: ["8-diensten"]
 prev: "8-1-4-aansluiten-gtk-leverancier"
@@ -15,3 +15,5 @@ In de onderliggende pagina's staat een korte omschrijving van de dienst en de to
 
 * [8.2.1 \| Validatie Twiin Deelnemer](/afsprakenstelsel/8-2-1-validatie-twiin-deelnemer/)
 * [8.2.2 \| Validatie GTK](/afsprakenstelsel/8-2-2-validatie-gtk/)
+
+{{< child-pages >}}

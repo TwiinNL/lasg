@@ -1,7 +1,7 @@
 ---
 title: "Z1.5.2 | BgZ: Ketentest-eisen"
 slug_ta: "z1-5-2-bgz-ketentest-eisen"
-weight: 197
+weight: 211
 parent: "z1-5-bgz-eisen"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-5-bgz-eisen"]
 prev: "z1-5-1-bgz-validatie-eisen"

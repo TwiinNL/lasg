@@ -1,7 +1,7 @@
 ---
 title: "8.1 | Aansluiten"
 slug_ta: "8-1-aansluiten"
-weight: 72
+weight: 80
 parent: "8-diensten"
 ancestors: ["8-diensten"]
 prev: "8-diensten"
@@ -15,3 +15,5 @@ In dit hoofdstuk is omschreven hoe de verschillende partijen aansluiten bij het 
 * [8.1.2 \| Aansluiten Twiin Dienstverlener](/afsprakenstelsel/8-1-2-aansluiten-twiin-dienstverlener/)
 * [8.1.3 \| Aansluiten GTK Beheerder](/afsprakenstelsel/8-1-3-aansluiten-gtk-beheerder/)
 * [8.1.4 \| Aansluiten GTK Leverancier](/afsprakenstelsel/8-1-4-aansluiten-gtk-leverancier/)
+
+{{< child-pages >}}

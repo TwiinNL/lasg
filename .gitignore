@@ -9,4 +9,4 @@ static/graph.json
 static/admin/config.yml
 
 # lokale export van afsprakenstelsel.twiin.nl (invoer voor scripts/import_ta200_site.py)
-ta200-export.json
+ta200-export*.json

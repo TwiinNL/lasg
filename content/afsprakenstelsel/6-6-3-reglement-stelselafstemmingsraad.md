@@ -1,7 +1,7 @@
 ---
 title: "6.6.3 | Reglement Stelselafstemmingsraad"
 slug_ta: "6-6-3-reglement-stelselafstemmingsraad"
-weight: 65
+weight: 73
 parent: "6-6-reglementen"
 ancestors: ["6-governance", "6-6-reglementen"]
 prev: "6-6-2-reglement-eindgebruikersraad"

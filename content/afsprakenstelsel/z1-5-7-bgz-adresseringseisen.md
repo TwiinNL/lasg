@@ -1,7 +1,7 @@
 ---
 title: "Z1.5.7 | BgZ: Adresseringseisen"
 slug_ta: "z1-5-7-bgz-adresseringseisen"
-weight: 202
+weight: 216
 parent: "z1-5-bgz-eisen"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-5-bgz-eisen"]
 prev: "z1-5-6-bgz-toestemmingseisen"

@@ -17,7 +17,7 @@ ingang_stelselversie: "2.0.0"
 versie: "1.0"
 beheerder: ["Twiin"]
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-identificatie-en-authenticatie.md"
-opgenomen_in: ["pve-identificatie-en-authenticatie", "pve-identificatie-en-authenticatie-twiin-deelnemer", "z1-5-4-bgz-identificatie-en-authenticatie-eisen"]
+opgenomen_in: ["pve-identificatie-en-authenticatie", "pve-identificatie-en-authenticatie-twiin-deelnemer", "z1-5-4-bgz-identificatie-en-authenticatie-eisen", "z3-5-4-cor-identificatie-en-authenticatie-eisen"]
 relaties: []
 wijzigingssoort: "redactioneel"
 opvolging: []

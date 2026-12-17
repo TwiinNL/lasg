@@ -1,7 +1,7 @@
 ---
 title: "Z1.5.10 | BgZ: Netwerkbeveiligingseisen"
 slug_ta: "z1-5-10-bgz-netwerkbeveiligingseisen"
-weight: 205
+weight: 219
 parent: "z1-5-bgz-eisen"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-5-bgz-eisen"]
 prev: "z1-5-9-bgz-loggingeisen"
@@ -10,7 +10,9 @@ bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z1-5-10-bgz-netwerkbeve
 stelselversie: "2.0.0"
 eisen_aantal: 53
 ---
-De tekst in dit onderdeel bevat afspraken in opmaat naar het [Landelijk afsprakenstelsel voor gezondheidsgegevens](https://www.twiin.nl/landelijk-afsprakenstelsel).
+> [!INFO]
+>
+> De tekst in dit onderdeel bevat afspraken in opmaat naar het [Landelijk afsprakenstelsel voor gezondheidsgegevens](https://www.twiin.nl/landelijk-afsprakenstelsel).
 
 De eisen van de generieke functie netwerkbeveiliging die benodigd voor deze toepassing staan hier genoemd. Waar aanvullende afspraken zijn gemaakt, vind je deze bij 'Implicatie bij toepassing' of is er een afgeleide van de basiseis aangemaakt. Toelichting over de opgenomen attributen is te vinden onder [1.3 \| Schrijfwijze van objecten](/afsprakenstelsel/1-3-schrijfwijze-van-objecten/).
 

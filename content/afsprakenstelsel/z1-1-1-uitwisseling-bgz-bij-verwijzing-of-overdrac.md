@@ -1,7 +1,7 @@
 ---
 title: "Z1.1.1 | Uitwisseling BgZ bij verwijzing of overdracht"
 slug_ta: "z1-1-1-uitwisseling-bgz-bij-verwijzing-of-overdrac"
-weight: 173
+weight: 187
 parent: "z1-1-bgz-volume-0-functioneel-overzicht"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-1-bgz-volume-0-functioneel-overzicht"]
 prev: "z1-1-bgz-volume-0-functioneel-overzicht"
@@ -10,7 +10,9 @@ bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z1-1-1-uitwisseling-bgz
 stelselversie: "2.0.0"
 ---
 Deze pagina beschrijft de uitwisseling in het geval van het versturen van de BgZ bij een verwijzing of overdracht. De [Z1.2.1 \| TTA Exchanging BgZ - FHIR Notified Pull](/afsprakenstelsel/z1-2-1-tta-exchanging-bgz-fhir-notified-pull/) beschrijft de technische invulling van deze uitwisseling binnen Twiin.
-Proudly copied from Nictiz: <https://informatiestandaarden.nictiz.nl/wiki/BgZ:V1.1_BgZ_MSZ_Informatiestandaard#Use_case_1:_Uitwisseling_BgZ_bij_verwijzing_of_overdracht>
+
+> [!INFO]
+> Proudly copied from Nictiz: <https://informatiestandaarden.nictiz.nl/wiki/BgZ:V1.1_BgZ_MSZ_Informatiestandaard#Use_case_1:_Uitwisseling_BgZ_bij_verwijzing_of_overdracht>
 
 ## Doel en relevantie
 

@@ -1,13 +1,14 @@
 # Importrapport TA200 → LASG
 
-- Pagina's: 224
+- Pagina's: 248
 - Afbeeldingen: 50
-- Eis-tabellen vervangen door verwijzingen: 264
+- Eis-tabellen vervangen door verwijzingen: 360
 - Unieke eisen in het register: 96
+- Panelen (info/note/warning/success) teruggezet: 219 van 228
 
 Bij dubbele eisen is de bron gekozen in deze volgorde: algemene PvE-pagina > PvE per rol > eisen-pagina > zorgtoepassing.
 
-## Verschillen tussen dubbele eisen (23)
+## Verschillen tussen dubbele eisen (34)
 
 - `TW-F-RO-001`: bron `pve-routing` vs `pve-routering-gtk` (velden: Implicatie bij toepassing)
 - `TW-F-RO-002`: bron `pve-routing` vs `pve-routering-gtk` (velden: Implicatie bij toepassing)
@@ -21,9 +22,6 @@ Bij dubbele eisen is de bron gekozen in deze volgorde: algemene PvE-pagina > PvE
 - `TW-F-NB-044`: bron `pve-netwerkbeveiliging` vs `eisen-netwerkbeveiliging` (velden: Omschrijving, Referenties)
 - `TW-F-NB-045`: bron `pve-netwerkbeveiliging` vs `eisen-netwerkbeveiliging` (velden: Omschrijving, Referenties)
 - `TW-F-NB-054`: bron `pve-netwerkbeveiliging` vs `eisen-netwerkbeveiliging` (velden: Referenties, Toelichting)
-- `TW-F-RO-001`: bron `pve-routing` vs `z1-5-8-bgz-routeringseisen` (velden: Implicatie bij toepassing)
-- `TW-F-RO-002`: bron `pve-routing` vs `z1-5-8-bgz-routeringseisen` (velden: Implicatie bij toepassing)
-- `TW-F-RO-005`: bron `pve-routing` vs `z1-5-8-bgz-routeringseisen` (velden: Implicatie bij toepassing)
 - `TW-F-NB-014`: bron `pve-netwerkbeveiliging` vs `z1-5-10-bgz-netwerkbeveiligingseisen` (velden: Referenties)
 - `TW-F-NB-025`: bron `pve-netwerkbeveiliging` vs `z1-5-10-bgz-netwerkbeveiligingseisen` (velden: Referenties)
 - `TW-F-NB-030`: bron `pve-netwerkbeveiliging` vs `z1-5-10-bgz-netwerkbeveiligingseisen` (velden: Toelichting)
@@ -32,27 +30,32 @@ Bij dubbele eisen is de bron gekozen in deze volgorde: algemene PvE-pagina > PvE
 - `TW-F-NB-044`: bron `pve-netwerkbeveiliging` vs `z1-5-10-bgz-netwerkbeveiligingseisen` (velden: Omschrijving, Referenties)
 - `TW-F-NB-045`: bron `pve-netwerkbeveiliging` vs `z1-5-10-bgz-netwerkbeveiligingseisen` (velden: Omschrijving, Referenties)
 - `TW-F-NB-054`: bron `pve-netwerkbeveiliging` vs `z1-5-10-bgz-netwerkbeveiligingseisen` (velden: Referenties, Toelichting)
+- `TW-F-RO-001`: bron `pve-routing` vs `z1-5-8-bgz-routeringseisen` (velden: Implicatie bij toepassing)
+- `TW-F-RO-002`: bron `pve-routing` vs `z1-5-8-bgz-routeringseisen` (velden: Implicatie bij toepassing)
+- `TW-F-RO-005`: bron `pve-routing` vs `z1-5-8-bgz-routeringseisen` (velden: Implicatie bij toepassing)
+- `TW-F-NB-014`: bron `pve-netwerkbeveiliging` vs `z3-5-10-cor-netwerkbeveiligingseisen` (velden: Referenties)
+- `TW-F-NB-025`: bron `pve-netwerkbeveiliging` vs `z3-5-10-cor-netwerkbeveiligingseisen` (velden: Referenties)
+- `TW-F-NB-030`: bron `pve-netwerkbeveiliging` vs `z3-5-10-cor-netwerkbeveiligingseisen` (velden: Toelichting)
+- `TW-F-NB-042`: bron `pve-netwerkbeveiliging` vs `z3-5-10-cor-netwerkbeveiligingseisen` (velden: Referenties, Toelichting)
+- `TW-F-NB-043`: bron `pve-netwerkbeveiliging` vs `z3-5-10-cor-netwerkbeveiligingseisen` (velden: Referenties, Toelichting)
+- `TW-F-NB-044`: bron `pve-netwerkbeveiliging` vs `z3-5-10-cor-netwerkbeveiligingseisen` (velden: Omschrijving, Referenties)
+- `TW-F-NB-045`: bron `pve-netwerkbeveiliging` vs `z3-5-10-cor-netwerkbeveiligingseisen` (velden: Omschrijving, Referenties)
+- `TW-F-NB-054`: bron `pve-netwerkbeveiliging` vs `z3-5-10-cor-netwerkbeveiligingseisen` (velden: Referenties, Toelichting)
+- `TW-F-RO-001`: bron `pve-routing` vs `z3-5-8-cor-routeringseisen` (velden: Implicatie bij toepassing)
+- `TW-F-RO-002`: bron `pve-routing` vs `z3-5-8-cor-routeringseisen` (velden: Implicatie bij toepassing)
+- `TW-F-RO-005`: bron `pve-routing` vs `z3-5-8-cor-routeringseisen` (velden: Implicatie bij toepassing)
 
-## Onbekende interne link (gelaten) (18)
+## Paneel niet teruggevonden (9)
 
-- 2-release-informatie: https://afsprakenstelsel.twiin.nl/normatief/ta200/release-2-0-0.md
-- 2-release-informatie: https://afsprakenstelsel.twiin.nl/normatief/ta200/release-1-5-0.md
-- 2-release-informatie: https://afsprakenstelsel.twiin.nl/normatief/ta200/release-1-4-1.md
-- 2-release-informatie: https://afsprakenstelsel.twiin.nl/normatief/ta200/release-1-4-0.md
-- 2-release-informatie: https://afsprakenstelsel.twiin.nl/normatief/ta200/release-1-3-1.md
-- 2-release-informatie: https://afsprakenstelsel.twiin.nl/normatief/ta200/release-1-3-0.md
-- 2-release-informatie: https://afsprakenstelsel.twiin.nl/normatief/ta200/release-1-2-1.md
-- 2-release-informatie: https://afsprakenstelsel.twiin.nl/normatief/ta200/voorgaande-releases.md
-- z3-5-cor-eisen: https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-1-cor-validatie-eisen.md
-- z3-5-cor-eisen: https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-2-cor-ketentest-eisen.md
-- z3-5-cor-eisen: https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-3-cor-notified-pull-eisen.md
-- z3-5-cor-eisen: https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-4-cor-identificatie-en-authenticatie-eisen.md
-- z3-5-cor-eisen: https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-5-cor-autorisatie-eisen.md
-- z3-5-cor-eisen: https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-6-cor-toestemmingseisen.md
-- z3-5-cor-eisen: https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-7-cor-adresseringseisen.md
-- z3-5-cor-eisen: https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-8-cor-routeringseisen.md
-- z3-5-cor-eisen: https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-9-cor-loggingeisen.md
-- z3-5-cor-eisen: https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-5-10-cor-netwerkbeveiligingseisen.md
+- pve-identificatie-en-authenticatie: Voor nu is afgestemd dat de systeem identifiers zelf gekozen moeten zi
+- pve-autorisatie: Voor nu is afgestemd dat de systeem identifiers zelf gekozen moeten zi
+- 10-7-1-document-beeld-gebaseerde-metadata: Disclaimer
+- pve-identificatie-en-authenticatie-gtk: Voor nu is afgestemd dat de systeem identifiers zelf gekozen moeten zi
+- pve-autorisatie-gtk: Voor nu is afgestemd dat de systeem identifiers zelf gekozen moeten zi
+- z1-5-4-bgz-identificatie-en-authenticatie-eisen: Voor nu is afgestemd dat de systeem identifiers zelf gekozen moeten zi
+- z1-5-5-bgz-autorisatie-eisen: Voor nu is afgestemd dat de systeem identifiers zelf gekozen moeten zi
+- z3-5-4-cor-identificatie-en-authenticatie-eisen: Voor nu is afgestemd dat de systeem identifiers zelf gekozen moeten zi
+- z3-5-5-cor-autorisatie-eisen: Voor nu is afgestemd dat de systeem identifiers zelf gekozen moeten zi
 
 ## Bijlagen (geen afbeelding), link naar bron behouden (2)
 

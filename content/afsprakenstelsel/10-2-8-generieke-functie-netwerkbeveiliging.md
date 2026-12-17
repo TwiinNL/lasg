@@ -1,7 +1,7 @@
 ---
 title: "10.2.8 | Generieke functie - Netwerkbeveiliging"
 slug_ta: "10-2-8-generieke-functie-netwerkbeveiliging"
-weight: 105
+weight: 113
 parent: "10-2-kern-volume-0b-generieke-functies"
 ancestors: ["10-technische-kern", "10-2-kern-volume-0b-generieke-functies"]
 prev: "10-2-7-generieke-functie-lokalisatie"

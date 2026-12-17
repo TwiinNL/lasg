@@ -9,8 +9,13 @@ next: "1-leeswijzer"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200.md"
 stelselversie: "2.0.0"
 ---
-Dit is de actuele normatieve versie van het Twiin Afsprakenstelsel. De voorlaatste versie is te vinden via <https://afsprakenstelsel.twiin.nl/normatief/ta150>
-2026-12-14 Dit is de vastgestelde release 2.0.0 voor publicatie.
+> [!WARNING]
+>
+> Dit is de actuele normatieve versie van het Twiin Afsprakenstelsel. De voorlaatste versie is te vinden via <https://afsprakenstelsel.twiin.nl/normatief/ta150>
+>
+
+> [!INFO]
+> 2026-12-14 Dit is de vastgestelde release 2.0.0 voor publicatie.
 
 ## Wat is het Twiin Afsprakenstelsel?
 

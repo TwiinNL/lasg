@@ -1,10 +1,10 @@
 ---
 title: "10.7 | Kern Volume 3 - Content"
 slug_ta: "10-7-kern-volume-3-content"
-weight: 154
+weight: 168
 parent: "10-technische-kern"
 ancestors: ["10-technische-kern"]
-prev: "10-6-8-network-level-security"
+prev: "ihe-iti-1-maintain-time"
 next: "10-7-1-document-beeld-gebaseerde-metadata"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/10-7-kern-volume-3-content.md"
 stelselversie: "2.0.0"

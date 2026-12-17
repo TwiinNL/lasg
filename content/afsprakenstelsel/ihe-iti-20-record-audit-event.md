@@ -1,7 +1,7 @@
 ---
 title: "IHE ITI-20 | Record Audit Event"
 slug_ta: "ihe-iti-20-record-audit-event"
-weight: 147
+weight: 159
 parent: "10-6-4-logging"
 ancestors: ["10-technische-kern", "10-6-kern-volume-2b-transactions-gf", "10-6-4-logging"]
 prev: "10-6-4-logging"
@@ -31,15 +31,26 @@ At every non-logging transaction an audit event is recorded and sent to the Audi
 
 ### Send Audit Event -- Syslog Interaction
 
-For more technical specification, see the original document: <https://profiles.ihe.net/ITI/TF/Volume2/ITI-20.html>
+> [!NOTE]
+>
 
-NB: This transaction is always performed in combination with the [transaction ITI-40](/afsprakenstelsel/ihe-iti-40-provide-x-user-assertion/) where user data is added in a SAML token.
-
-NB: All transactions are logged with an ITI-20 audit transaction, see IHE:ITI volume 2 for the correct implementation.
-
-***Send Audit Resource Rerquest Message - FHIR Feed Interaction***
-This is part of the ITI TF Supplement: Add RESTful ATNA (Query and Feed) - Status: Trial Implementation
-For more technical specification, see the original document: paragraph 3.20.4.2 of <https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_Suppl_RESTful-ATNA.pdf>
+> [!NOTE]
+> For more technical specification, see the original document: <https://profiles.ihe.net/ITI/TF/Volume2/ITI-20.html>
+>
+> NB: This transaction is always performed in combination with the [transaction ITI-40](/afsprakenstelsel/ihe-iti-40-provide-x-user-assertion/) where user data is added in a SAML token.
+>
+> NB: All transactions are logged with an ITI-20 audit transaction, see IHE:ITI volume 2 for the correct implementation.
+>
+> ***Send Audit Resource Rerquest Message - FHIR Feed Interaction***
+>
+> > [!INFO]
+> >
+>
+> > [!INFO]
+> > This is part of the ITI TF Supplement: Add RESTful ATNA (Query and Feed) - Status: Trial Implementation
+>
+> > [!NOTE]
+> > For more technical specification, see the original document: paragraph 3.20.4.2 of <https://www.ihe.net/uploadedFiles/Documents/ITI/IHE_ITI_Suppl_RESTful-ATNA.pdf>
 
 ***Send Audit Bundle Request Message - FHIR Feed Interaction***
 This is part of the ITI TF Supplement: Add RESTful ATNA (Query and Feed) - Status: Trial Implementation

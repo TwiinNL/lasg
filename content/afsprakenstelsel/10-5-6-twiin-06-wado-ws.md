@@ -1,7 +1,7 @@
 ---
 title: "10.5.6 | Twiin-06 | WADO-WS"
 slug_ta: "10-5-6-twiin-06-wado-ws"
-weight: 132
+weight: 140
 parent: "10-5-kern-volume-2a-transactions-cp"
 ancestors: ["10-technische-kern", "10-5-kern-volume-2a-transactions-cp"]
 prev: "10-5-5-twiin-05-retrieve-resource"
@@ -9,14 +9,16 @@ next: "10-5-7-ihe-iti-38-cross-gateway-query"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/10-5-6-twiin-06-wado-ws.md"
 stelselversie: "2.0.0"
 ---
-In the Netherlands the WADO-WS transaction is used in the SOAP based exchange pattern Indexed Pull.
-
-Although this is a deprecated transaction it is still used by most consumers to 'stream' images. Which means, request images in other formats than the 'full DICOM' format. (for example JPEG in lower resolution)
-
-A Requesting GTK can choose to implement the WADO-WS transaction
-
-An Responding GTK should be able to receive the WADO-WS transaction
-![10.5.6 Twiin-06 WADO-WS.bmp](/images/ta200/680bf30b-10.5.6-Twiin-06-WADO-WS.bmp)
+> [!INFO]
+>
+> In the Netherlands the WADO-WS transaction is used in the SOAP based exchange pattern Indexed Pull.
+>
+> Although this is a deprecated transaction it is still used by most consumers to 'stream' images. Which means, request images in other formats than the 'full DICOM' format. (for example JPEG in lower resolution)
+>
+> A Requesting GTK can choose to implement the WADO-WS transaction
+>
+> An Responding GTK should be able to receive the WADO-WS transaction
+> ![10.5.6 Twiin-06 WADO-WS.bmp](/images/ta200/680bf30b-10.5.6-Twiin-06-WADO-WS.bmp)
 
 XML
 

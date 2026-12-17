@@ -17,7 +17,7 @@ ingang_stelselversie: "2.0.0"
 versie: "1.0"
 beheerder: ["Twiin"]
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-toestemming.md"
-opgenomen_in: ["pve-toestemming", "pve-toestemming-gtk", "z1-5-6-bgz-toestemmingseisen"]
+opgenomen_in: ["pve-toestemming", "pve-toestemming-gtk", "z1-5-6-bgz-toestemmingseisen", "z3-5-6-cor-toestemmingseisen"]
 referenties:
   - { titel: "Mitz Afsprakenstelsel", link: "https://vzvz.atlassian.net/wiki/spaces/MA11/pages/828278059/Introductie" }
 relaties:

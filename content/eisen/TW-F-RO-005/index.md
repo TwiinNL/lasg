@@ -17,7 +17,7 @@ ingang_stelselversie: "2.0.0"
 versie: "1.0"
 beheerder: ["Twiin"]
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-routing.md"
-opgenomen_in: ["pve-routering-gtk", "pve-routing", "z1-5-8-bgz-routeringseisen"]
+opgenomen_in: ["pve-routering-gtk", "pve-routing", "z1-5-8-bgz-routeringseisen", "z3-5-8-cor-routeringseisen"]
 relaties:
   - { type: geldt_voor, doel: TW-ZT-BGZC }
 wijzigingssoort: "redactioneel"

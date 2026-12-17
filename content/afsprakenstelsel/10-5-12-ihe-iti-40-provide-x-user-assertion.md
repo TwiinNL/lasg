@@ -1,11 +1,11 @@
 ---
 title: "10.5.12 | IHE ITI-40 | Provide X-User Assertion"
 slug_ta: "10-5-12-ihe-iti-40-provide-x-user-assertion"
-weight: 138
+weight: 149
 parent: "10-5-kern-volume-2a-transactions-cp"
 ancestors: ["10-technische-kern", "10-5-kern-volume-2a-transactions-cp"]
 prev: "10-5-11-twiin-08-get-activitydefinition-plandefinition"
-next: "10-6-kern-volume-2b-transactions-gf"
+next: "ihe-iti-40-examples"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/10-5-12-ihe-iti-40-provide-x-user-assertion.md"
 stelselversie: "2.0.0"
 ---
@@ -21,7 +21,8 @@ Unlike most ITI transactions, ITI-40 is never invoked as a standalone exchange. 
 ![10.5.8 IHE ITI-39 Cross Gateway Retrieve.bmp](/images/ta200/c45c17fe-10.5.8-IHE-ITI-39-Cross-Gateway-Retrieve.bmp)
 ![10.5.9 IHE RAD-75.bmp](/images/ta200/0a08a2f1-10.5.9-IHE-RAD-75.bmp)
 
-This transaction uses SOAP v1.2 and Synchronous Web Services.
+> [!INFO]
+> This transaction uses SOAP v1.2 and Synchronous Web Services.
 
 ## Referenced standards
 
@@ -42,7 +43,8 @@ Implementers of this transaction shall comply with all requirements described in
 
 ### Cross Gateway Retrieve
 
-For more technical specification, see the original document: <https://profiles.ihe.net/ITI/TF/Volume2/ITI-40.html>
+> [!NOTE]
+> For more technical specification, see the original document: <https://profiles.ihe.net/ITI/TF/Volume2/ITI-40.html>
 
 NB: NB: This transaction is always carried inside another transaction's WS-Security header --- it is not sent independently. Transactions it is commonly grouped with include:
 

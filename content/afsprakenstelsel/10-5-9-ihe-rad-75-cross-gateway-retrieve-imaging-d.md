@@ -1,11 +1,11 @@
 ---
 title: "10.5.9 | IHE RAD-75 | Cross Gateway Retrieve Imaging Document Set"
 slug_ta: "10-5-9-ihe-rad-75-cross-gateway-retrieve-imaging-d"
-weight: 135
+weight: 145
 parent: "10-5-kern-volume-2a-transactions-cp"
 ancestors: ["10-technische-kern", "10-5-kern-volume-2a-transactions-cp"]
-prev: "10-5-8-ihe-iti-39-cross-gateway-retrieve"
-next: "10-5-10-ihe-iti-90-get-healthcare-service"
+prev: "ihe-iti-39-examples"
+next: "ihe-rad-75-examples"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/10-5-9-ihe-rad-75-cross-gateway-retrieve-imaging-d.md"
 stelselversie: "2.0.0"
 ---
@@ -17,7 +17,8 @@ This transaction is used by the Requesting GTK to retrieve images from sources b
 
 ![10.5.9 IHE RAD-75.bmp](/images/ta200/3c2b4af1-10.5.9-IHE-RAD-75.bmp)
 
-This transaction uses SOAP v1.2 and Synchronous Web Services.
+> [!INFO]
+> This transaction uses SOAP v1.2 and Synchronous Web Services.
 
 ## Referenced standards
 
@@ -34,7 +35,8 @@ Implementers of this transaction shall comply with all requirements described in
 
 ### Cross Gateway Retrieve Imaging Document Set
 
-For more technical specification, see the original document:
+> [!NOTE]
+> For more technical specification, see the original document:
 
 <https://www.ihe.net/uploadedFiles/Documents/Radiology/IHE_RAD_TF_Vol2.pdf>
 

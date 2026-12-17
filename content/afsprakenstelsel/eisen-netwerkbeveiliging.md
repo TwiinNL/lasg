@@ -1,7 +1,7 @@
 ---
 title: "PvE | Netwerkbeveiliging GTK"
 slug_ta: "eisen-netwerkbeveiliging"
-weight: 169
+weight: 183
 parent: "eisen-gtk"
 ancestors: ["twiin-implementatiewijzer-generiek", "eisen-gtk"]
 prev: "pve-routering-gtk"
@@ -10,7 +10,9 @@ bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/eisen-netwerkbeveiligin
 stelselversie: "2.0.0"
 eisen_aantal: 44
 ---
-De tekst in dit onderdeel bevat afspraken in opmaat naar het [Landelijk afsprakenstelsel voor gezondheidsgegevens](https://www.twiin.nl/landelijk-afsprakenstelsel).
+> [!INFO]
+>
+> De tekst in dit onderdeel bevat afspraken in opmaat naar het [Landelijk afsprakenstelsel voor gezondheidsgegevens](https://www.twiin.nl/landelijk-afsprakenstelsel).
 
 De volgende netwerkbeveiligingseisen zijn van toepassing voor het GTK. Toelichting over de opgenomen attributen is te vinden onder [1.3 \| Schrijfwijze van objecten](/afsprakenstelsel/1-3-schrijfwijze-van-objecten/).
 

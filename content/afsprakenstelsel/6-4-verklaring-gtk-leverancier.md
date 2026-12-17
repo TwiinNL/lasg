@@ -1,7 +1,7 @@
 ---
 title: "6.4 | Verklaring GTK Leverancier"
 slug_ta: "6-4-verklaring-gtk-leverancier"
-weight: 60
+weight: 68
 parent: "6-governance"
 ancestors: ["6-governance"]
 prev: "6-3-verklaring-gtk-beheerder"

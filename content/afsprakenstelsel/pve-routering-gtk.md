@@ -1,7 +1,7 @@
 ---
 title: "PvE | Routering GTK (Trial)"
 slug_ta: "pve-routering-gtk"
-weight: 168
+weight: 182
 parent: "eisen-gtk"
 ancestors: ["twiin-implementatiewijzer-generiek", "eisen-gtk"]
 prev: "pve-adressering-gtk"
@@ -10,7 +10,9 @@ bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-routering-gtk.md"
 stelselversie: "2.0.0"
 eisen_aantal: 4
 ---
-**Trial**
+> [!WARNING]
+>
+> **Trial**
 
 De generieke functie Routering staat als 'trail' implementatie in het Twiin Afsprakenstelsel. Dit betekent dat dit nog *niet normatief* is maar GTKs hier wel implementaties mee kunnen beproeven.
 

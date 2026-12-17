@@ -17,7 +17,7 @@ ingang_stelselversie: "2.0.0"
 versie: "1.0"
 beheerder: ["Twiin"]
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/pve-adressering.md"
-opgenomen_in: ["pve-adressering", "pve-adressering-gtk", "pve-adressering-twiin-deelnemer", "z1-5-7-bgz-adresseringseisen"]
+opgenomen_in: ["pve-adressering", "pve-adressering-gtk", "pve-adressering-twiin-deelnemer", "z1-5-7-bgz-adresseringseisen", "z3-5-7-cor-adresseringseisen"]
 referenties:
   - { titel: "10.6.5 | Addressing - ZORG-AB Transacties", link: "/afsprakenstelsel/10-6-5-addressering-zorg-ab-transacties/" }
 relaties:

@@ -1,7 +1,7 @@
 ---
 title: "4.1 | Context"
 slug_ta: "4-1-context"
-weight: 43
+weight: 51
 parent: "4-architectuur"
 ancestors: ["4-architectuur"]
 prev: "4-architectuur"
@@ -15,7 +15,8 @@ De architectuurcontext beschrijft waarom architectuur nodig is, wat de scope erv
 
 Architectuur is een ondersteunend middel om invulling te geven aan de [missie, visie en doelstellingen](/afsprakenstelsel/3-missie-visie-doelstellingen/) van Twiin. Architectuur bevat ontwerpkaders en maakt complexiteit inzichtelijk. Hierbij gaat het om de afspraken en specificaties van gegevensuitwisseling via Gevalideerde Twiin Knooppunten ([GTK](/afsprakenstelsel/begrip-gtk/)'s), de structuur en samenhang van het Twiin [Afsprakenstelsel](/afsprakenstelsel/begrip-afsprakenstelsel/), en de organisatie van het [Twiin Samenwerkingsverband](/afsprakenstelsel/begrip-twiin-samenwerkingsverband/). Dit inzicht ondersteunt een beter geïnformeerde besluitvorming voor consistente landelijke afspraken én vraagt om een optimale organisatie van samenwerking -- zodat de juiste mensen betrokken zijn en blijven. Architectuur is daarmee een ontwerpkaderend, informatief én risico-mitigerend middel.
 
-**Belangrijk uitgangspunt:** Twiin realiseert zelf geen IT-oplossingen of infrastructuren, maar voorziet uitsluitend in afspraken en specificaties die door de betrokken partijen worden toegepast.
+> [!INFO]
+> **Belangrijk uitgangspunt:** Twiin realiseert zelf geen IT-oplossingen of infrastructuren, maar voorziet uitsluitend in afspraken en specificaties die door de betrokken partijen worden toegepast.
 
 ## Scope
 

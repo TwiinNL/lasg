@@ -1,7 +1,7 @@
 ---
 title: "Z1.5.8 | BgZ: Routeringseisen (Trial)"
 slug_ta: "z1-5-8-bgz-routeringseisen"
-weight: 203
+weight: 217
 parent: "z1-5-bgz-eisen"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-5-bgz-eisen"]
 prev: "z1-5-7-bgz-adresseringseisen"
@@ -10,7 +10,9 @@ bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z1-5-8-bgz-routeringsei
 stelselversie: "2.0.0"
 eisen_aantal: 4
 ---
-**Trial**
+> [!WARNING]
+>
+> **Trial**
 
 De generieke functie Routering staat als 'trail' implementatie in het Twiin Afsprakenstelsel. Dit betekent dat dit nog *niet normatief* is maar GTKs hier wel implementaties mee kunnen beproeven.
 

@@ -1,7 +1,7 @@
 ---
 title: "Z3.3.1 | Twiin-01 | Send Cor Notification Task"
 slug_ta: "z3-3-1-twiin-01-send-cor-notification-task"
-weight: 216
+weight: 230
 parent: "z3-3-cor-volume-2-transacties"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z3-cor-implementatiewijzer-correspondentie", "z3-3-cor-volume-2-transacties"]
 prev: "z3-3-cor-volume-2-transacties"
@@ -9,7 +9,9 @@ next: "z3-3-2-twiin-02-cancel-cor-notification-task"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-3-1-twiin-01-send-cor-notification-task.md"
 stelselversie: "2.0.0"
 ---
-This section is the same as the generic [10.5.1 \| Twiin-01 \| Send Notification Task](/afsprakenstelsel/10-5-1-twiin-01-send-notification-task/)
+> [!NOTE]
+>
+> This section is the same as the generic [10.5.1 \| Twiin-01 \| Send Notification Task](/afsprakenstelsel/10-5-1-twiin-01-send-notification-task/)
 
 This section describes the transaction needed for the notification.
 
@@ -53,7 +55,8 @@ The Notification that is sent to the Receiving GTK must be able to convey at lea
 
 The payload of this message consists of a <https://hl7.org/fhir/stu3/task.html> resource that contains at least the details mentioned above. This message is sent to communicate both a new and an updated data set to the Receiving GTK. The message results in a Task instance that will be referred to as the Notification Task.
 
-For the time being, the STU3 version of the FHIR® standard will be used because this TA will first be applied in the context of the BgZ (Basisgegevensset Zorg). Within that context, data is exchanged based on FHIR® STU3. As soon as data has to be exchanged using the Notified Pull pattern for newer FHIR® versions, it becomes opportune to provide or adopt a specification of the Notification for the corresponding FHIR® version.
+> [!NOTE]
+> For the time being, the STU3 version of the FHIR® standard will be used because this TA will first be applied in the context of the BgZ (Basisgegevensset Zorg). Within that context, data is exchanged based on FHIR® STU3. As soon as data has to be exchanged using the Notified Pull pattern for newer FHIR® versions, it becomes opportune to provide or adopt a specification of the Notification for the corresponding FHIR® version.
 
 The Sending GTK must initiate the Notification message using a [create](https://hl7.org/fhir/STU3/http.html#create) interaction, i.e. sending an HTTP POST request to the Task endpoint of the Receiving GTK.
 
@@ -63,19 +66,38 @@ When generating the Notification message, the Sending GTK must set the Task attr
 
 |---|---|---|
 | **Attribute** | **Card.** | **Description** |
-| **definitionReference** | 0..1 | This element will be used for routing purposes. The value could determine the organisational unit which will handle the notification. The display of this reference should be filled if no reference to a workflow Task exists and this value shall reference a valid ActivityDefinition resource. See also: [10.4.5 \| TTA - Addressing](/afsprakenstelsel/10-4-5-tta-addressing/) The referenced ActivityDefinition may be retrieved by the requesting system using transaction [Twiin-08](/afsprakenstelsel/10-5-11-twiin-08-get-activitydefinition-plandefinition/). This allows the requesting system to obtain additional information on: * the expected action or workflow step * required or expected input for processing the notification * any constraints relevant for interpreting or handling the Task The retrieval of the ActivityDefinition is based on the reference provided in the definitionReference element. The requesting system may resolve this reference and perform a FHIR read interaction as specified in [Twiin-08](/afsprakenstelsel/10-5-11-twiin-08-get-activitydefinition-plandefinition/). If the referenced ActivityDefinition includes a reference to a PlanDefinition, this may optionally be retrieved by the requesting system to obtain additional workflow context. |
+| **definitionReference** | 0..1 | This element will be used for routing purposes. The value could determine the organisational unit which will handle the notification. The display of this reference should be filled if no reference to a workflow Task exists and this value shall reference a valid ActivityDefinition resource.
+
+> [!NOTE]
+> See also: [10.4.5 \| TTA - Addressing](/afsprakenstelsel/10-4-5-tta-addressing/)
+
+> [!INFO]
+> The referenced ActivityDefinition may be retrieved by the requesting system using transaction [Twiin-08](/afsprakenstelsel/10-5-11-twiin-08-get-activitydefinition-plandefinition/). This allows the requesting system to obtain additional information on: * the expected action or workflow step * required or expected input for processing the notification * any constraints relevant for interpreting or handling the Task The retrieval of the ActivityDefinition is based on the reference provided in the definitionReference element. The requesting system may resolve this reference and perform a FHIR read interaction as specified in [Twiin-08](/afsprakenstelsel/10-5-11-twiin-08-get-activitydefinition-plandefinition/). If the referenced ActivityDefinition includes a reference to a PlanDefinition, this may optionally be retrieved by the requesting system to obtain additional workflow context. |
+
 | **basedOn** | 0..\* | Optional reference to a [request-Type resource](https://hl7.org/fhir/workflow.html#list) that produced this event. If a workflow has been initiated and a Workflow Task is present, this must be referenced. |
 | **groupIdentifier** | 1..1 | Unique identifier of the data set that is made available. An update to an existing data set at the Sending GTK triggers a new Notification Task, and thus a new Notification Task instance. Multiple Notifications Tasks on the same data set must share one unique identifier so that the Receiving GTK can identify them as relating to the same data set at the Sending GTK. |
 | **identifier** | **1** ..**1** | Business identifier of the task. This is a required field for traceability and cancellation of individual Notifications. |
-| **status** | 1..1 | The state communicated by this event. Fixed value: * requested See also: <https://hl7.org/fhir/stu3/valueset-request-status.html> |
-| **intent** | 1..1 | Indicates the "level" of actionability associated with the Task. Preferred value: * proposal See also: <https://hl7.org/fhir/stu3/valueset-request-intent.html> |
+| **status** | 1..1 | The state communicated by this event. Fixed value: * requested
+
+> [!NOTE]
+>
+
+> [!NOTE]
+> See also: <https://hl7.org/fhir/stu3/valueset-request-status.html>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+>
+> | **intent**                           | 1..1          | Indicates the "level" of actionability associated with the Task. Preferred value: * proposal See also: <https://hl7.org/fhir/stu3/valueset-request-intent.html>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+
 | **code.coding** | **1**..1 | A code briefly describing what the task involves: * system = "http://fhir.twiin.nl/fhir/CodeSystem/TaskCode" * code = "pull-notification" |
 | **restriction.period** | 0..1 | The period during which the data will be available for retrieval. |
 | **requester.agent.identifier** | 1..1 | Identifier of the system that created this Notification. This could be the originating EHR System or the routing gateway system, dependent on which system created the Notification Task. |
 | **requester.onBehalfOf.identifier** | **1**..1 | Identifier of the Organization at which the data has been made available. The identifier shall be in the system "http://fhir.nl/fhir/NamingSystem/ura" |
 | **owner.identifier** | **1**..1 | Identifier of the Receiving Healthcare Organization. The identifier shall be in the system "http://fhir.nl/fhir/NamingSystem/ura" |
 | **input:authorization-base** | **1** ..**1** | The [10.6.2.1 \| Twiin-07 \| Token Request \| Authorization base](/afsprakenstelsel/10-6-2-1-twiin-07-token-request/#authorization-base) to be used when retrieving the data. Constraints: * type.coding * system = "http://fhir.twiin.nl/fhir/CodeSystem/TaskParameter" * code = "authorization-base". * valueString |
-| **input:get-workflow-task** | 0..1 | An indicator to show whether or not all available resources are part of this Notification. Constraints: * type.coding * system = "http://fhir.twiin.nl/fhir/CodeSystem/TaskParameter" * code = "get-workflow-task" * valueBoolean Where valueBoolean: * true, the basedOn Workflow Task must be retrieved to get all available resources; * false (default), all available resources are available in the next (two) input slices. If this input slice is not added, the presumed value shall be false. |
+| **input:get-workflow-task** | 0..1 | An indicator to show whether or not all available resources are part of this Notification. Constraints: * type.coding * system = "http://fhir.twiin.nl/fhir/CodeSystem/TaskParameter" * code = "get-workflow-task" * valueBoolean Where valueBoolean: * true, the basedOn Workflow Task must be retrieved to get all available resources; * false (default), all available resources are available in the next (two) input slices.
+
+> [!NOTE]
+> If this input slice is not added, the presumed value shall be false.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+
 | **input: read-available-resource** | 0..\* | The FHIR®-read interactions that can be performed to retrieve the data that was made available. Constraints: * type.coding (one or more of:) * *Generic typing:* * system = "http://hl7.org/fhir/restful-interaction" * code = "read" * *SNOMED CT typing****(deprecated)****:* * system = "http://snomed.info/sct" * code = a SNOMED CT code * *LOINC typing****(deprecated)****:* * system = "http://loinc.org" * code = a LOINC code * *FHIR profile typing* ***(prefered)***: * system = "http://fhir.twiin.nl/fhir/NamingSystem/FhirProfile" * code = a FHIR profile-id, e.g. "http://nictiz.nl/fhir/StructureDefinition/zib-DrugUse" * valueReference format * \[resourcetype\]/\[id\] Where: * resourcetype denotes a FHIR® resourcetype; * id represents a logical id of a FHIR® resource instance. |
 | **input: query-available-resources** | 0..\* | The FHIR®-search interactions that can be performed to retrieve the data that was made available. Constraints: * type.coding (one or more of:) * *Generic typing:* * system = "http://hl7.org/fhir/restful-interaction" * code = "search-type" * *SNOMED CT typing****(deprecated)****:* * system = "http://snomed.info/sct" * code = a SNOMED CT code * LOINC typing***(deprecated)***: * system = "http://loinc.org" * code = a LOINC code * *FHIR profile typing* ***(prefered)***: * system = "http://fhir.twiin.nl/fhir/NamingSystem/FhirProfile" * code = a FHIR profile-id, e.g. "http://nictiz.nl/fhir/StructureDefinition/zib-DrugUse" * valueString format * \[resourcetype\]{?\[parameters\]} Where: * Resourcetype denotes a FHIR® resourcetype; * parameters can be added to refine a FHIR®-search. |
 

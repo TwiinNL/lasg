@@ -1,7 +1,7 @@
 ---
 title: "PvE | Adressering Twiin Deelnemer"
 slug_ta: "pve-adressering-twiin-deelnemer"
-weight: 160
+weight: 174
 parent: "eisen-twiin-deelnemer"
 ancestors: ["twiin-implementatiewijzer-generiek", "eisen-twiin-deelnemer"]
 prev: "pve-identificatie-en-authenticatie-twiin-deelnemer"

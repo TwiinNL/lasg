@@ -1,7 +1,7 @@
 ---
 title: "4.4 | Logische architectuur"
 slug_ta: "4-4-logische-architectuur"
-weight: 46
+weight: 54
 parent: "4-architectuur"
 ancestors: ["4-architectuur"]
 prev: "4-3-conceptuele-architectuur"
@@ -26,7 +26,9 @@ In de visie en conceptuele architectuur is een belangrijk aantal eisen, uitgangs
 ## Knooppunten
 
 Door knooppunten (koppelvlakken) te kiezen waarlangs communicatie loopt bestaan er duidelijke elementen in de architectuur die aan bepaalde afspraken voldoen. Knooppunten geven op deze manier invulling aan het verminderen van complexiteit, het gebruik van generieke componenten en standaardisatie. Door landelijk te werken met knooppunten die aan alle vereisten voldoen kan uiteindelijk een landelijk dekkend netwerk worden gevormd.
-De begrippen knooppunt en gemeenschappelijke voorzieningen zijn geïnspireerd op de [visie op zorginfrastructuren (Mallie e.a. 2019)](https://infoizo.nl/ibieb/presentatie-platform-izo-080319-visie-op-landelijke-samenhang-van-zorginfrastructuren-martijn-mallie-arteria-consulting#:~:text=een%20belangrijke%20voorziening.-,%E2%80%9C,de%20inhoud%20van%20de%20gegevensuitwisseling.%E2%80%9D&text=Afsprakenstelsel%20MedMij%2C%20AORTA%20en%20XDS,informatie%2D%20standaard%20toe%20te%20sturen.&text=Netwerk%2D%20en%20ketenzorg%20worden%20gemeengoed.&text=De%20knooppunten%20en%20gemeenschappelijke%20diensten,(zorgaanbieders%2C%20pati%C3%ABnten%20etc.)), maar ook op oplossingen in het buitenland, zoals [Carequality (2019)](https://carequality.org/) en [TEFCA (2019)](https://www.healthit.gov/topic/interoperability/policy/trusted-exchange-framework-and-common-agreement-tefca) in de USA of [ELGA (2017)](https://www.elga.gv.at/en/about/) in Oostenrijk. Door knooppunten en gemeenschappelijke voorzieningen te implementeren, worden bestaande netwerken, voorzieningen en infrastructuren verbonden en hergebruikt.
+
+> [!INFO]
+> De begrippen knooppunt en gemeenschappelijke voorzieningen zijn geïnspireerd op de [visie op zorginfrastructuren (Mallie e.a. 2019)](https://infoizo.nl/ibieb/presentatie-platform-izo-080319-visie-op-landelijke-samenhang-van-zorginfrastructuren-martijn-mallie-arteria-consulting#:~:text=een%20belangrijke%20voorziening.-,%E2%80%9C,de%20inhoud%20van%20de%20gegevensuitwisseling.%E2%80%9D&text=Afsprakenstelsel%20MedMij%2C%20AORTA%20en%20XDS,informatie%2D%20standaard%20toe%20te%20sturen.&text=Netwerk%2D%20en%20ketenzorg%20worden%20gemeengoed.&text=De%20knooppunten%20en%20gemeenschappelijke%20diensten,(zorgaanbieders%2C%20pati%C3%ABnten%20etc.)), maar ook op oplossingen in het buitenland, zoals [Carequality (2019)](https://carequality.org/) en [TEFCA (2019)](https://www.healthit.gov/topic/interoperability/policy/trusted-exchange-framework-and-common-agreement-tefca) in de USA of [ELGA (2017)](https://www.elga.gv.at/en/about/) in Oostenrijk. Door knooppunten en gemeenschappelijke voorzieningen te implementeren, worden bestaande netwerken, voorzieningen en infrastructuren verbonden en hergebruikt.
 
 Uitwisseling van data gebeurt volgens het Twiin Afsprakenstelsel tussen Gevalideerde Twiin Knooppunten (GTK's). Een GTK is een door Twiin gevalideerd koppelvlak dat zorgt voor beschikbaarheid en uitwisseling van gegevens voor één of meer zorgtoepassingen voor één of meerdere zorgaanbieders.
 ![Twiin-P16.png](/images/ta200/63cf7540-Twiin-P16.png)
@@ -44,7 +46,8 @@ Er zijn verschillende communicatiepatronen. In onderdeel [10.1 \| Kern Volume 0a
 | Gericht bevragen | [Pull](/afsprakenstelsel/10-1-1-communicatiepatroon-pull/) | Raadpleegbaar maken / raadplegen | Ontvanger |
 | Ongericht bevragen | [Indexed Pull](/afsprakenstelsel/10-1-2-communicatiepatroon-indexed-pull/) | Raadpleegbaar maken / raadplegen | Ontvanger |
 
-Genoemde communicatiepatronen sluiten aan bij de communicatiepatronen die beschreven zijn in de whitepaper [*Communicatiepatronen: de ontwikkeling naar generieke afspraken*](https://www.datavoorgezondheid.nl/site/binaries/site-content/collections/documents/2025/07/14/whitepaper-communicatiepatronen-vws/whitepaper-communicatiepatronen-vws.pdf) versie 1.1 van VWS.
+> [!INFO]
+> Genoemde communicatiepatronen sluiten aan bij de communicatiepatronen die beschreven zijn in de whitepaper [*Communicatiepatronen: de ontwikkeling naar generieke afspraken*](https://www.datavoorgezondheid.nl/site/binaries/site-content/collections/documents/2025/07/14/whitepaper-communicatiepatronen-vws/whitepaper-communicatiepatronen-vws.pdf) versie 1.1 van VWS.
 
 De communicatiepatronen vallen uiteen in twee typen gegevensuitwisselingen. Functioneel wordt dit onderscheid bepaald door de initiator van de communicatie. Het gaat hierbij om verzenden en raadplegen. Als de initiator de houder van de gegevens is, dan wordt gesproken over verzenden. Als de initiator niet de houder van de gegevens is, dan wordt functioneel gesproken over raadplegen.
 
@@ -76,9 +79,10 @@ Gemeenschappelijke voorzieningen kunnen invulling geven aan één of meerdere ge
 
 * **Het proces voor onderhoud en beheer** van de gemeenschappelijke voorziening is duidelijk beschreven en duurzaam geborgd. Ook is er een autorisator aangewezen met een evenwichtige vertegenwoordiging van de belangen van de gebruikers in lijn met NEN 7522.
 
-**Statement**
-
-Twiin sluit aan op de keuzes die op landelijk niveau worden gemaakt en neemt deze op in het Twiin Afsprakenstelsel.
+> [!SUCCESS]
+> **Statement**
+>
+> Twiin sluit aan op de keuzes die op landelijk niveau worden gemaakt en neemt deze op in het Twiin Afsprakenstelsel.
 
 ## Rollen
 

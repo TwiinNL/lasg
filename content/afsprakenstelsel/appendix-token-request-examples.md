@@ -1,7 +1,7 @@
 ---
 title: "Appendix: Token Request Examples"
 slug_ta: "appendix-token-request-examples"
-weight: 144
+weight: 156
 parent: "10-6-2-1-twiin-07-token-request"
 ancestors: ["10-technische-kern", "10-6-kern-volume-2b-transactions-gf", "10-6-2-authorization", "10-6-2-1-twiin-07-token-request"]
 prev: "10-6-2-1-twiin-07-token-request"

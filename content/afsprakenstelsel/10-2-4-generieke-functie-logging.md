@@ -1,7 +1,7 @@
 ---
 title: "10.2.4 | Generieke functie - Logging"
 slug_ta: "10-2-4-generieke-functie-logging"
-weight: 101
+weight: 109
 parent: "10-2-kern-volume-0b-generieke-functies"
 ancestors: ["10-technische-kern", "10-2-kern-volume-0b-generieke-functies"]
 prev: "10-2-3-generieke-functie-toestemming"

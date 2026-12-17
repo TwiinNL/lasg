@@ -1,7 +1,7 @@
 ---
 title: "5.3 | Vertrouwen: Autorisatie"
 slug_ta: "5-3-vertrouwen-autorisatie"
-weight: 51
+weight: 59
 parent: "5-vertrouwensmodel"
 ancestors: ["5-vertrouwensmodel"]
 prev: "5-2-vertrouwen-authenticatie"

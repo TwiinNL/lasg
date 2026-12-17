@@ -1,7 +1,7 @@
 ---
 title: "Z1.4.4 | BgZ: Autorisatie"
 slug_ta: "z1-4-4-bgz-autorisatie"
-weight: 194
+weight: 208
 parent: "z1-4-bgz-volume-3-content"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-4-bgz-volume-3-content"]
 prev: "z1-4-3-bgz-fhir-examples"

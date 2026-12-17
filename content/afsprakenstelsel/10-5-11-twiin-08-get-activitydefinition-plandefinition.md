@@ -1,7 +1,7 @@
 ---
 title: "10.5.11 | Twiin-08 | Get ActivityDefinition / PlanDefinition"
 slug_ta: "10-5-11-twiin-08-get-activitydefinition-plandefinition"
-weight: 137
+weight: 148
 parent: "10-5-kern-volume-2a-transactions-cp"
 ancestors: ["10-technische-kern", "10-5-kern-volume-2a-transactions-cp"]
 prev: "10-5-10-ihe-iti-90-get-healthcare-service"

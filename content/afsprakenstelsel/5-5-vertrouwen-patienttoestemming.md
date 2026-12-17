@@ -1,7 +1,7 @@
 ---
 title: "5.5 | Vertrouwen: Toestemming"
 slug_ta: "5-5-vertrouwen-patienttoestemming"
-weight: 53
+weight: 61
 parent: "5-vertrouwensmodel"
 ancestors: ["5-vertrouwensmodel"]
 prev: "5-4-vertrouwen-behandelrelatie"
@@ -20,7 +20,9 @@ Veronderstelde toestemming is toegestaan bij het verzenden van gegevens in het k
 **Uitdrukkelijke toestemming**
 
 Uitdrukkelijke toestemming is vereist voorafgaand aan het raadpleegbaar maken van gegevens door middel van een elektronisch uitwisselingssysteem zoals bedoeld in de Wabvpz. Kortom, uitdrukkelijke toestemming is nodig als van tevoren nog niet bepaald kan worden welke gegevens, wanneer en door wie geraadpleegd kunnen worden via zo'n systeem. Uitdrukkelijke toestemming betekent toestemming die vrijelijk is gegeven, ondubbelzinnig, specifiek en geïnformeerd is. Bij gebruik van een elektronisch uitwisselingssysteem zoals bedoeld in de Wabvpz, geldt dat niet alleen toestemming moet worden gevraagd voor het gebruik van deze infrastructuur, maar ook voor wat en voor wie de gegevens beschikbaar worden gesteld. Het is de verantwoordelijkheid van de dossierhouder om te controleren of de cliënt uitdrukkelijke toestemming heeft gegeven, voordat gegevens beschikbaar worden gemaakt voor raadplegen via een elektronisch uitwisselingssysteem. De dossierhouder moet ook voor iedere bevraging van het dossier controleren of de toestemming toereikend is.
-Kort gezegd is een elektronisch uitwisselingssysteem zoals bedoeld in de Wabvpz een systeem om gegevens uit dossiers raadpleegbaar te maken, zie ook het [juridische kader](/afsprakenstelsel/7-1-juridisch-kader/).
+
+> [!INFO]
+> Kort gezegd is een elektronisch uitwisselingssysteem zoals bedoeld in de Wabvpz een systeem om gegevens uit dossiers raadpleegbaar te maken, zie ook het [juridische kader](/afsprakenstelsel/7-1-juridisch-kader/).
 
 **Verantwoordelijkheid**
 

@@ -1,7 +1,7 @@
 ---
 title: "Z1.5 | BgZ: Eisen"
 slug_ta: "z1-5-bgz-eisen"
-weight: 195
+weight: 209
 parent: "z1-bgz-implementatiewijzer-basisgegevensset-zorg"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg"]
 prev: "z1-4-4-bgz-autorisatie"
@@ -32,3 +32,5 @@ Samen bieden deze onderdelen een volledig overzicht van de vereisten die nodig z
 * [Z1.5.8 \| BgZ: Routeringseisen (Trial)](/afsprakenstelsel/z1-5-8-bgz-routeringseisen/)
 * [Z1.5.9 \| BgZ: Loggingeisen](/afsprakenstelsel/z1-5-9-bgz-loggingeisen/)
 * [Z1.5.10 \| BgZ: Netwerkbeveiligingseisen](/afsprakenstelsel/z1-5-10-bgz-netwerkbeveiligingseisen/)
+
+{{< child-pages >}}

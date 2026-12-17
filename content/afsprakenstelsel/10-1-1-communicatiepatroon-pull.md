@@ -1,7 +1,7 @@
 ---
 title: "10.1.1 | Communicatiepatroon: Pull"
 slug_ta: "10-1-1-communicatiepatroon-pull"
-weight: 93
+weight: 101
 parent: "10-1-kern-volume-0a-communicatiepatroon-overview"
 ancestors: ["10-technische-kern", "10-1-kern-volume-0a-communicatiepatroon-overview"]
 prev: "10-1-kern-volume-0a-communicatiepatroon-overview"
@@ -13,7 +13,8 @@ stelselversie: "2.0.0"
 
 Vanuit Twiin zijn verschillende communicatiepatronen beschreven voor gegevensuitwisseling, hieronder staat een use case beschreven die van het communicatiepatroon Pull gebruik zou kunnen maken. Dit is een invulling van 'Gericht bevragen'.
 
-Een cliënt onder behandeling bij een specialist geeft aan dat er reeds een specifieke type dataset van hem/haar beschikbaar is bij een andere zorgaanbieder. De zorgverlener wil direct die gegevens ophalen bij die specifieke zorgaanbieder.
+> [!INFO]
+> Een cliënt onder behandeling bij een specialist geeft aan dat er reeds een specifieke type dataset van hem/haar beschikbaar is bij een andere zorgaanbieder. De zorgverlener wil direct die gegevens ophalen bij die specifieke zorgaanbieder.
 
 De 'gerichte bevraging' biedt een oplossing voor de 'juridische pull'", waarbij gegevens door de raadplegende organisatie bij de beschikbaarstellende organisatie kan worden opgevraagd. Van de raadplegende organisatie wordt verwacht dat alleen gegevens opgevraagd worden die noodzakelijk zijn in de context. Van de beschikbaarstellende organisatie wordt verwacht dat alleen gegevens worden opgeleverd waar expliciete toestemming van de cliënt voor is gegeven.
 

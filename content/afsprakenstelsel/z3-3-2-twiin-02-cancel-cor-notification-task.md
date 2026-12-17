@@ -1,7 +1,7 @@
 ---
 title: "Z3.3.2 | Twiin-02 | Cancel Cor Notification Task"
 slug_ta: "z3-3-2-twiin-02-cancel-cor-notification-task"
-weight: 217
+weight: 231
 parent: "z3-3-cor-volume-2-transacties"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z3-cor-implementatiewijzer-correspondentie", "z3-3-cor-volume-2-transacties"]
 prev: "z3-3-1-twiin-01-send-cor-notification-task"
@@ -9,7 +9,9 @@ next: "z3-3-3-twiin-03-get-cor-workflow-task"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z3-3-2-twiin-02-cancel-cor-notification-task.md"
 stelselversie: "2.0.0"
 ---
-This page is the same as the generic [10.5.2 \| Twiin-02 \| Cancel Notification Task](/afsprakenstelsel/10-5-2-twiin-02-cancel-notification-task/)
+> [!NOTE]
+>
+> This page is the same as the generic [10.5.2 \| Twiin-02 \| Cancel Notification Task](/afsprakenstelsel/10-5-2-twiin-02-cancel-notification-task/)
 
 This section describes the transaction needed for the cancellation of the notification.
 
@@ -54,10 +56,15 @@ When generating the Notification Cancellation message, the Sending GTK must set 
 | **Attribute** | **Card.** | **Description** |
 | identifier | **1** ..**1** | Business identifier of the Notification Task; the value of this identifier must be equal to the value of the identifier of the Notification Task that is to be cancelled. |
 | status | 1..1 | The state communicated by this event. Fixed value: * cancelled |
-| intent | 1..1 | Indicates the "level" of actionability associated with the Task[^\[1\]^](#). Preferred value: * proposal See also: <https://hl7.org/fhir/stu3/valueset-request-intent.html> |
+| intent | 1..1 | Indicates the "level" of actionability associated with the Task[^\[1\]^](#). Preferred value: * proposal
+
+> [!INFO]
+> See also: <https://hl7.org/fhir/stu3/valueset-request-intent.html> |
+
 | code.coding | **1**..1 | A code briefly describing what the task involves: * system = "http://fhir.twiin.nl/fhir/CodeSystem/TaskCode" * code = "pull-notification" |
 
-In the absence of a reference to the patient (for example, within the Workflow Task), the token request for this cancellation SHALL include the patient's BSN within the assertion.
+> [!INFO]
+> In the absence of a reference to the patient (for example, within the Workflow Task), the token request for this cancellation SHALL include the patient's BSN within the assertion.
 
 The Receiving GTK must accept both media types *application/fhir+json* and *application/fhir+xml*.
 

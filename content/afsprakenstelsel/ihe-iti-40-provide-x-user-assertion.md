@@ -1,7 +1,7 @@
 ---
 title: "IHE ITI-40 | Provide X-User Assertion"
 slug_ta: "ihe-iti-40-provide-x-user-assertion"
-weight: 141
+weight: 153
 parent: "10-6-1-identification-and-authentication"
 ancestors: ["10-technische-kern", "10-6-kern-volume-2b-transactions-gf", "10-6-1-identification-and-authentication"]
 prev: "10-6-1-identification-and-authentication"
@@ -64,7 +64,8 @@ This transaction is used to add user attributes in the SOAP TTA transactions. Th
 ## **Messages**
 Provide X-User Assertion
 
-For more technical specification, see the original document: <https://profiles.ihe.net/ITI/TF/Volume2/ITI-40.html>
+> [!NOTE]
+> For more technical specification, see the original document: <https://profiles.ihe.net/ITI/TF/Volume2/ITI-40.html>
 
 **Twiin implementation**
 
@@ -81,7 +82,8 @@ The SAML token is only valid for 10 minutes. The SAML token has the following at
 | urn:oasis:names:tc:xspa:1.0:subject:organization-id | O | anyURI |
 | urn:oasis:names:tc:xspa:1.0:subject:purposeofuse | R | HL7 V3 CV |
 
-The SAML token is only required in the transactions **between** GTK (external traffic).
+> [!WARNING]
+> The SAML token is only required in the transactions **between** GTK (external traffic).
 
 |---|---|---|
 | Identification Raadpleger | | |

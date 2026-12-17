@@ -1,7 +1,7 @@
 ---
 title: "4.2 | Twiin Principes"
 slug_ta: "4-2-twiin-principes"
-weight: 44
+weight: 52
 parent: "4-architectuur"
 ancestors: ["4-architectuur"]
 prev: "4-1-context"

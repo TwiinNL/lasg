@@ -1,7 +1,7 @@
 ---
 title: "7 | Juridische context"
 slug_ta: "7-juridische-context"
-weight: 66
+weight: 74
 parent: "ta200"
 ancestors: []
 prev: "6-6-3-reglement-stelselafstemmingsraad"

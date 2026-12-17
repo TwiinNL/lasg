@@ -1,7 +1,7 @@
 ---
 title: "8.2.1 | Validatie Twiin Deelnemer"
 slug_ta: "8-2-1-validatie-twiin-deelnemer"
-weight: 78
+weight: 86
 parent: "8-2-valideren"
 ancestors: ["8-diensten", "8-2-valideren"]
 prev: "8-2-valideren"

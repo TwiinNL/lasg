@@ -1,7 +1,7 @@
 ---
 title: "10.1.4 | Communicatiepatroon: Notified Pull"
 slug_ta: "10-1-4-communicatiepatroon-notified-pull"
-weight: 96
+weight: 104
 parent: "10-1-kern-volume-0a-communicatiepatroon-overview"
 ancestors: ["10-technische-kern", "10-1-kern-volume-0a-communicatiepatroon-overview"]
 prev: "10-1-3-communicatiepatroon-push"
@@ -13,7 +13,8 @@ stelselversie: "2.0.0"
 
 Vanuit Twiin zijn verschillende communicatiepatronen beschreven voor gegevensuitwisseling, hieronder staat een use case beschreven die van het communicatiepatroon Notified Pull gebruik zou kunnen maken. Dit is een invulling van 'Gericht beschikbaar stellen'
 
-Een cliënt is doorverwezen door een zorgverlener voor een onderzoek bij een zorgverlener in een andere zorgaanbieder. Zodra het onderzoek is uitgevoerd, brengt de uitvoerende zorgverlener de aanvragende zorgverlener op de hoogte dat de gegevens op te halen zijn.
+> [!INFO]
+> Een cliënt is doorverwezen door een zorgverlener voor een onderzoek bij een zorgverlener in een andere zorgaanbieder. Zodra het onderzoek is uitgevoerd, brengt de uitvoerende zorgverlener de aanvragende zorgverlener op de hoogte dat de gegevens op te halen zijn.
 
 Communicatiepatroon Notified Pull biedt een oplossing voor de 'juridische push', waarbij gegevens van de ene organisatie aan de andere worden beschikbaar worden gemaakt. Dit is bijvoorbeeld het geval bij een verwijzing, een second opinion of een overdracht. De Notified Pull-transactie verwacht dat bij de ontvangende organisatie zorgvuldig wordt geselecteerd door de verzendende organisatie. Deze actie bevestigt de geneeskundige behandelingsovereenkomst/behandelrelatie tussen de cliënt en de toekomstige zorgaanbieder/zorgverlener en kan worden gezien als een 'veronderstelde toestemming'. De cliënt is op de hoogte van de nieuwe behandelingsovereenkomst/behandelrelatie en begrijpt daarom dat zijn medische gegevens voor de andere partij beschikbaar gemaakt worden.
 

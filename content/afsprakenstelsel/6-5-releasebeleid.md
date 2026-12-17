@@ -1,7 +1,7 @@
 ---
 title: "6.5 | Releasebeleid"
 slug_ta: "6-5-releasebeleid"
-weight: 61
+weight: 69
 parent: "6-governance"
 ancestors: ["6-governance"]
 prev: "6-4-verklaring-gtk-leverancier"
@@ -23,7 +23,8 @@ Twiin kent de volgende soorten releases:
 
 * **Hot-fix:**Urgente wijzigingen die buiten de reguliere releasecadans om worden doorgevoerd om een kritieke fout of een beveiligingsrisico op te lossen.
 
-Wijzigingen kunnen, afhankelijk van de impact, leiden tot gerichte (her)validatie, bijvoorbeeld wanneer de wijziging een specifieke niet-compatibele aanpassing vereist.
+> [!INFO]
+> Wijzigingen kunnen, afhankelijk van de impact, leiden tot gerichte (her)validatie, bijvoorbeeld wanneer de wijziging een specifieke niet-compatibele aanpassing vereist.
 
 De Twiin Organisatie hanteert de Semantic Versioning-specificatie voor het versiebeheer, zie [https://semver.org](https://semver.org/) . Dit betekent dat het versienummer wordt weergegeven door 3 nummers die met een punt zijn gescheiden (x.y.z waarbij x de majorrelease is, y de minor en z de patch).
 
@@ -33,7 +34,8 @@ De Twiin Organisatie hanteert de Semantic Versioning-specificatie voor het versi
 
 * De Twiin Organisatie kan op ieder moment patch releases uitbrengen als dat nodig is, zoals voor het herstellen van fouten, maar heeft de intentie om dit frequent per kwartaal te releasen.
 
-Naast de geplande releases kunnen **hot-fixes** worden uitgebracht: wijzigingen die met spoed op korte termijn nodig zijn.
+> [!INFO]
+> Naast de geplande releases kunnen **hot-fixes** worden uitgebracht: wijzigingen die met spoed op korte termijn nodig zijn.
 
 Twiin streeft de volgende releasecadans voor het afsprakenstelsel na. Dit betekent dat in genoemde periodes de aangevinkte soorten releases kunnen worden gepubliceerd.
 

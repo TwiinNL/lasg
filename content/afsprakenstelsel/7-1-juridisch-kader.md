@@ -1,7 +1,7 @@
 ---
 title: "7.1 | Juridisch kader"
 slug_ta: "7-1-juridisch-kader"
-weight: 67
+weight: 75
 parent: "7-juridische-context"
 ancestors: ["7-juridische-context"]
 prev: "7-juridische-context"

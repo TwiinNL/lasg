@@ -1,7 +1,7 @@
 ---
 title: "10.5.2 | Twiin-02 | Cancel Notification Task"
 slug_ta: "10-5-2-twiin-02-cancel-notification-task"
-weight: 128
+weight: 136
 parent: "10-5-kern-volume-2a-transactions-cp"
 ancestors: ["10-technische-kern", "10-5-kern-volume-2a-transactions-cp"]
 prev: "10-5-1-twiin-01-send-notification-task"
@@ -52,10 +52,15 @@ When generating the Notification Cancellation message, the Sending GTK must set 
 | **Attribute** | **Card.** | **Description** |
 | identifier | **1** ..**1** | Business identifier of the Notification Task; the value of this identifier must be equal to the value of the identifier of the Notification Task that is to be cancelled. |
 | status | 1..1 | The state communicated by this event. Fixed value: * cancelled |
-| intent | 1..1 | Indicates the "level" of actionability associated with the Task[^\[1\]^](#). Preferred value: * proposal See also: <https://hl7.org/fhir/stu3/valueset-request-intent.html> |
+| intent | 1..1 | Indicates the "level" of actionability associated with the Task[^\[1\]^](#). Preferred value: * proposal
+
+> [!INFO]
+> See also: <https://hl7.org/fhir/stu3/valueset-request-intent.html> |
+
 | code.coding | **1**..1 | A code briefly describing what the task involves: * system = "http://fhir.twiin.nl/fhir/CodeSystem/TaskCode" * code = "pull-notification" |
 
-In the absence of a reference to the patient (for example, within the Workflow Task), the token request for this cancellation SHALL include the patient's BSN within the assertion.
+> [!INFO]
+> In the absence of a reference to the patient (for example, within the Workflow Task), the token request for this cancellation SHALL include the patient's BSN within the assertion.
 
 The Receiving GTK must accept both media types *application/fhir+json* and *application/fhir+xml*.
 

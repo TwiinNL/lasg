@@ -1,7 +1,7 @@
 ---
 title: "10.2.7 | Generieke functie - Lokalisatie"
 slug_ta: "10-2-7-generieke-functie-lokalisatie"
-weight: 104
+weight: 112
 parent: "10-2-kern-volume-0b-generieke-functies"
 ancestors: ["10-technische-kern", "10-2-kern-volume-0b-generieke-functies"]
 prev: "10-2-6-generieke-functie-routering"

@@ -1,7 +1,7 @@
 ---
 title: "Z1.2.2 | TTA Retrieving BgZ - FHIR Direct Pull (Informative)"
 slug_ta: "z1-2-2-tta-retrieving-bgz-fhir-direct-pull"
-weight: 180
+weight: 194
 parent: "z1-2-bgz-volume-1-twiin-technical-agreement"
 ancestors: ["twiin-implementatiewijzer-zorgtoepassingen", "z1-bgz-implementatiewijzer-basisgegevensset-zorg", "z1-2-bgz-volume-1-twiin-technical-agreement"]
 prev: "z1-2-1-3-bgz-routing"
@@ -9,11 +9,17 @@ next: "z1-2-3-tta-retrieving-bgz-soap-indexed-pull"
 bron: "https://afsprakenstelsel.twiin.nl/normatief/ta200/z1-2-2-tta-retrieving-bgz-fhir-direct-pull.md"
 stelselversie: "2.0.0"
 ---
-Informative only. Please contact [info@twiin.nl](mailto:info@twiin.nl) if you are implementing this exchange pattern.
+> [!WARNING]
+>
+> Informative only. Please contact [info@twiin.nl](mailto:info@twiin.nl) if you are implementing this exchange pattern.
 
 For this use case the exchange pattern Direct Pull with FHIR is used. Below you will find the description of this exchange pattern.
-Original page can be found at: [10.3.4 \| TTA FHIR - Pull (Draft)](https://vzvz.atlassian.net/wiki/spaces/Twiin/pages/123240787/10.3.4+TTA+FHIR+-+Pull+Draft)
-This exchange pattern (Direct Pull) is Draft, intended for further coordination with suppliers and healthcare providers.
+
+> [!NOTE]
+> Original page can be found at: [10.3.4 \| TTA FHIR - Pull (Draft)](https://vzvz.atlassian.net/wiki/spaces/Twiin/pages/123240787/10.3.4+TTA+FHIR+-+Pull+Draft)
+
+> [!WARNING]
+> This exchange pattern (Direct Pull) is Draft, intended for further coordination with suppliers and healthcare providers.
 
 This Twiin Technical Agreement (TTA) describes and specifies technical responsibilities to which parties agree when connecting to exchange transactions to facilitate the Direct Pull.
 
