@@ -29,28 +29,28 @@ Door de verklaring te ondertekenen geeft de Twiin Dienstverlener aan te voldoen 
 
 ## Toelichtingprocesstappen Aansluiten Twiin Dienstverlener
 
-| 1. Aanmelden ||
+| 1. Aanmelden | |
 |---|---|
 | Input | Intentie van een organisatie om aan te sluiten als Twiin Dienstverlener |
 | Activiteit | Een aspirant Twiin Dienstverlener meldt zich bij de Twiin Organisatie. |
 | Output | Informatie over de aspirant Twiin Dienstverlener |
 | Wie? | * [Twiin Casemanager](/afsprakenstelsel/begrip-twiin-casemanager/) * Twiin Dienstverlener |
 
-| 2. Intake ||
+| 2. Intake | |
 |---|---|
 | Input | Lijst van Voorwaarden Twiin Dienstverlener |
 | Activiteit | Een Twiin Casemanager doorloopt samen met de Twiin Dienstverlener de lijst van taken en verantwoordelijkheden en legt vast welke taken en verantwoordelijkheden worden ondersteund. |
 | Output | Ingevuld intakeformulier van taken en verantwoordelijkheden |
 | Wie? | * Twiin Casemanager * Twiin Dienstverlener |
 
-| 3. Tekenen verklaring ||
+| 3. Tekenen verklaring | |
 |---|---|
 | Input | Intakeformulier |
 | Activiteit | Op basis van de ondersteunde taken en verantwoordelijkheden bepaalt de aspirant Twiin Dienstverlener samen met de Twiin Organisatie of deze organisatie deze rol kan vervullen. Indien de Twiin Organisatie en de aspirant Twiin Dienstverlener samen tot het oordeel komen dat de aspirant Twiin Dienstverlener deze rol kan vervullen tekenen zij de Verklaring Twiin Dienstverlener. |
 | Output | Verklaring Twiin Dienstverlener |
 | Wie? | * Twiin Organisatie * Twiin Dienstverlener |
 
-| 4. Publiceren ||
+| 4. Publiceren | |
 |---|---|
 | Input | Verklaring Twiin Dienstverlener |
 | Activiteit | De Twiin Organisatie publiceert een actuele lijst met de nieuwe Twiin Dienstverlener. |

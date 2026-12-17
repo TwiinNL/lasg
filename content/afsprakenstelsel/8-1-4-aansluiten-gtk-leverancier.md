@@ -29,28 +29,28 @@ Door de verklaring te ondertekenen geeft de aspirant GTK Leverancier aan bereid 
 
 ## Toelichting processtappen aansluiten GTK Leverancier
 
-| 1. Aanmelden ||
+| 1. Aanmelden | |
 |---|---|
 | Input | Intentie bij een leverancier om aan te sluiten als GTK Leverancier |
 | Activiteit | Een aspirant GTK Leverancier meldt zich bij de Twiin Organisatie. |
 | Output | Informatie over de nieuwe GTK Leverancier |
 | Wie? | * [Twiin Casemanager](/afsprakenstelsel/begrip-twiin-casemanager/) * Aspirant GTK Leverancier |
 
-| 2. Intake ||
+| 2. Intake | |
 |---|---|
 | Input | Lijst Voorwaarden GTK |
 | Activiteit | Een Twiin Casemanager doorloopt samen met de aspirant GTK Leverancier de Validatievoorwaarden GTK voor één of meer zorgtoepassingen. |
 | Output | Ingevuld intakeformulier van taken en verantwoordelijkheden |
 | Wie? | * Twiin Casemanager * Aspirant GTK Leverancier |
 
-| 3. Tekenen Verklaring GTK Leverancier ||
+| 3. Tekenen Verklaring GTK Leverancier | |
 |---|---|
 | Input | Intakeformulier |
 | Activiteit | Op basis van de Validatievoorwaarden GTK, bepaalt de aspirant GTK Leverancier samen met de Twiin Organisatie of het GTK ingezet kan worden voor één of meer zorgtoepassingen. De Twiin Organisatie en de aspirant GTK Leverancier tekenen vervolgens de Verklaring GTK Leverancier. |
 | Output | Verklaring GTK Leverancier |
 | Wie? | * Twiin Organisatie * Aspirant GTK Leverancier |
 
-| 4. Publiceren ||
+| 4. Publiceren | |
 |---|---|
 | Input | Verklaring GTK Leverancier |
 | Activiteit | De Twiin Organisatie publiceert een actuele lijst met de nieuwe aspirant GTK Leverancier. |

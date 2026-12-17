@@ -29,22 +29,23 @@ Binnen Twiin passen we voor document gebaseerde bevragingen de volgende metadata
 | R3 | verplicht voor stable documents, verboden voor on demand documents | |
 | O | Optioneel | |
 
+| | | | |
 |---|---|---|---|
 | **IHE XDS-metamodel** | **Opt** | **voorbeeld** | **beschrijving** |
-| DocumentEntry.author | R | ('Dr. Lewis Zimmerman')  | Auteur van document |
-| DocumentEntry.confidentialityCode | R | ('N\^\^2.16.840.1.113883.5.25')  | vertrouwelijkheidsniveau |
+| DocumentEntry.author | R | ('Dr. Lewis Zimmerman') | Auteur van document |
+| DocumentEntry.confidentialityCode | R | ('N\^\^2.16.840.1.113883.5.25') | vertrouwelijkheidsniveau |
 | DocumentEntry.creationTime | R | 20100101230000 | Tijdstip waarop het document is gecreëerd |
-| DocumentEntry.availabilityStatus | R | ('urn:oasis:names:tc:ebxml-regrep:StatusType:Approved')  | De status van het document |
-| DocumentEntry.patientId | R | '123456789\^\^\^\&2.16.840.1.113883.2.4.6.3\&ISO'  |  BSN van cliënt |
+| DocumentEntry.availabilityStatus | R | ('urn:oasis:names:tc:ebxml-regrep:StatusType:Approved') | De status van het document |
+| DocumentEntry.patientId | R | '123456789\^\^\^\&2.16.840.1.113883.2.4.6.3\&ISO' | BSN van cliënt |
 | DocumentEntry.referenceIdList | O | voor accesionnumer 642356235\^\^\^\&1.2.3.4.5.6\&ISO\^urn:ihe:iti:xds:2013:accession voor studyinstanceUID 1.2.840.113619.2.55.3.604688435.123.1\^\^\^\^urn:ihe:iti:xds:2016:studyInstanceUID | Koppeling met ander document of beeld. Dit nummer moet verplicht uniek zijn. Denk hierbij aan het accesion number icm het HL7 oid van het ziekenhuis. Het unieke studyinstance UID van een onderzoek (wanneer DICOM gerelateerd) kan ook gebruikt worden. |
 | DocumentEntry.repositoryUniqueId | R | 1.1.4567332.1.1 | Identificeert document Archief |
-| DocumentEntry.serviceStartTime | R |  20100101230000 | Start van onderzoek |
-| DocumentEntry.serviceStopTime | R |  20100101230000 | Stop van onderzoek |
+| DocumentEntry.serviceStartTime | R | 20100101230000 | Start van onderzoek |
+| DocumentEntry.serviceStopTime | R | 20100101230000 | Stop van onderzoek |
 | DocumentEntry.uniqueId | R | 1.3.6.1.4.1.12559.11.13.2.1.231 | Identificeert document |
 | DocumentEntry.practiceSettingCode | R | ('309964003\^\^2.16.840.1.113883.6.96') | Specialisme (in voorbeeld Radiology Department) |
-| DocumentEntry.healthcareFacilityTypeCode | R | ('V4\^\^ 2.16.840.1.113883.2.4.15.1060')  | Type ZA (Zie nictiz metadata) |
-| DocumentEntry.formatCode | R | ('urn:ihe:rad:PDF\^\^1.3.6.1.4.1.19376.1.2.3')  | Format van document |
-| DocumentEntry.classCode | R | ('9491000146107\^\^2.16.840.1.113883.6.96')  | Imaging Documentation |
+| DocumentEntry.healthcareFacilityTypeCode | R | ('V4\^\^ 2.16.840.1.113883.2.4.15.1060') | Type ZA (Zie nictiz metadata) |
+| DocumentEntry.formatCode | R | ('urn:ihe:rad:PDF\^\^1.3.6.1.4.1.19376.1.2.3') | Format van document |
+| DocumentEntry.classCode | R | ('9491000146107\^\^2.16.840.1.113883.6.96') | Imaging Documentation |
 | DocumentEntry.typeCode | R | ('722124004\^\^2.16.840.1.113883.6.96') | radiologisch verslag |
 | DocumentEntry.mimeType | R | application/pdf text/xml | pdf cda |
 | DocumentEntry.homeCommunityId | R | 1.2.3 | Identificatie van de community waar het document toegankelijk is |
@@ -76,6 +77,7 @@ Status van het document, kan de waarde 'Approved' of 'Deprecated' bevatten. Een 
 
 De waarde in de referenceIdList wordt gebruikt om meerdere documenten aan elkaar te relateren. Meest praktische voorbeeld is het 'koppelen' van het verslag aan de beelden. IHE schrijft het volgende voor;
 
+| |
 |---|
 | The referenceIdList may be populated with the Accession Number and assigning authority. |
 

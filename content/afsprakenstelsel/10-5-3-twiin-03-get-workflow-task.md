@@ -28,11 +28,11 @@ This transaction supports getting the Workflow Task by the Requesting System at 
 
 ## Use Case Roles
 
-**Actor:**Requesting GTK
+**Actor:** Requesting GTK
 
-**Role:**Requests the workflow Task on behalf of a requesting user
+**Role:** Requests the workflow Task on behalf of a requesting user
 
-**Actor:**Responding GTK
+**Actor:** Responding GTK
 
 **Role:** Processes the request and responds with the requested resource
 

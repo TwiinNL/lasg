@@ -39,6 +39,7 @@ Bovenstaande figuur laat zien dat Twiin zich richt op zorgtoepassingen voor de l
 
 Er zijn verschillende communicatiepatronen. In onderdeel [10.1 \| Kern Volume 0a - Communicatiepatroon Overview](/afsprakenstelsel/10-1-kern-volume-0a-communicatiepatroon-overview/) worden de vier communicatiepatronen die van belang zijn voor Twiin verder uitgewerkt:
 
+| | | | |
 |---|---|---|---|
 | **Communicatiepatroon** | **Techniek** | **Type gegevensuitwisseling** | **Initiatiefnemer** |
 | Gericht verzenden | [Push](/afsprakenstelsel/10-1-3-communicatiepatroon-push/) | Verzenden | Verzender |
@@ -138,7 +139,7 @@ Leverancier van een Gevalideerd Twiin Knooppunt (GTK).
 
 De autorisator is de partij die besluit of een afspraak in het Twiin Afsprakenstelsel het [label Landelijke afspraak](/afsprakenstelsel/begrip-label-landelijke-afspraak/) krijgt en behoudt zoals omschreven in het [releasebeleid](/afsprakenstelsel/6-5-releasebeleid/).
 
-In onderstaande figuur wordt weergegeven hoe de verschillende rollen zich tot elkaar ++kunnen++ verhouden.
+In onderstaande figuur wordt weergegeven hoe de verschillende rollen zich tot elkaar kunnen verhouden.
 ![Twiin-P46.png](/images/ta200/4507fbbe-Twiin-P46.png)
 
 In bovenstaande figuur worden twee Twiin Deelnemers afgebeeld die gegevens volgens het Twiin Afsprakenstelsel uitwisselen voor een bepaalde zorgtoepassing. Zij maken hiervoor gebruik van verschillende GTK's. De Twiin Deelnemer rechts heeft een GTK Beheerder ingeschakeld voor de onderdelen die het GTK vormen. De Twiin Deelnemer aan de linkerkant is een deelnemer die de rol GTK Beheerder samen met de GTK Leverancier zelf invult. Beide Twiin Deelnemers hebben ook te maken met leverancier(s) voor de onderdelen van de GTK's.

@@ -17,7 +17,4 @@ for trial implementation
 
 Based on TA 0.99 - Implementation guide for Twiin participants
 
-* [Z3.2.1 \| Cor TTA Exchanging correspondence - FHIR Notified Pull](/afsprakenstelsel/z3-2-1-cor-tta-exchanging-correspondence-fhir-noti/)
-* [Z3.2.2 \| Cor Correspondence implementation](/afsprakenstelsel/z3-2-2-cor-correspondence-implementation/)
-
 {{< child-pages >}}

@@ -47,5 +47,6 @@ b. akkoord te gaan met het gebruik van de term GTK Leverancier door Leverancier 
 
 **Ondertekening**
 
+| | |
 |---|---|
-| **Statutaire naam Leverancier:** Naam:   Functie:  Datum, plaats:  Handtekening:  | **Twiin Organisatie** Naam:   Functie:  Datum, plaats:  Handtekening:  |
+| **Statutaire naam Leverancier:** Naam:   Functie:  Datum, plaats:  Handtekening: | **Twiin Organisatie** Naam:   Functie:  Datum, plaats:  Handtekening: |

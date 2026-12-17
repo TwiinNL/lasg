@@ -20,13 +20,4 @@ Het kan zijn dat voor de implementatie van een generieke functie gekozen is/word
 Vanuit het Ministerie van Volksgezondheid, Welzijn en Sport is er een [programma](https://www.datavoorgezondheid.nl/generieke-functies)gestart waarin bepaalde generieke functies op landelijk niveau worden ontworpen. Twiin is nauw betrokken bij deze ontwikkelingen en zal aansluiten op de keuzes die op landelijk niveau worden gemaakt.
 
 Overzicht van (in Twiin uitgewerkte) generieke functies:
-* [10.2.1 \| Generieke functie - Identificatie en Authenticatie](/afsprakenstelsel/10-2-1-generieke-functie-identificatie-en-authenti/)
-* [10.2.2 \| Generieke functie - Autorisatie](/afsprakenstelsel/10-2-2-generieke-functie-autorisatie/)
-* [10.2.3 \| Generieke functie - Toestemming](/afsprakenstelsel/10-2-3-generieke-functie-toestemming/)
-* [10.2.4 \| Generieke functie - Logging](/afsprakenstelsel/10-2-4-generieke-functie-logging/)
-* [10.2.5 \| Generieke functie - Adressering](/afsprakenstelsel/10-2-5-generieke-functie-adressering/)
-* [10.2.6 \| Generieke functie - Routering (Trial)](/afsprakenstelsel/10-2-6-generieke-functie-routering/)
-* [10.2.7 \| Generieke functie - Lokalisatie](/afsprakenstelsel/10-2-7-generieke-functie-lokalisatie/)
-* [10.2.8 \| Generieke functie - Netwerkbeveiliging](/afsprakenstelsel/10-2-8-generieke-functie-netwerkbeveiliging/)
-
 {{< child-pages >}}

@@ -22,15 +22,4 @@ Het PvE is opgebouwd uit verschillende onderdelen.
 * Notified Pull-eisen: deze eisen zijn van belang voor de gegevensuitwisseling bij deze toepassing.
 
 Samen bieden deze onderdelen een volledig overzicht van de vereisten die nodig zijn voor een correcte implementatie:
-* [Z3.5.1 \| Cor: Validatie-eisen](/afsprakenstelsel/z3-5-1-cor-validatie-eisen/)
-* [Z3.5.2 \| Cor: Ketentest-eisen](/afsprakenstelsel/z3-5-2-cor-ketentest-eisen/)
-* [Z3.5.3 \| Cor: Notified Pull-eisen](/afsprakenstelsel/z3-5-3-cor-notified-pull-eisen/)
-* [Z3.5.4 \| Cor: Identificatie en authenticatie-eisen](/afsprakenstelsel/z3-5-4-cor-identificatie-en-authenticatie-eisen/)
-* [Z3.5.5 \| Cor: Autorisatie-eisen](/afsprakenstelsel/z3-5-5-cor-autorisatie-eisen/)
-* [Z3.5.6 \| Cor: Toestemmingseisen](/afsprakenstelsel/z3-5-6-cor-toestemmingseisen/)
-* [Z3.5.7 \| Cor: Adresseringseisen](/afsprakenstelsel/z3-5-7-cor-adresseringseisen/)
-* [Z3.5.8 \| Cor: Routeringseisen (Trial)](/afsprakenstelsel/z3-5-8-cor-routeringseisen/)
-* [Z3.5.9 \| Cor: Loggingeisen](/afsprakenstelsel/z3-5-9-cor-loggingeisen/)
-* [Z3.5.10 \| Cor: Netwerkbeveiligingseisen](/afsprakenstelsel/z3-5-10-cor-netwerkbeveiligingseisen/)
-
 {{< child-pages >}}

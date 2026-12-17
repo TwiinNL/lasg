@@ -24,6 +24,7 @@ This transaction is used by the Requesting GTK to retrieve images from sources b
 
 Implementers of this transaction shall comply with all requirements described in [Web Services for IHE Transactions.](https://profiles.ihe.net/ITI/TF/Volume2/ch-V.html#Appendix%20V)
 
+| | |
 |---|---|
 | ebRIM | OASIS/ebXML Registry Information Model v3.0 |
 | ebRS | OASIS/ebXML Registry Services Specifications v3.0 |

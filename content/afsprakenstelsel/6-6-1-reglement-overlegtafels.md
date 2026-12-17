@@ -21,7 +21,7 @@ In dit Reglement hebben begrippen de betekenis die daaraan is toegekend in de li
 
 ### **Artikel 2. Achtergrond en doel**
 
-In het Reglement Overlegtafels is uitgewerkt hoe de vertegenwoordiging van [++Twiin Deelnemer++](/afsprakenstelsel/begrip-twiin-deelnemer/), [++Twiin Dienstverlener++](/afsprakenstelsel/begrip-twiin-dienstverlener/), [++GTK Beheerder++](/afsprakenstelsel/begrip-gtk-beheerder/) en [++GTK Leverancier++](/afsprakenstelsel/begrip-gtk-leverancier/) is geregeld bij de advisering over de verdere ontwikkeling van het Twiin Afsprakenstelsel, waaronder bij het vaststellen van nieuwe releases van het Twiin Afsprakenstelsel. Besluitvorming over de doorontwikkeling van het Twiin Afsprakenstelsel vindt plaats in overeenstemming met het [++releasebeleid ++](/afsprakenstelsel/6-5-releasebeleid/)en het [++juridisch kader++](/afsprakenstelsel/7-1-juridisch-kader/). Zoals uitgelegd in [++missie, visie en doelstellingen++](/afsprakenstelsel/3-missie-visie-doelstellingen/), volgt de Twiin Organisatie de strategische besluiten die worden genomen op basis van de Nationale Strategie voor het Gezondheidsinformatiestelsel. De overlegtafels zijn bedoeld om te adviseren over uitvoeringsvragen die spelen binnen deze kaders.
+In het Reglement Overlegtafels is uitgewerkt hoe de vertegenwoordiging van [Twiin Deelnemer](/afsprakenstelsel/begrip-twiin-deelnemer/), [Twiin Dienstverlener](/afsprakenstelsel/begrip-twiin-dienstverlener/), [GTK Beheerder](/afsprakenstelsel/begrip-gtk-beheerder/) en [GTK Leverancier](/afsprakenstelsel/begrip-gtk-leverancier/) is geregeld bij de advisering over de verdere ontwikkeling van het Twiin Afsprakenstelsel, waaronder bij het vaststellen van nieuwe releases van het Twiin Afsprakenstelsel. Besluitvorming over de doorontwikkeling van het Twiin Afsprakenstelsel vindt plaats in overeenstemming met het [releasebeleid ](/afsprakenstelsel/6-5-releasebeleid/)en het [juridisch kader](/afsprakenstelsel/7-1-juridisch-kader/). Zoals uitgelegd in [missie, visie en doelstellingen](/afsprakenstelsel/3-missie-visie-doelstellingen/), volgt de Twiin Organisatie de strategische besluiten die worden genomen op basis van de Nationale Strategie voor het Gezondheidsinformatiestelsel. De overlegtafels zijn bedoeld om te adviseren over uitvoeringsvragen die spelen binnen deze kaders.
 
 ### **Artikel 3. Overlegtafel Twiin Deelnemers \& Twiin Dienstverleners**
 
@@ -39,7 +39,7 @@ b. Iedere overlegtafel vergadert minimaal één keer per geplande release of zo 
 
 c. De notulen, inclusief de lijst met adviezen worden gedeeld binnen twee weken na afloop van de vergadering.
 
-d. Iedere overlegtafel wordt ondersteund door een secretaris, welke wordt geleverd door de [++Twiin Organisatie++](/afsprakenstelsel/begrip-twiin-organisatie/).
+d. Iedere overlegtafel wordt ondersteund door een secretaris, welke wordt geleverd door de [Twiin Organisatie](/afsprakenstelsel/begrip-twiin-organisatie/).
 
 e. De Twiin Organisatie kan besluiten om de beide overlegtafels gezamenlijk bijeen te laten komen.
 
@@ -47,7 +47,7 @@ e. De Twiin Organisatie kan besluiten om de beide overlegtafels gezamenlijk bije
 
 Iedere overlegtafel heeft de volgende taken:
 
-* Adviseren van het [++Twiin Bestuur++](/afsprakenstelsel/begrip-twiin-bestuur/) over doorontwikkeling van het Twiin Afsprakenstelsel binnen het juridische kader en de strategische besluiten die worden genomen op basis van de Nationale Strategie voor het Gezondheidsinformatiestelsel.
+* Adviseren van het [Twiin Bestuur](/afsprakenstelsel/begrip-twiin-bestuur/) over doorontwikkeling van het Twiin Afsprakenstelsel binnen het juridische kader en de strategische besluiten die worden genomen op basis van de Nationale Strategie voor het Gezondheidsinformatiestelsel.
 
 * Adviseren van het Twiin Bestuur over de wijze of timing van de implementatie van een nieuwe release van het Twiin Afsprakenstelsel.
 

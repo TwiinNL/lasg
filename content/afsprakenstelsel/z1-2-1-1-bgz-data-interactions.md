@@ -22,6 +22,7 @@ All relevant interactions for the Notified Pull interaction sequence on data lev
 
 Description of the interactions in this sequence diagram:
 
+| | |
 |---|---|
 | **Steps** | **Description** |
 | 1 | If the Notified Pull is part of a managed workflow involving both the Sending Organization and the Receiving Organization, and this workflow specifies the creation of a FHIR 'workflow task' at the sending system, then the flow starts with a creation of this task on the sending system. See [Notification Task vs Workflow Task](/afsprakenstelsel/10-3-1-1-notified-pull-data-interactions/#notification-task-vs-workflow-task) for additional details. |

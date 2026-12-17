@@ -22,7 +22,7 @@ De eisen hieronder zijn validatie-eisen geldend voor de BgZ. Toelichting over de
 | **Rol** | GTK |
 | **Actor** | GTK Verzender |
 | **Toepassing** | BgZ Correspondentie |
-| **Referenties** | [Z1.4.4 \| BgZ: Autorisatie](/afsprakenstelsel/z1-4-4-bgz-autorisatie/) [PvE \| Notified Pull](/afsprakenstelsel/pve-notified-pull/) |
+| **Referenties** | [Z1.4.4 \| BgZ: Autorisatie](/afsprakenstelsel/z1-4-4-bgz-autorisatie/) · [PvE \| Notified Pull](/afsprakenstelsel/pve-notified-pull/) |
 | **Toetsingscategorie** | Geen |
 | **Toetsingsvorm** | Zelfverklaring |
 | **Niveau** | Specifiek |
@@ -75,7 +75,7 @@ De eisen hieronder zijn validatie-eisen geldend voor de BgZ. Toelichting over de
 | **Rol** | GTK |
 | **Actor** | GTK Verzender |
 | **Toepassing** | BgZ Correspondentie |
-| **Referenties** | [10.5.1 \| Twiin-01 \| Send Notification Task](/afsprakenstelsel/10-5-1-twiin-01-send-notification-task/) [Z1.4.1 \| BgZ: FHIR Task reference codes](/afsprakenstelsel/z1-4-1-bgz-fhir-task-reference-codes/) [Z3.3.1 \| Twiin-01 \| Send Cor Notification Task](/afsprakenstelsel/z3-3-1-twiin-01-send-cor-notification-task/) |
+| **Referenties** | [10.5.1 \| Twiin-01 \| Send Notification Task](/afsprakenstelsel/10-5-1-twiin-01-send-notification-task/) · [Z1.4.1 \| BgZ: FHIR Task reference codes](/afsprakenstelsel/z1-4-1-bgz-fhir-task-reference-codes/) · [Z3.3.1 \| Twiin-01 \| Send Cor Notification Task](/afsprakenstelsel/z3-3-1-twiin-01-send-cor-notification-task/) |
 | **Toetsingscategorie** | Geen |
 | **Toetsingsvorm** | Technisch |
 | **Niveau** | Specifiek |
@@ -84,16 +84,12 @@ De eisen hieronder zijn validatie-eisen geldend voor de BgZ. Toelichting over de
 |---|---|
 | **Status** | Normatief |
 | **Omschrijving** | GTK Ontvanger MOET een Notificatie-task die voldoet aan het afgesproken profiel kunnen interpreteren. |
-| **Toelichting** | Voor typering van Task.input met SNOMED CT- of LOINC-codes geldt de lijst in Z1.4.1.
-
-> [!INFO]
-> Deze lijst vervalt bij opname van de TTA FHIR - Harmonized Notified Pull (v2.x); typering op FHIR-profiel heeft de voorkeur (zie Z1.3.1).                                                                                                     |
-
+| **Toelichting** | Voor typering van Task.input met SNOMED CT- of LOINC-codes geldt de lijst in Z1.4.1. Deze lijst vervalt bij opname van de TTA FHIR - Harmonized Notified Pull (v2.x); typering op FHIR-profiel heeft de voorkeur (zie Z1.3.1). |
 | **Vereiste** | MOET |
 | **Rol** | GTK |
 | **Actor** | GTK Ontvanger |
 | **Toepassing** | BgZ Correspondentie |
-| **Referenties** | [10.5.1 \| Twiin-01 \| Send Notification Task](/afsprakenstelsel/10-5-1-twiin-01-send-notification-task/) [Z1.4.1 \| BgZ: FHIR Task reference codes](/afsprakenstelsel/z1-4-1-bgz-fhir-task-reference-codes/) [Z3.3.1 \| Twiin-01 \| Send Cor Notification Task](/afsprakenstelsel/z3-3-1-twiin-01-send-cor-notification-task/) |
+| **Referenties** | [10.5.1 \| Twiin-01 \| Send Notification Task](/afsprakenstelsel/10-5-1-twiin-01-send-notification-task/) · [Z1.4.1 \| BgZ: FHIR Task reference codes](/afsprakenstelsel/z1-4-1-bgz-fhir-task-reference-codes/) · [Z3.3.1 \| Twiin-01 \| Send Cor Notification Task](/afsprakenstelsel/z3-3-1-twiin-01-send-cor-notification-task/) |
 | **Toetsingscategorie** | Via Twiin |
 | **Toetsingsvorm** | Technisch |
 | **Niveau** | Specifiek |

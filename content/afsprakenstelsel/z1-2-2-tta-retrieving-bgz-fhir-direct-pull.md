@@ -33,5 +33,6 @@ The sequence diagram below visualises the flow for the Direct Pull interaction s
 
 The section consists of two steps. The steps correspond to the numbers in the sequence diagram.
 
+| | | |
 |---|---|---|
 | **Retrieving Organization performs Pull interaction(s)** | 1-2 | The Retrieving System executes the necessary FHIR queries to retrieve the necessary information for the use case. See [10.5.4 \| Twiin-04 \| Search Resource(s)](/afsprakenstelsel/10-5-4-twiin-04-search-resource/) for a detailed description for the retrieval of resources. |

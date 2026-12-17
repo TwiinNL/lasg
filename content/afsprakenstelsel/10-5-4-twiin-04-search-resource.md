@@ -27,12 +27,12 @@ This section describes the transaction of the retrieval of the FHIR® resources.
 >
 > ## Use Case Roles
 >
-> **Actor:**Requesting GTK
+> **Actor:** Requesting GTK
 >
-> **Role:**Sends a request for resources on behalf of a retrieving user
+> **Role:** Sends a request for resources on behalf of a retrieving user
 > In the communication pattern notified pull, this is the Receiving GTK.
 
-**Actor:**Responding GTK
+**Actor:** Responding GTK
 
 **Role:** Processes the request and responds with the requested resources
 

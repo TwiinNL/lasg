@@ -23,11 +23,11 @@ This transaction is based on the IHE ITI-90 transaction (mCSD RESTful Query).
 
 ## Use Case Roles
 
-**Actor:**Sending GTK
+**Actor:** Sending GTK
 
-**Role:**Requests the HealthcareService on behalf of a requesting user or system
+**Role:** Requests the HealthcareService on behalf of a requesting user or system
 
-**Actor:**Receiving GTK
+**Actor:** Receiving GTK
 
 **Role:** Processes the request and responds with the requested resource
 

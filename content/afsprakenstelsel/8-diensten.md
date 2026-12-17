@@ -23,10 +23,4 @@ Diensten zoals uitgewerkt in dit hoofdstuk 8 zijn ingericht op basis van de volg
 
 * De dienstverlening wordt zo dicht mogelijk bij de bron uitgevoerd: lokaal dan wel regionaal. Hierdoor ontstaan efficiënt ingerichte beheerprocessen en dienstverlening. Regie vindt plaats op landelijk niveau.
 
-* [8.1 \| Aansluiten](/afsprakenstelsel/8-1-aansluiten/)
-* [8.2 \| Valideren](/afsprakenstelsel/8-2-valideren/)
-* [8.3 \| Ketenregie](/afsprakenstelsel/8-3-ketenregie/)
-* [8.4 \| Risicoanalyse](/afsprakenstelsel/8-4-risicoanalyse/)
-* [8.5 \| Handhaving](/afsprakenstelsel/8-5-handhaving/)
-
 {{< child-pages >}}

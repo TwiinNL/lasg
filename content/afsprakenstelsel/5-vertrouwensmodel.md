@@ -75,7 +75,7 @@ Het Twiin Afsprakenstelsel is daarbij het geheel van afspraken dat nodig is om h
 | **Toestemming** | NEN 7517 | [9.1](/afsprakenstelsel/9-1-validatievoorwaarden-twiin-deelnemer/) \| TW-V-DNB-029 en TW-V-DNB-030 | [10.2.3 \| Generieke functie - Toestemming](/afsprakenstelsel/10-2-3-generieke-functie-toestemming/) |
 | **Logging** | NEN 7513 | [9.1](/afsprakenstelsel/9-1-validatievoorwaarden-twiin-deelnemer/) \| TW-V-DNB-034, TW-V-DNB-035 en TW-V-DNB-036 | [10.2.4 \| Generieke functie - Logging](/afsprakenstelsel/10-2-4-generieke-functie-logging/) |
 | **Transparantie** | n.v.t. | [9.1](/afsprakenstelsel/9-1-validatievoorwaarden-twiin-deelnemer/) \| TW-V-DNB-011 | NVT |
-| *Generieke functies die randvoorwaardelijk zijn voor uitwisseling van gegevens:* ||||
+| *Generieke functies die randvoorwaardelijk zijn voor uitwisseling van gegevens:* | | | |
 | **Adressering** | n.v.t. | [9.1](/afsprakenstelsel/9-1-validatievoorwaarden-twiin-deelnemer/) \| TW-V-DNB-032 en TW-V-DNB-033 | [10.2.5 \| Generieke functie - Adressering](/afsprakenstelsel/10-2-5-generieke-functie-adressering/) |
 | **Routering** | n.v.t. | [9.1](/afsprakenstelsel/9-1-validatievoorwaarden-twiin-deelnemer/) \| TW-V-DNB-033 | [10.2.6 \| Generieke functie - Routering (Trial)](/afsprakenstelsel/10-2-6-generieke-functie-routering/) |
 | **Lokalisatie** | NEN 7519 | [9.1](/afsprakenstelsel/9-1-validatievoorwaarden-twiin-deelnemer/) \| TW-V-DNB-031 | [10.2.7 \| Generieke functie - Lokalisatie](/afsprakenstelsel/10-2-7-generieke-functie-lokalisatie/) |

@@ -33,5 +33,6 @@ Met deze ondertekening, verklaart Twiin:
 
 * akkoord te gaan met het gebruik van de term Twiin Dienstverlener in online en offline communicatie door Twiin Dienstverlener.
 
+| | |
 |---|---|
-| **Statutaire naam:** Naam:   Functie:  Datum, plaats:  Handtekening:  | **Twiin Organisatie** Naam:   Functie:  Datum, plaats:  Handtekening:  |
+| **Statutaire naam:** Naam:   Functie:  Datum, plaats:  Handtekening: | **Twiin Organisatie** Naam:   Functie:  Datum, plaats:  Handtekening: |

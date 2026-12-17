@@ -71,6 +71,7 @@ Provide X-User Assertion
 
 The SAML token is only valid for 10 minutes. The SAML token has the following attributes (in addition to the required attributes from the SAML-standard)
 
+| | | |
 |---|---|---|
 | **Element** | **Opt.** | **DataType** |
 | urn:nl:otv:names:tc:1.0:subject:mandated | **C** | HL7 V3 II |
@@ -85,6 +86,7 @@ The SAML token is only valid for 10 minutes. The SAML token has the following at
 > [!WARNING]
 > The SAML token is only required in the transactions **between** GTK (external traffic).
 
+| | | |
 |---|---|---|
 | Identification Raadpleger | | |
 | Name: | urn:nl:otv:names:tc:1.0:subject:mandated | |
@@ -92,6 +94,7 @@ The SAML token is only valid for 10 minutes. The SAML token has the following at
 | Example: | `extension="123456789" root="2.16.528.1.1007.3.1" assigningAuthorityName="CIBG"` | |
 | Opt.: | **Conditional** , required if the person is mandated by the *verantwoordelijke-id.* | |
 
+| | |
 |---|---|
 | Identification Verantwoordelijke | |
 | Name: | urn:ihe:iti:xua:2017:subject:provider-identifier |
@@ -99,6 +102,7 @@ The SAML token is only valid for 10 minutes. The SAML token has the following at
 | Example: | `extension="123456782" root="2.16.528.1.1007.3.1" assigningAuthorityName="CIBG"` |
 | Opt.: | **Required,** UZI-nummer *verantwoordelijke.* |
 
+| | |
 |---|---|
 | *Rolcode* *verantwoordelijke* healthcare provider | |
 | Name: | urn:oasis:names:tc:xacml:2.0:subject:role |
@@ -106,6 +110,7 @@ The SAML token is only valid for 10 minutes. The SAML token has the following at
 | Example: | `code="01.013" codeSystem="2.16.840.1.113883.2.4.15.111" codeSystemName="RoleCodeNL" displayName="Arts v. maag-darm-leverziekten"` |
 | Opt.: | **Required,** UZI *rolcode* |
 
+| | |
 |---|---|
 | Data category | |
 | Name: | urn:ihe:iti:appc:2016:document-entry:event-code |
@@ -113,6 +118,7 @@ The SAML token is only valid for 10 minutes. The SAML token has the following at
 | Example: | `code="GGC007" codeSystem="2.16.840.1.113883.2.4.3.111.5.10.1"` |
 | Opt.: | **Optional** |
 
+| | |
 |---|---|
 | Identification *verantwoordelijke* provider | |
 | Name: | urn:nl:otv:names:tc:1.0:subject:provider-institution |
@@ -120,6 +126,7 @@ The SAML token is only valid for 10 minutes. The SAML token has the following at
 | Example: | `<AttributeValue DataType="urn:hl7-org:v3#II" > <InstanceIdentifier xmlns="urn:hl7-org:v3" extension="00014332" root="2.16.528.1.1007.3.3" /></AttributeValue>` |
 | Opt.: | **Required, URA** |
 
+| | |
 |---|---|
 | Alternative Identification *verantwoordelijke* provider | |
 | Name: | urn:oasis:names:tc:xspa:1.0:subject:organization |
@@ -127,6 +134,7 @@ The SAML token is only valid for 10 minutes. The SAML token has the following at
 | Example: | `<saml:Attribute Name="urn:oasis:names:tc:xspa:1.0:subject:organization"> <saml:AttributeValue>Family Medical Clinic</saml:AttributeValue> </saml:Attribute>` |
 | Opt.: | **Conditional, required if**urn:oasis:names:tc:xspa:1.0:subject:organization-id is not empty |
 
+| | |
 |---|---|
 | Alternative Identification *verantwoordelijke* provider (id) | |
 | Name: | urn:oasis:names:tc:xspa:1.0:subject:organization-id |
@@ -134,6 +142,7 @@ The SAML token is only valid for 10 minutes. The SAML token has the following at
 | Example: | `<saml:Attribute Name="urn:oasis:names:tc:xspa:1.0:subject:organization-id"> <saml:AttributeValue>http://familymedicalclinic.org</saml:AttributeValue> </saml:Attribute>` |
 | Opt.: | **Conditional, required if**urn:oasis:names:tc:xspa:1.0:subject:organization is not empty |
 
+| | | |
 |---|---|---|
 | Purpose of use | | |
 | Name: | urn:oasis:names:tc:xspa:1.0:subject:purposeofuse | |

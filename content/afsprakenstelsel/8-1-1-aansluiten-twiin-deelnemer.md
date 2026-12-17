@@ -27,21 +27,21 @@ De Twiin Deelnemer is ervoor verantwoordelijk kennis te nemen van de taken en ve
 
 ## Toelichting processtappen aansluiten deelnemer
 
-| 1. Aansluiten ||
+| 1. Aansluiten | |
 |---|---|
 | Input | Intentie van een zorgaanbieder om aan te sluiten bij Twiin en KvK-inschrijving |
 | Activiteit | Een aspirant Twiin Deelnemer vult het aansluitformulier in op Twiin.nl. |
 | Output | Ingevuld aansluitformulier |
 | Wie? | * Twiin Deelnemer |
 
-| 2. Tekenen deelnemersovereenkomst ||
+| 2. Tekenen deelnemersovereenkomst | |
 |---|---|
 | Input | Zelfbeoordeling Validatievoorwaarden Twiin Deelnemer |
 | Activiteit | Na ontvangst van het aansluitformulier wordt de deelnemersovereenkomst opgesteld en getekend door de Twiin Organisatie en voor ondertekening aan de aspirant Twiin Deelnemer gestuurd. De Twiin Deelnemer ondertekent de deelnemersovereenkomst en stuurt deze terug aan de Twiin Organisatie. |
 | Output | Getekende deelnemersovereenkomst |
 | Wie? | * Twiin Organisatie * Twiin Deelnemer |
 
-| 3. Publiceren ||
+| 3. Publiceren | |
 |---|---|
 | Input | Deelnemersovereenkomst |
 | Activiteit | De Twiin Organisatie publiceert een actuele lijst met de nieuwe Twiin Deelnemer. |

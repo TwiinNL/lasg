@@ -19,6 +19,7 @@ An Audit Viewer requests (a selection of) syslog events from the Audit Record Re
 
 ## Referenced standards
 
+| | |
 |---|---|
 | RFC2616 | IETF Hypertext Transfer Protocol -- HTTP/1.1 |
 | RFC4627 | The application/json Media Type for JavaScript Object Notation (JSON) |

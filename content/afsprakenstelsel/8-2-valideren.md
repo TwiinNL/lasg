@@ -13,7 +13,4 @@ Een [Twiin Deelnemer](/afsprakenstelsel/begrip-twiin-deelnemer/) werkt vanaf het
 
 In de onderliggende pagina's staat een korte omschrijving van de dienst en de toegevoegde waarde.
 
-* [8.2.1 \| Validatie Twiin Deelnemer](/afsprakenstelsel/8-2-1-validatie-twiin-deelnemer/)
-* [8.2.2 \| Validatie GTK](/afsprakenstelsel/8-2-2-validatie-gtk/)
-
 {{< child-pages >}}

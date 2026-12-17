@@ -23,11 +23,11 @@ This transaction supports the request of an authentication token by the Requesti
 
 ## Use Case Roles
 
-**Actor:**Authorization Client
+**Actor:** Authorization Client
 
-**Role:**Client requesting an access token to authorize RESTful transactions
+**Role:** Client requesting an access token to authorize RESTful transactions
 
-**Actor:**Authorization Server
+**Actor:** Authorization Server
 
 **Role:** Server that grants access tokens
 
@@ -63,6 +63,7 @@ The client assertion is a JWS Compact Serialized JWT that consists of a header, 
 
 The header carries the claims listed below:
 
+| | | |
 |---|---|---|
 | **Claim** | **Description** | **Required** |
 | **typ** | Token type, must be "JWT" | Yes |
@@ -71,30 +72,13 @@ The header carries the claims listed below:
 
 The payload contains a set of claims listed below:
 
+| | | |
 |---|---|---|
 | **Claim** | **Description** | **Required** |
-| **jti** | Unique identifier of the client assertion. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.7>.
-
-> [!NOTE]
->
-
-> [!NOTE]
-> The jti (JWT ID) is a unique identifier for a token and must not be reused. An assertion containing a duplicate jti (i.e., one that has been previously processed) shall be rejected to prevent replay attacks. Implementations should maintain a mechanism to track used jti values for the duration of their validity period. | Yes          |
-
+| **jti** | Unique identifier of the client assertion. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.7>. The jti (JWT ID) is a unique identifier for a token and must not be reused. An assertion containing a duplicate jti (i.e., one that has been previously processed) shall be rejected to prevent replay attacks. Implementations should maintain a mechanism to track used jti values for the duration of their validity period. | Yes |
 | **iss** | Identifier of the system that issued the client assertion. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.1> and <https://www.rfc-editor.org/rfc/rfc7523.html#section-3>. | Yes |
-| **iat** | The time at which the client assertion was issued. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.6>.
-
-> [!NOTE]
-> If there is an agreed age of a client assertion.                                                                                                                                                                                                                                                                        | Conditional  |
-
-| **exp** | The expiration time on or after which the client assertion shall not be accepted for processing. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.4> and <https://www.rfc-editor.org/rfc/rfc7523.html#section-3>.
-
-> [!NOTE]
->
-
-> [!NOTE]
-> The expiration time (exp) claim in the assertion shall not exceed 5 minutes (300 seconds) from the time of issuance. Any assertion with an exp value set beyond this limit must be rejected.                  | Yes          |
-
+| **iat** | The time at which the client assertion was issued. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.6>. If there is an agreed age of a client assertion. | Conditional |
+| **exp** | The expiration time on or after which the client assertion shall not be accepted for processing. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.4> and <https://www.rfc-editor.org/rfc/rfc7523.html#section-3>. The expiration time (exp) claim in the assertion shall not exceed 5 minutes (300 seconds) from the time of issuance. Any assertion with an exp value set beyond this limit must be rejected. | Yes |
 | **nbf** | The time before which the token shall not be accepted for processing. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.5> and <https://www.rfc-editor.org/rfc/rfc7523.html#section-3>. | No |
 | **aud** | Identifier of the authorization server token endpoint where this client assertion is to be used. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.3> and <https://www.rfc-editor.org/rfc/rfc7523.html#section-3>. | Yes |
 | **sub** | Identifier of the OAuth client that requests access. This claim must match the value of the client_id parameter in the access token request. Note that the client is specified as the system that submits the access token request. | Yes |
@@ -111,6 +95,7 @@ The authorization assertion is a JWS Compact Serialized JWT that consists of a h
 
 The header carries the claims listed below:
 
+| | | |
 |---|---|---|
 | **Claim** | **Description** | **Required** |
 | **typ** | Token type, must be "JWT" | Yes |
@@ -119,56 +104,22 @@ The header carries the claims listed below:
 
 The payload contains a set of claims that carry information required by NEN 7512 and NEN 7513.
 
-|---|---|---|
-| **Claim** | **Description** | **Required** |
-| **jti** | Unique identifier of the authorization assertion. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.7>. The jti (JWT ID) is a unique identifier for a token and must not be reused. An assertion containing a duplicate jti (i.e., one that has been previously processed) shall be rejected to prevent replay attacks. Implementations should maintain a mechanism to track used jti values for the duration of their validity period. | Yes |
-| **iss** | Identifier of the system that issued the authorization assertion. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.1> and <https://www.rfc-editor.org/rfc/rfc7523.html#section-3>. | Yes |
-| **iat** | The time at which the authorization assertion was issued. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.6>.
-
-> [!NOTE]
-> This is only required if there is an agreed age of an authorization assertion.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | Conditional  |
-
-| **exp** | The expiration time on or after which the authorization assertion shall not be accepted for processing. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.4> and <https://www.rfc-editor.org/rfc/rfc7523.html#section-3>. The expiration time (exp) claim in the assertion shall not exceed 5 minutes (300 seconds) from the time of issuance. Any assertion with an exp value set beyond this limit must be rejected. | Yes |
-| **nbf** | The time before which the token shall not be accepted for processing. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.5> and <https://www.rfc-editor.org/rfc/rfc7523.html#section-3>. | No |
-| **aud** | Identifier of the authorization server token endpoint where this authorization assertion is to be used. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.3> and <https://www.rfc-editor.org/rfc/rfc7523.html#section-3>. | Yes |
-| **sub** | Identifier of the **healthcare organization**that requests access. **URA nummer** is mandatory, *additionaly*other identifiers may be added. The codesystem (`issuing_system`) for the identifier is also mandatory. For the URA this is OID: 2.16.528.1.1007.3.3 [5.1 \| Vertrouwen: Identificatie](/afsprakenstelsel/5-1-vertrouwen-identificatie/)
-
-> [!WARNING]
->
-
-> [!WARNING]
->
-
-> [!INFO]
-> Allowed format for this identifier is: * `http://fhir.nl/fhir/NamingSystem/ura|<URA>`                                                                                                                                                                                                                                                                                                                 | Yes          |
->
-> | **sub_role**           | Code of the type of the **organization** (healthcare supplier) that requests access. **RoleCodeNL** is mandatory. The codesystem (`issuing_system`) for the identifier is also mandatory. For the RoleCodeNL this is OID: 2.16.840.1.113883.2.4.15.1060
->
-> > [!NOTE]
-> > Sub role is required when the responding party needs to check the patient consent. For instance when a user does not have an authorization base when requesting patient information.                                                                                                                                                                                                                                                                                                                 | Conditional  |
->
-> | **user_id**            | Identifier of the **responsible user**(healthcare professional) who requests access.
->
-> > [!WARNING]
-> > **Preferred: UZI nummer** Allowed formats for this identifier are: * `urn:oid:2.16.528.1.1007.3.1.<UZI>` (without leading zero of UZI) * `http://fhir.nl/fhir/NamingSystem/uzi-nr-pers|<UZI>` [5.1 \| Vertrouwen: Identificatie](/afsprakenstelsel/5-1-vertrouwen-identificatie/)
->
-> > [!WARNING]
-> > **User or system** In some cases a system is allowed to access data without a specific user being involved. Whenever there is a request for patient information, the identifier of the responsible user MUST be communicated. The only known exception to this rule is the retrieval of the Workflow Task that is requested based on the Notification Task in the TTA Notified Pull. | Yes          |
->
-> | **user_role**          | Code of the role of the responsible user (healthcare professional) who requests access.
->
-> > [!WARNING]
-> > **Preferred: UZI rolcode** Allowed formats for this code are: * `urn:oid:2.16.840.1.113883.2.4.15.111.<UZI rolcode` (without leading zero, both before and after the . within the UZI rolcode) * `http://fhir.nl/fhir/NamingSystem/uzi-rolcode|<UZI rolcode>` [5.1 \| Vertrouwen: Identificatie](/afsprakenstelsel/5-1-vertrouwen-identificatie/)
->
-> > [!NOTE]
-> > User identification (user_id and user_role claims) is only required in the authorization assertion when access to patient data is requested. This implies that these claims are not required in authorization assertions used in access token requests for Notification endpoints.                                | Conditional  |
->
-> | **authorizer**         | Identifier of the **healthcare organization**that grants access. **URA nummer** is mandatory, *additionaly*other identifiers may be added. The codesystem (`issuing_system`) for the identifier is also mandatory. For URA this is OID: 2.16.528.1.1007.3.3 [5.1 \| Vertrouwen: Identificatie](/afsprakenstelsel/5-1-vertrouwen-identificatie/) Allowed format for this identifier is: * `http://fhir.nl/fhir/NamingSystem/ura|<URA>`                                                                                                                                                                                                                                                                                                                       | Yes          |
-> | **authorization_base** | See [Authorization base](/afsprakenstelsel/10-6-2-1-twiin-07-token-request/#authorization-base)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | No           |
-> | **patient**            | Identifier of the patient for whom data is exchanged. [5.1 \| Vertrouwen: Identificatie](/afsprakenstelsel/5-1-vertrouwen-identificatie/) Allowed format for this identifier is: * `urn:oid:2.16.840.1.113883.2.4.6.3.<BSN>` (without leading zero of BSN)
-
-> [!NOTE]
-> Patient identification is only required when the Sending System requests access to the Notification endpoint of the Receiving System and the Sending System does not provide a Workflow Task that refers to a Patient resource containing the BSN of the patient. This way, the Receiving System is always able to identify a patient by BSN based on a Notification. The Receiving System must support receiving the BSN through the patient claim.                                             | Conditional  |
+| | | | |
+|---|---|---|---|
+| **Claim** | **Description** | **Required** | |
+| **jti** | Unique identifier of the authorization assertion. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.7>. The jti (JWT ID) is a unique identifier for a token and must not be reused. An assertion containing a duplicate jti (i.e., one that has been previously processed) shall be rejected to prevent replay attacks. Implementations should maintain a mechanism to track used jti values for the duration of their validity period. | Yes | |
+| **iss** | Identifier of the system that issued the authorization assertion. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.1> and <https://www.rfc-editor.org/rfc/rfc7523.html#section-3>. | Yes | |
+| **iat** | The time at which the authorization assertion was issued. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.6>. This is only required if there is an agreed age of an authorization assertion. | Conditional | |
+| **exp** | The expiration time on or after which the authorization assertion shall not be accepted for processing. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.4> and <https://www.rfc-editor.org/rfc/rfc7523.html#section-3>. The expiration time (exp) claim in the assertion shall not exceed 5 minutes (300 seconds) from the time of issuance. Any assertion with an exp value set beyond this limit must be rejected. | Yes | |
+| **nbf** | The time before which the token shall not be accepted for processing. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.5> and <https://www.rfc-editor.org/rfc/rfc7523.html#section-3>. | No | |
+| **aud** | Identifier of the authorization server token endpoint where this authorization assertion is to be used. See <https://www.rfc-editor.org/rfc/rfc7519#section-4.1.3> and <https://www.rfc-editor.org/rfc/rfc7523.html#section-3>. | Yes | |
+| **sub** | Identifier of the **healthcare organization**that requests access. **URA nummer** is mandatory, *additionaly*other identifiers may be added. The codesystem (`issuing_system`) for the identifier is also mandatory. For the URA this is OID: 2.16.528.1.1007.3.3 [5.1 \| Vertrouwen: Identificatie](/afsprakenstelsel/5-1-vertrouwen-identificatie/) Allowed format for this identifier is: * `http://fhir.nl/fhir/NamingSystem/ura | <URA>` | Yes |
+| **sub_role** | Code of the type of the **organization** (healthcare supplier) that requests access. **RoleCodeNL** is mandatory. The codesystem (`issuing_system`) for the identifier is also mandatory. For the RoleCodeNL this is OID: 2.16.840.1.113883.2.4.15.1060 Sub role is required when the responding party needs to check the patient consent. For instance when a user does not have an authorization base when requesting patient information. | Conditional | |
+| **user_id** | Identifier of the **responsible user**(healthcare professional) who requests access. **Preferred: UZI nummer** Allowed formats for this identifier are: * `urn:oid:2.16.528.1.1007.3.1.<UZI>` (without leading zero of UZI) * `http://fhir.nl/fhir/NamingSystem/uzi-nr-pers | <UZI>` [5.1 \| Vertrouwen: Identificatie](/afsprakenstelsel/5-1-vertrouwen-identificatie/) **User or system** In some cases a system is allowed to access data without a specific user being involved. Whenever there is a request for patient information, the identifier of the responsible user MUST be communicated. The only known exception to this rule is the retrieval of the Workflow Task that is requested based on the Notification Task in the TTA Notified Pull. | Yes |
+| **user_role** | Code of the role of the responsible user (healthcare professional) who requests access. **Preferred: UZI rolcode** Allowed formats for this code are: * `urn:oid:2.16.840.1.113883.2.4.15.111.<UZI rolcode` (without leading zero, both before and after the . within the UZI rolcode) * `http://fhir.nl/fhir/NamingSystem/uzi-rolcode | <UZI rolcode>` [5.1 \| Vertrouwen: Identificatie](/afsprakenstelsel/5-1-vertrouwen-identificatie/) User identification (user_id and user_role claims) is only required in the authorization assertion when access to patient data is requested. This implies that these claims are not required in authorization assertions used in access token requests for Notification endpoints. | Conditional |
+| **authorizer** | Identifier of the **healthcare organization**that grants access. **URA nummer** is mandatory, *additionaly*other identifiers may be added. The codesystem (`issuing_system`) for the identifier is also mandatory. For URA this is OID: 2.16.528.1.1007.3.3 [5.1 \| Vertrouwen: Identificatie](/afsprakenstelsel/5-1-vertrouwen-identificatie/) Allowed format for this identifier is: * `http://fhir.nl/fhir/NamingSystem/ura | <URA>` | Yes |
+| **authorization_base** | See [Authorization base](/afsprakenstelsel/10-6-2-1-twiin-07-token-request/#authorization-base) | No | |
+| **patient** | Identifier of the patient for whom data is exchanged. [5.1 \| Vertrouwen: Identificatie](/afsprakenstelsel/5-1-vertrouwen-identificatie/) Allowed format for this identifier is: * `urn:oid:2.16.840.1.113883.2.4.6.3.<BSN>` (without leading zero of BSN) Patient identification is only required when the Sending System requests access to the Notification endpoint of the Receiving System and the Sending System does not provide a Workflow Task that refers to a Patient resource containing the BSN of the patient. This way, the Receiving System is always able to identify a patient by BSN based on a Notification. The Receiving System must support receiving the BSN through the patient claim. | Conditional | |
 
 The Issuer of the authorization assertion may include additional claims in the authorization assertion, but the Issuer shall not require the authorization server to process these claims.
 
@@ -194,17 +145,15 @@ The authorization server must provide the granted access scope in the access tok
 
 Based on the paragraphs above each access token request contains the parameters listed below:
 
-|---|---|---|
-| **Parameter** | **Value** | **Required** |
-| **grant_type** | "urn:ietf:params:oauth:grant-type:jwt-bearer" | Yes |
-| **assertion** | JWT authorization assertion as specified in paragraph [Authorization grant](/afsprakenstelsel/10-6-2-1-twiin-07-token-request/#authorization-grant). | Yes |
-| **client_assertion_type** | "urn:ietf:params:oauth:client-assertion-type:jwt-bearer" | Yes |
-| **client_assertion** | JWT client assertion as specified in paragraph [Request message](/afsprakenstelsel/10-6-2-1-twiin-07-token-request/#request-message). | Yes |
-| **client_id** | ID of the resource client. This ID is issued by the authorization server. The value of the "client_id" parameter must identify the same client as is identified by the client assertion. | Yes |
-| **scope** | Space separated list of requested scopes, see paragraph [Authorization scope](/afsprakenstelsel/10-6-2-1-twiin-07-token-request/#authorization-scope).
-
-> [!INFO]
-> The scope must not be encoded before the `x-www-form-urlencoded` encoding. e.g. before encoding it should look like: patient/Observation.s?code=http://loinc.org|29463-7 | Conditional  |
+| | | | |
+|---|---|---|---|
+| **Parameter** | **Value** | **Required** | |
+| **grant_type** | "urn:ietf:params:oauth:grant-type:jwt-bearer" | Yes | |
+| **assertion** | JWT authorization assertion as specified in paragraph [Authorization grant](/afsprakenstelsel/10-6-2-1-twiin-07-token-request/#authorization-grant). | Yes | |
+| **client_assertion_type** | "urn:ietf:params:oauth:client-assertion-type:jwt-bearer" | Yes | |
+| **client_assertion** | JWT client assertion as specified in paragraph [Request message](/afsprakenstelsel/10-6-2-1-twiin-07-token-request/#request-message). | Yes | |
+| **client_id** | ID of the resource client. This ID is issued by the authorization server. The value of the "client_id" parameter must identify the same client as is identified by the client assertion. | Yes | |
+| **scope** | Space separated list of requested scopes, see paragraph [Authorization scope](/afsprakenstelsel/10-6-2-1-twiin-07-token-request/#authorization-scope). The scope must not be encoded before the `x-www-form-urlencoded` encoding. e.g. before encoding it should look like: patient/Observation.s?code=http://loinc.org | 29463-7 | Conditional |
 
 Note that the access token request effectively contains two JWT assertions:
 

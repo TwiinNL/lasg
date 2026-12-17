@@ -61,7 +61,6 @@ Op AORTA-specifieke afspraken na, ziet Twiin geen reden om af te wijken van de a
 | Spoedeisende hulp arts | 01.071 |
 | Sportarts | 01.074 |
 | Kaakchirurg | 02.054 |
-| | |
 | Physician Assistant | 81.000 |
 | Verpleegkundig specialist AGZ | 30.076 |
 | Verpleegkundig specialist geestelijke gezondheidszorg | 30.069 |

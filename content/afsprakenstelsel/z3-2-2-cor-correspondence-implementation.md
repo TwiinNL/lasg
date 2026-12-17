@@ -15,6 +15,7 @@ The Sending System may choose to provide a Workflow Task resource that can be us
 
 Although the following example only specifies the correspondence, in reality it will probably be part of another
 
+| | | | |
 |---|---|---|---|
 | **Name** | **Card.** | **Type** | **Comments** |
 | **definition** | 0..1 | Reference (ActivityDefinition) | Reference to ActivityDefinition resources that defines the requested activity or service |

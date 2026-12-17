@@ -16,12 +16,7 @@ In dit volume 0 wordt op logisch niveau een overzicht gegeven van de communicati
 In de zorgtoepassingen wordt bepaald hoe een functionele use case het beste ingevuld kan worden met één of meerdere communicatiepatronen.
 
 **Overzicht communicatiepatronen:**
-* [10.1.1 \| Communicatiepatroon: Pull](/afsprakenstelsel/10-1-1-communicatiepatroon-pull/)
-* [10.1.2 \| Communicatiepatroon: Indexed Pull](/afsprakenstelsel/10-1-2-communicatiepatroon-indexed-pull/)
-* [10.1.3 \| Communicatiepatroon: Push](/afsprakenstelsel/10-1-3-communicatiepatroon-push/)
-* [10.1.4 \| Communicatiepatroon: Notified Pull](/afsprakenstelsel/10-1-4-communicatiepatroon-notified-pull/)
+{{< child-pages >}}
 
 Een communicatiepatroon kan daarnaast verschillende technische uitwerkingen hebben namelijk SOAP (IHE XDS) gebaseerd of RESTful (HL7 FHIR) gebaseerd. In volume 1 worden wordt de technische uitwerking van de communicatiepatronen gedaan en eventuele technische varianten daarin.
 ![PushPull.png](/images/ta200/07b9c368-PushPull.png)
-
-{{< child-pages >}}

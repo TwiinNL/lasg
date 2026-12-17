@@ -15,6 +15,7 @@ At every non-logging transaction an audit event is recorded and sent to the Audi
 
 ## Referenced standards
 
+| | |
 |---|---|
 | RFC5424 | The Syslog Protocol. |
 | RFC5425 | Transmission of Syslog Messages over TLS |

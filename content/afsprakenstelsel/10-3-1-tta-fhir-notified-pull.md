@@ -39,6 +39,7 @@ The sequence diagram below visualizes the full flow for the Notified Pull intera
 Each section consists of several steps. The steps correspond to the numbers in the sequence diagram.
 ![10.3.1 TTA Exchanging BgZ - FHIR Notified Pull (1).bmp](/images/ta200/1272c730-10.3.1-TTA-Exchanging-BgZ---FHIR-Notified-Pull-1).bmp)
 
+| | | |
 |---|---|---|
 | **Section** | **Step** | **Description** |
 | **Invite the Receiving Organization** | 1 | If the Notified Pull is part of a managed workflow involving both the Sending Organization and the Receiving Organization, and this workflow specifies the creation of a FHIR Task ('workflow task') at the Sending System, then the flow starts with the creation of this task on the Sending System. |

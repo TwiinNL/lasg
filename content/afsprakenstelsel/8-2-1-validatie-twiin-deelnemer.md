@@ -55,35 +55,35 @@ Het opnieuw doorlopen van de dienst validatie vindt plaats:
 
 ## Toelichtingproces Validatie Twiin Deelnemer
 
-| 1. Verzoek tot validatie ||
+| 1. Verzoek tot validatie | |
 |---|---|
 | Input | Intern besluit van Twiin Deelnemer dat zijn organisatie gereed is voor validatie voor een zorgtoepassing. |
 | Activiteit | Een Twiin Deelnemer meldt zich bij Twiin met een verzoek tot validatie voor een zorgtoepassing. Twiin Casemanager regelt de toegang tot de validatieomgeving. |
 | Output | Bericht aan Twiin Deelnemer over toegang tot validatieomgeving. |
 | Wie? | * Twiin Deelnemer * Twiin Casemanager |
 
-| 2a. Doorlopen generieke validatie ||
+| 2a. Doorlopen generieke validatie | |
 |---|---|
 | Input | Validatieomgeving ingericht met een vragenlijst voor de Twiin Deelnemer. |
 | Activiteit | Beantwoording van vragen m.b.t. voorwaarden voor Twiin Deelnemer en het vastleggen van gevraagde bewijsstukken. De Twiin Deelnemer dient de ingevulde vragenlijst in ter beoordeling. De vragenlijst wordt per validatie voor een zorgtoepassing ingediend. Het kan voorkomen dat antwoorden per zorgtoepassing afwijken. De Twiin Deelnemer wordt begeleid in het voldoen aan de voorwaarden en de activiteiten die daarvoor moeten gebeuren door de Twiin Dienstverlener. |
 | Output | Ingevulde vragenlijst die aantoont dat de Twiin Deelnemer voldoet aan de voorwaarden die gelden voor de Twiin Deelnemer voor de betreffende zorgtoepassing. |
 | Wie? | * Twiin Deelnemer * Twiin Dienstverlener |
 
-| 2b. Doorlopen technische validatie ||
+| 2b. Doorlopen technische validatie | |
 |---|---|
 | Input | Validatieomgeving ingericht met de technische testen voor de betreffende zorgtoepassing. |
 | Activiteit | Uitvoeren van technische testen in de validatieomgeving gericht op het voldoen aan de technische vereisten die gelden voor validatie van een zorgtoepassing. De Twiin Deelnemer wordt begeleid in het inrichten van de testomgeving en het doorlopen van de technische testen door de GTK Leverancier. |
 | Output | Succesvol afgeronde technische testen waarmee is aangetoond dat de Twiin Deelnemer voldoet aan de technische vereisten voor de zorgtoepassing. |
 | Wie? | * Twiin Deelnemer * GTK Leverancier |
 
-| 3. Beoordeling validatieonderdelen en uitbrengen advies ||
+| 3. Beoordeling validatieonderdelen en uitbrengen advies | |
 |---|---|
 | Input | Afgeronde generieke validatie en technische validatie. |
 | Activiteit | Twiin Casemanager brengt advies uit richting het Twiin Bestuur met betrekking tot het toekennen van bewijs van validatie van een zorgtoepassing. Het bestuur van Twiin beoordeelt het doorlopen proces van validatie o.b.v. het advies van de Twiin Casemanager. |
 | Output | Advies en besluit, positief of negatief, over het toekennen van het bewijs van validatie van een zorgtoepassing van Twiin Deelnemer, inclusief een periode dat de validatie van kracht blijft. |
 | Wie? | * Twiin Bestuur |
 
-| 4. Definitief maken validatie ||
+| 4. Definitief maken validatie | |
 |---|---|
 | Input | Positief besluit over het toekennen van het Bewijs van Validatie Twiin Deelnemer door het Twiin Bestuur |
 | Activiteit | Twiin Deelnemer ontvangt een Bewijs van Validatie Twiin Deelnemer |

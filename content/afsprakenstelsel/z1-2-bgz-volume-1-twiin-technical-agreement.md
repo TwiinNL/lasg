@@ -19,9 +19,4 @@ Because of the potential size of and potential security issues with the dataset 
 
 Due to the nature of the dataset, the natural pull is the exchange pattern direct pull. There is only one dataset in each datasource, which means there is no need for further indexing. Localising the datasources is enough to find the dataset.
 
-* [Z1.2.1 \| TTA Exchanging BgZ - FHIR Notified Pull](/afsprakenstelsel/z1-2-1-tta-exchanging-bgz-fhir-notified-pull/)
-* [Z1.2.2 \| TTA Retrieving BgZ - FHIR Direct Pull (Informative)](/afsprakenstelsel/z1-2-2-tta-retrieving-bgz-fhir-direct-pull/)
-* [Z1.2.3 \| TTA Retrieving BgZ - SOAP Indexed Pull](/afsprakenstelsel/z1-2-3-tta-retrieving-bgz-soap-indexed-pull/)
-* [Z1.2.4 \| TTA Exchanging BgZ - SOAP PUSH](/afsprakenstelsel/z1-2-4-tta-exchanging-bgz-soap-push/)
-
 {{< child-pages >}}

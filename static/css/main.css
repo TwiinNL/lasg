@@ -390,3 +390,6 @@ code { font-family:var(--mono); }
   .ta__navtoggle { top:var(--hdr,64px); }
   .ta__nav { top:var(--hdr,64px); }
 }
+/* tabellen zonder kop (Scroll-export): lege kopregel verbergen */
+.ta__content thead tr:not(:has(th:not(:empty))) { display:none; }
+.ta__content table td:first-child strong:only-child { color:var(--navy); }

@@ -13,6 +13,6 @@ Deze transacties worden binnen meerdere zorgtoepassingen gebruikt en vinden plaa
 
 Voor wat betreft de transacties met de gemeenschappelijke voorzieningen:
 
-* [10.6.5 \| Addressing - ZORG-AB Transacties](/afsprakenstelsel/10-6-5-addressering-zorg-ab-transacties/)
+{{< child-pages >}}
 
-* [10.6.3 \| Patient Consent - Mitz Transacties](/afsprakenstelsel/10-6-3-patient-consent-mitz-transacties/)
+{{< child-pages >}}

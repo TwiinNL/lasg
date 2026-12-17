@@ -11,13 +11,4 @@ stelselversie: "2.0.0"
 ---
 De onderliggende pagina's geven de belangrijkste wijzigingen weer die zijn doorgevoerd in de releases van het Twiin Afsprakenstelsel.
 
-* [Release 2.0.0](/afsprakenstelsel/release-2-0-0/)
-* [Release 1.5.0](/afsprakenstelsel/release-1-5-0/)
-* [Release 1.4.1](/afsprakenstelsel/release-1-4-1/)
-* [Release 1.4.0](/afsprakenstelsel/release-1-4-0/)
-* [Release 1.3.1](/afsprakenstelsel/release-1-3-1/)
-* [Release 1.3.0](/afsprakenstelsel/release-1-3-0/)
-* [Release 1.2.1](/afsprakenstelsel/release-1-2-1/)
-* [Voorgaande releases](/afsprakenstelsel/voorgaande-releases/)
-
 {{< child-pages >}}

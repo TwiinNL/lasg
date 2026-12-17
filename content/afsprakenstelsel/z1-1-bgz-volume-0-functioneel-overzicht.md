@@ -54,7 +54,4 @@ Vanuit deze processen zijn er volgens de informatiestandaard functioneel twee ma
 Binnen het Twiin Afsprakenstelsel hergebruiken we graag relevante informatie. [We gebruiken daarom voor deze use cases het beleid "proudly copied from" voor de Nictiz informatiestandaard BgZ](https://informatiestandaarden.nictiz.nl/wiki/BgZ:V1.1_BgZ_MSZ_Informatiestandaard#Use_cases).
 
 Deze zijn overgenomen in de onderliggende pagina's.
-* [Z1.1.1 \| Uitwisseling BgZ bij verwijzing of overdracht](/afsprakenstelsel/z1-1-1-uitwisseling-bgz-bij-verwijzing-of-overdrac/)
-* [Z1.1.2 \| Opvraging BgZ bij eerdere behandelaar](/afsprakenstelsel/z1-1-2-opvraging-bgz-bij-eerdere-behandelaar/)
-
 {{< child-pages >}}

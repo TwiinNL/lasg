@@ -27,7 +27,7 @@ De Basisgegevensset Zorg (afgekort BgZ) is de minimale set van patiëntgegevens 
 
 * [Volume 1 bevat de technische afspraken voor de uitwisseling van de BgZ. Dit noemen we ook wel de Twiin Technische Afspraak (TTA)](/afsprakenstelsel/z1-2-bgz-volume-1-twiin-technical-agreement/).
 
-* [Volume 2 bevat alle losse transacties die gebruikt worden voor de uitwisseling van de BgZ.](/afsprakenstelsel/z1-3-bgz-volume-2-transactions/)
+{{< child-pages >}}
 
 * [Volume 3 is een verwijzing naar de informatiestandaard en de meta-informatie](/afsprakenstelsel/z1-4-bgz-volume-3-content/).
 

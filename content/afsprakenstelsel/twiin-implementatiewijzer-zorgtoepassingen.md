@@ -20,8 +20,4 @@ In het afsprakenstelsel staan eisen voor implementatie helder beschreven. Levera
 Belangrijke gerelateerde onderdelen van het afsprakenstelsel: [10 \| Technische kern](/afsprakenstelsel/10-technische-kern/) [5 \| Vertrouwensmodel](/afsprakenstelsel/5-vertrouwensmodel/) [9 \| Voorwaarden](/afsprakenstelsel/9-voorwaarden/)
 
 In de onderliggende pagina's zijn de implementatiewijzers beschreven voor de databeschikbaarheid van de zorgtoepassingen:
-* [Z1 \| BgZ: Implementatiewijzer Basisgegevensset Zorg](/afsprakenstelsel/z1-bgz-implementatiewijzer-basisgegevensset-zorg/)
-* [Z2 \| BB: Implementatiewijzer Beeldbeschikbaarheid](/afsprakenstelsel/z2-bb-implementatiewijzer-beeldbeschikbaarheid/)
-* [Z3 \| Cor: Implementatiewijzer Correspondentie](/afsprakenstelsel/z3-cor-implementatiewijzer-correspondentie/)
-
 {{< child-pages >}}

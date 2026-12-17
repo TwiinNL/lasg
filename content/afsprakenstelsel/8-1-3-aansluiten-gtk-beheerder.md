@@ -29,28 +29,28 @@ Door de verklaring te ondertekenen geeft de GTK Beheerder aan bereid te zijn om 
 
 ## Toelichting processtappen Aansluiten GTK Beheerder
 
-| 1. Aanmelden ||
+| 1. Aanmelden | |
 |---|---|
 | Input | Intentie van een organisatie om aan te sluiten als GTK Beheerder |
 | Activiteit | Een aspirant GTK Beheerder meldt zich bij de Twiin Organisatie. |
 | Output | Informatie over de nieuwe GTK Beheerder |
 | Wie? | * [Twiin Casemanager](/afsprakenstelsel/begrip-twiin-casemanager/) * GTK Beheerder |
 
-| 2. Intake ||
+| 2. Intake | |
 |---|---|
 | Input | Lijst Voorwaarden GTK Beheer |
 | Activiteit | Een Twiin Casemanager doorloopt samen met de GTK Beheerder de lijst van taken en verantwoordelijkheden en legt vast welke taken en verantwoordelijkheden worden ondersteund. |
 | Output | Ingevuld intakeformulier van taken en verantwoordelijkheden |
 | Wie? | * Twiin Casemanager * GTK Beheerder |
 
-| 3. Tekenen verklaring ||
+| 3. Tekenen verklaring | |
 |---|---|
 | Input | Intakeformulier |
 | Activiteit | Op basis van de ondersteunde taken en verantwoordelijkheden bepaalt de GTK Beheerder samen met de Twiin Organisatie of deze organisatie de rol kan vervullen. De Twiin Organisatie en de GTK Beheerder tekenen vervolgens de Verklaring GTK Beheerder. |
 | Output | Verklaring GTK Beheerder |
 | Wie? | * Twiin Organisatie * GTK Beheerder |
 
-| 4. Publiceren ||
+| 4. Publiceren | |
 |---|---|
 | Input | Verklaring GTK Beheerder |
 | Activiteit | De Twiin Organisatie publiceert een actuele lijst met de nieuwe GTK Beheerders |

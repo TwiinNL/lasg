@@ -27,6 +27,7 @@ This transaction is used by the Requesting GTK to retrieve metadata. The Request
 
 Implementers of this transaction shall comply with all requirements described in[Web Services for IHE Transactions.](https://profiles.ihe.net/ITI/TF/Volume2/ch-V.html#Appendix%20V)
 
+| | |
 |---|---|
 | ebRIM | OASIS/ebXML Registry Information Model v3.0 |
 | ebRS | OASIS/ebXML Registry Services Specifications v3.0 |
@@ -41,6 +42,7 @@ Implementers of this transaction shall comply with all requirements described in
 
 The ITI-38 transaction supports the optional $**targetCommunityIdList** parameter allowing an Initiating Gateway actor to request a response from one or more "home communities" that are served by the Responding Gateway actor. The follow behavior is expected
 
+| | |
 |---|---|
 | **$targetCommunityIdList** | **Expected behavior** |
 | **Not included** | Backward compatibility use-case. The responding gateway is expected to return the same response as if no $targetCommunityIdlist was included in the request. |

@@ -142,6 +142,7 @@ class Importer:
         self.parent, self.order = {}, []
         self.titles = {}
         self.n_panels = 0
+        self.n_tables_fixed = 0
 
     # ---------- boom ----------
     def build_tree(self):
@@ -241,11 +242,15 @@ class Importer:
             if not want:
                 continue
             key = want[0][:60]
-            start = next((i for i, pl in enumerate(plains) if i not in used and pl and (pl.startswith(key) or key.startswith(pl[:60]))), None)
+            start = next((i for i, pl in enumerate(plains) if i not in used and pl and not blocks[i].lstrip().startswith("|")
+                          and (pl.startswith(key) or key.startswith(pl[:60]))), None)
             if start is None:
                 # Paneeltekst is in de export aan een alinea vastgeplakt: zoek op woorden en splits de alinea.
                 text2 = "\n\n".join(b for b in blocks if b != "")
                 span = self.find_span(text2, pnl["b"])
+                if span == "tabel":
+                    self.report["Paneel in tabelcel (als tekst gelaten)"].append(f"{slug}: {pnl['b'][0][:70]}")
+                    continue
                 if not span:
                     self.report["Paneel niet teruggevonden"].append(f"{slug}: {pnl['b'][0][:70]}")
                     continue
@@ -286,6 +291,9 @@ class Importer:
         if not m:
             return None
         a = m.start()
+        line_start = text.rfind("\n", 0, a) + 1
+        if text[line_start:a + 1].lstrip().startswith("|"):
+            return "tabel"
         # begin op het begin van een eventueel opmaakteken/lijstitem op dezelfde regel
         while a > 0 and text[a - 1] in "*_[`":
             a -= 1
@@ -298,6 +306,57 @@ class Importer:
         nl = text.find("\n", z)
         z = len(text) if nl == -1 else nl
         return a, z
+
+    # ---------- tabellen ----------
+    @staticmethod
+    def cells(line):
+        parts = re.split(r"(?<!\\)\|", line.strip())
+        return [c.strip() for c in parts[1:-1]] if len(parts) > 2 else [line.strip().strip("|").strip()]
+
+    def fix_tables(self, text):
+        """Scroll-export bevat tabellen zonder kop (scheidingsregel bovenaan of onderaan).
+        Maak er geldige GFM-tabellen van: kop + scheidingsregel, gelijke kolommen."""
+        sep_rx = re.compile(r"^\|[-| :]+\|\s*$")
+
+        def fix(m):
+            lines = [l for l in m.group(0).rstrip("\n").split("\n")]
+            headerless = bool(sep_rx.match(lines[0]))
+            rows = [l for l in lines if not sep_rx.match(l)]
+            if not rows:
+                return ""
+            n = max(len(self.cells(r)) for r in rows)
+            if headerless:
+                head = [""] * n
+                body = rows
+            else:
+                head = self.cells(rows[0]) + [""] * (n - len(self.cells(rows[0])))
+                body = rows[1:]
+            out = ["| " + " | ".join(head) + " |", "|" + "---|" * n]
+            body = [re.sub(r"\)\s+\[", ") · [", r) for r in body]
+            for r in body:
+                c = self.cells(r)
+                out.append("| " + " | ".join(c + [""] * (n - len(c))) + " |")
+            self.n_tables_fixed += int(headerless or not sep_rx.match(lines[1] if len(lines) > 1 else ""))
+            return "\n".join(out) + "\n"
+        return re.sub(r"(?:^\|.*(?:\n|$))+", fix, text, flags=re.M)
+
+    def child_list(self, text, slug):
+        """Vervang de door de Scroll-macro gegenereerde lijst met onderliggende pagina's door {{< child-pages >}}."""
+        kids = set(self.tree.get(slug, []))
+        found = False
+
+        def repl(m):
+            nonlocal found
+            targets = re.findall(r"/normatief/ta200/([A-Za-z0-9._\-]+?)\.md\)", m.group(0))
+            items = re.findall(r"^\* ", m.group(0), re.M)
+            if kids and targets and len(targets) == len(items) and all(t in kids for t in targets):
+                found = True
+                return "{{< child-pages >}}\n"
+            return m.group(0)
+        text = re.sub(r"(?:^\* \[[^\n]*\]\([^)\n]*\)[ \t]*(?:\n|$))+", repl, text, flags=re.M)
+        if not found and slug in self.childpages:
+            text = text.rstrip() + "\n\n{{< child-pages >}}\n"
+        return text
 
     # ---------- pagina's ----------
     def convert_page(self, slug):
@@ -312,10 +371,13 @@ class Importer:
             return f'{{{{< eis "{m.group(1)}" >}}}}\n'
         t = EIS_TABLE.sub(eis_repl, t)
         t = t.replace("<!-- -->", "")
+        t = re.sub(r"\+\+([^+\n]+?)\+\+", r"\1", t)           # Confluence 'ingevoegd' (++tekst++)
+        t = re.sub(r"\*{4}([^*\n]+?)\*{4}", r"**\1**", t)       # ****vet**** -> **vet**
+        t = re.sub(r"\*\*([^*\n]*?[:;,.)])\*\*(?=\w)", r"**\1** ", t)  # **Actor:**Tekst -> **Actor:** Tekst
+        t = self.child_list(t, slug)
+        t = self.fix_tables(t)
         t = self.wrap_panels(t, slug)
         t = self.rewrite_links(t, slug)
-        if slug in self.childpages:
-            t = t.rstrip() + "\n\n{{< child-pages >}}\n"
         # compacte tabellen
         out = []
         for line in t.splitlines():
@@ -457,6 +519,7 @@ class Importer:
                f"- Pagina's: {npages}", f"- Afbeeldingen: {len(self.img_map)}",
                f"- Eis-tabellen vervangen door verwijzingen: {ntables}",
                f"- Unieke eisen in het register: {len(self.eisen)}",
+               f"- Tabellen zonder kop gerepareerd: {self.n_tables_fixed}",
                f"- Panelen (info/note/warning/success) teruggezet: {self.n_panels} van {sum(len(v) for v in self.panels.values())}", "",
                "Bij dubbele eisen is de bron gekozen in deze volgorde: algemene PvE-pagina > PvE per rol > eisen-pagina > zorgtoepassing.", ""]
         for k, v in self.report.items():

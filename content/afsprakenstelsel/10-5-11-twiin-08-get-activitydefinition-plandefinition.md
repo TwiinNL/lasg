@@ -23,11 +23,11 @@ If the retrieved ActivityDefinition references a PlanDefinition as additional wo
 
 ## Use Case Roles
 
-**Actor:**Sending GTK
+**Actor:** Sending GTK
 
-**Role:**Retrieves the ActivityDefinition referenced from a previously obtained HealthcareService
+**Role:** Retrieves the ActivityDefinition referenced from a previously obtained HealthcareService
 
-**Actor:**Receiving GTK
+**Actor:** Receiving GTK
 
 **Role:** Processes the request and responds with the requested ActivityDefinition resource
 

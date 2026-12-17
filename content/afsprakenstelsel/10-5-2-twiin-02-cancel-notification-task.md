@@ -24,11 +24,11 @@ This transaction delivers a cancellation notification from the Sending GTK to th
 
 ## Use Case Roles
 
-**Actor:**Sending GTK
+**Actor:** Sending GTK
 
-**Role:**Sends Cancellation Notification Tasks on behalf of an originating user or organization
+**Role:** Sends Cancellation Notification Tasks on behalf of an originating user or organization
 
-**Actor:**Receiving GTK
+**Actor:** Receiving GTK
 
 **Role:** Receives and processes Cancellation Notification Tasks
 
@@ -48,15 +48,12 @@ The media type of the HTTP body must be either *application/fhir+json* or ++*app
 
 When generating the Notification Cancellation message, the Sending GTK must set the Task attributes as specified in the table below. For complete information on constructing a FHIR® Task Resource, see <https://hl7.org/fhir/stu3/task.html> .
 
+| | | |
 |---|---|---|
 | **Attribute** | **Card.** | **Description** |
-| identifier | **1** ..**1** | Business identifier of the Notification Task; the value of this identifier must be equal to the value of the identifier of the Notification Task that is to be cancelled. |
+| identifier | **1** ..** 1** | Business identifier of the Notification Task; the value of this identifier must be equal to the value of the identifier of the Notification Task that is to be cancelled. |
 | status | 1..1 | The state communicated by this event. Fixed value: * cancelled |
-| intent | 1..1 | Indicates the "level" of actionability associated with the Task[^\[1\]^](#). Preferred value: * proposal
-
-> [!INFO]
-> See also: <https://hl7.org/fhir/stu3/valueset-request-intent.html> |
-
+| intent | 1..1 | Indicates the "level" of actionability associated with the Task[^\[1\]^](#). Preferred value: * proposal See also: <https://hl7.org/fhir/stu3/valueset-request-intent.html> |
 | code.coding | **1**..1 | A code briefly describing what the task involves: * system = "http://fhir.twiin.nl/fhir/CodeSystem/TaskCode" * code = "pull-notification" |
 
 > [!INFO]

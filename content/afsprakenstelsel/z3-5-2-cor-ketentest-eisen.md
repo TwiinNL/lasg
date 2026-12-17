@@ -21,7 +21,7 @@ De eisen in dit hoofdstuk zijn niet nodig voor de Twiin-validatie van de zorgtoe
 | **Vereiste** | MOET |
 | **Actor** | EPD Verzender |
 | **Toepassing** | BgZ Correspondentie |
-| **Referenties** | [Registratie aan de bron: BgZ Specificatie gebaseerd op zibs release 2017](https://www.registratieaandebron.nl/pdf/BgZ_specificatie_obv_zibs_2017_v1.1.pdf) [FO Nictiz: Metagegevens](https://informatiestandaarden.nictiz.nl/wiki/BgZ:V1.1.0_Ontwerp_BgZ_MSZ#Metagegevens_tabel) |
+| **Referenties** | [Registratie aan de bron: BgZ Specificatie gebaseerd op zibs release 2017](https://www.registratieaandebron.nl/pdf/BgZ_specificatie_obv_zibs_2017_v1.1.pdf) · [FO Nictiz: Metagegevens](https://informatiestandaarden.nictiz.nl/wiki/BgZ:V1.1.0_Ontwerp_BgZ_MSZ#Metagegevens_tabel) |
 | **Toetsingscategorie** | Via Nictiz |
 | **Toetsingsvorm** | (Keten)test |
 | **Niveau** | Specifiek |

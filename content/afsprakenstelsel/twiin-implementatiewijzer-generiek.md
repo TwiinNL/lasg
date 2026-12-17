@@ -16,9 +16,6 @@ Deze generieke implementatiewijzer is bedoeld voor leveranciers en zorgaanbieder
 * Deelnemende zorgaanbieders geven hun leveranciers opdracht te voldoen aan de eisen van het Twiin Afsprakenstelsel, zodat zorgaanbieders gezondheidsgegevens kunnen uitwisselen binnen het [Twiin Samenwerkingsverband](/afsprakenstelsel/begrip-twiin-samenwerkingsverband/).
 
 In de onderliggende pagina's zijn functionele en technische eisen beschreven om invulling te geven aan de generieke functies via implementatie:
-* [Eisen Twiin Deelnemer](/afsprakenstelsel/eisen-twiin-deelnemer/)
-* [Eisen GTK](/afsprakenstelsel/eisen-gtk/)
+{{< child-pages >}}
 
 Dit zijn specifieke weergaves van verschillende eisen vanuit het stelsel, gebundeld per rol.
-
-{{< child-pages >}}

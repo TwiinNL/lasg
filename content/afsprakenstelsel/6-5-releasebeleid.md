@@ -15,13 +15,13 @@ Het Twiin Afsprakenstelsel ontwikkelt zich voortdurend. Ontwikkelingen binnen en
 
 Twiin kent de volgende soorten releases:
 
-* **Major:**Deze release bevat wijzigingen die invloed hebben op de functionaliteit, techniek of governance en mogelijk niet backwards compatible zijn.
+* **Major:** Deze release bevat wijzigingen die invloed hebben op de functionaliteit, techniek of governance en mogelijk niet backwards compatible zijn.
 
-* **Minor:**Wijzigingen die invloed hebben op de functionaliteit en backwards compatible zijn.
+* **Minor:** Wijzigingen die invloed hebben op de functionaliteit en backwards compatible zijn.
 
 * **Patch**: Wijzigingen die geen invloed hebben op de functionaliteit en backwards compatible zijn.
 
-* **Hot-fix:**Urgente wijzigingen die buiten de reguliere releasecadans om worden doorgevoerd om een kritieke fout of een beveiligingsrisico op te lossen.
+* **Hot-fix:** Urgente wijzigingen die buiten de reguliere releasecadans om worden doorgevoerd om een kritieke fout of een beveiligingsrisico op te lossen.
 
 > [!INFO]
 > Wijzigingen kunnen, afhankelijk van de impact, leiden tot gerichte (her)validatie, bijvoorbeeld wanneer de wijziging een specifieke niet-compatibele aanpassing vereist.
@@ -39,7 +39,7 @@ De Twiin Organisatie hanteert de Semantic Versioning-specificatie voor het versi
 
 Twiin streeft de volgende releasecadans voor het afsprakenstelsel na. Dit betekent dat in genoemde periodes de aangevinkte soorten releases kunnen worden gepubliceerd.
 
-| **Moment** | **Soort release** |||
+| **Moment** | **Soort release** | | |
 |---|---|---|---|
 | | Major | Minor | Patch |
 | Q1 | | | x |

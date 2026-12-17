@@ -39,7 +39,7 @@ G. De Twiin Organisatie beheert het Twiin Afsprakenstelsel en faciliteert de ver
 
 **Komen hierbij overeen:**
 
-1. ++*Definities en hiërarchie*++
+1. *Definities en hiërarchie*
 
 a. De volgende begrippen die met een hoofdletter worden geschreven, hebben voor het doel van deze Overeenkomst de volgende betekenis:
 
@@ -59,7 +59,7 @@ vii. Reglement: het reglement waarin is vastgelegd hoe de vertegenwoordiging van
 
 viii. Samenwerkingsvoorwaarden: de voorwaarden die beschrijven in hoeverre sprake is van een afwijking van de Validatievoorwaarden Twiin Deelnemer en die worden opgenomen in een bijlage bij deze Overeenkomst;
 
-ix. Twiin Afsprakenstelsel: set van afspraken, procedures en regels op het gebied van organisatie, besturing, toezicht, beheer, architectuur, toepassingen en techniek op basis waarvan Twiin Deelnemers landelijk gegevens uit kunnen wisselen waarbij dit stelsel releasematig wordt ontwikkeld en waarvan de vigerende versie gepubliceerd is op de website [++www.twiin.nl++](http://www.twiin.nl/)++;++
+ix. Twiin Afsprakenstelsel: set van afspraken, procedures en regels op het gebied van organisatie, besturing, toezicht, beheer, architectuur, toepassingen en techniek op basis waarvan Twiin Deelnemers landelijk gegevens uit kunnen wisselen waarbij dit stelsel releasematig wordt ontwikkeld en waarvan de vigerende versie gepubliceerd is op de website [www.twiin.nl](http://www.twiin.nl/);
 
 x. Twiin Dienstverlener: een implementatie- en kennispartner die begeleidt bij de implementatie, beheer en ontwikkeling van zorgtoepassingen en die één of meer Twiin Deelnemer(s) ondersteunt om te voldoen aan het Twiin Afsprakenstelsel;
 
@@ -73,7 +73,7 @@ xiv. Zorgtoepassing: de oplossing voor gegevensbeschikbaarheid ter ondersteuning
 
 b. De bijlagen vormen een onlosmakelijk deel van deze Overeenkomst.
 
-2. ++*Beheer Twiin Afsprakenstelsel*++
+2. *Beheer Twiin Afsprakenstelsel*
 
 a. Deelnemer is ermee bekend en verklaart zich ermee akkoord dat de Validatievoorwaarden Twiin Deelnemer van tijd tot tijd eenzijdig gewijzigd kunnen worden in het kader van het releasematig beheer van het Twiin Afsprakenstelsel waaronder ook wijzigingen:
 
@@ -85,7 +85,7 @@ iii. voor zover noodzakelijk om te blijven voldoen aan de actuele beveiligingsst
 
 b. Wijzigingen in het Twiin Afsprakenstelsel treden steeds in werking op de wijze als beschreven in het Twiin Afsprakenstelsel. In geval van wijzigingen in de Validatievoorwaarden Twiin Deelnemer is Deelnemer verplicht binnen daarvoor vastgestelde termijnen alle stappen te zetten en alle aanpassingen door te voeren die nodig zijn om te blijven voldoen aan de voorwaarden.
 
-3. ++*Rechten en verplichtingen Deelnemer zonder validatie*++
+3. *Rechten en verplichtingen Deelnemer zonder validatie*
 
 a. Deelnemer gaat deze Overeenkomst aan met het doel om met andere Twiin Deelnemers gegevens van cliënten elektronisch uit te wisselen. Deelnemer is bereid om gegevens uit te wisselen met andere Twiin Deelnemers die dezelfde Samenwerkingsvoorwaarden onderschrijven.
 
@@ -97,7 +97,7 @@ d. Deelnemer spant zich ervoor in dat de Samenwerkingsvoorwaarden zo min mogelij
 
 e. Deelnemer zorgt ervoor dat hij zo snel mogelijk voldoet aan alle Voorwaardenvoorwaarden Twiin Deelnemer ten einde het Proces Validatie voor minstens één zorgtoepassing met succes af te ronden. Deelnemer spant zich in om alle stappen te zetten die daarvoor nodig zijn. Deelnemer volgt hierbij het groeimodel dat de Twiin Organisatie hiervoor heeft ontwikkeld en laat zich hierbij ondersteunen door de Twiin Dienstverlener.
 
-4. ++*Rechten en verplichtingen Deelnemer met Validatie*++
+4. *Rechten en verplichtingen Deelnemer met Validatie*
 
 a. Zodra Deelnemer gevalideerd is voor een bepaalde zorgtoepassing, is Deelnemer verplicht voor die zorgtoepassing:
 
@@ -115,7 +115,7 @@ c. Deelnemer is gehouden om zich periodiek opnieuw te laten toetsen op naleving 
 
 d. Aan het Bewijs van Validatie kan Deelnemer niet de verwachting ontlenen dat de Deelnemer voldoet aan de voorwaarden van de Overeenkomst. Het blijft te allen tijde de verantwoordelijkheid van de Deelnemer om volledig te voldoen aan alle voorwaarden van de Overeenkomst, waaronder mede begrepen de afspraken uit het Twiin Afsprakenstelsel.
 
-5. ++*Beheer van het GTK*++
+5. *Beheer van het GTK*
 
 a. Deelnemer zal de benodigde verbindingen tot stand brengen tussen de eigen zorginformatiesystemen en het GTK en tussen het eigen GTK en die van andere Twiin Deelnemers.
 
@@ -123,7 +123,7 @@ b. Deelnemer is ervoor verantwoordelijk dat het beheer van het GTK adequaat wo
 
 c. Als een derde partij in opdracht van Deelnemer persoonsgegevens verwerkt in het kader van deze Overeenkomst, sluit Deelnemer een verwerkersovereenkomst met deze derde partij.
 
-6. ++*Beheer Samenwerkingsvoorwaarden en rol Twiin Dienstverlener*++
+6. *Beheer Samenwerkingsvoorwaarden en rol Twiin Dienstverlener*
 
 a. Deelnemer zorgt ervoor dat er per zorgtoepassing één Twiin Dienstverlener is aangewezen die de voorwaarden van de Twiin Dienstverlener vervult, waaronder het beheer van de Samenwerkingsvoorwaarden voor Deelnemer. Deelnemer zorgt dat de Twiin Organisatie beschikt over de contactgegevens van de door hem ingeschakelde Twiin Dienstverlener(s) en stelt de Twiin Organisatie op de hoogte als sprake is van een verandering.
 
@@ -135,7 +135,7 @@ d. De Twiin Dienstverlener geeft advies en doet voorstellen over (het tijdspad v
 
 e. De Deelnemer kan ook zelf de rol van Twiin Dienstverlener vervullen voor zichzelf en voor andere Twiin Deelnemers. In dat geval, is de Deelnemer zelf gehouden om de voorwaarden van die rol te vervullen.
 
-7. ++*Taken en verantwoordelijkheden Twiin Organisatie*++
+7. *Taken en verantwoordelijkheden Twiin Organisatie*
 
 a. De Twiin Organisatie is verplicht om het Twiin Afsprakenstelsel te onderhouden, waaronder ook is begrepen het zorgen voor periodieke herziening in lijn met ontwikkelingen in wet- en regelgeving, beveiligings-, kwaliteits- en informatiestandaarden.
 
@@ -151,13 +151,13 @@ f. De Twiin Organisatie spant zich in om steeds voordat hij gebruikmaakt van de 
 
 g. Indien de Twiin Organisatie gebruik maakt van het recht als bedoeld in artikel 7.e van de overeenkomst meldt hij dit onverwijld aan de Deelnemer.
 
-8. ++*Toetreding nieuwe leden Twiin Afsprakenstelsel*++
+8. *Toetreding nieuwe leden Twiin Afsprakenstelsel*
 
 a. Deelnemer gaat akkoord met toetreding van andere partijen tot het Twiin Afsprakenstelsel.
 
 b. Het staat Deelnemer vrij individueel afspraken te maken met andere organisaties en samenwerkingsverbanden over elektronische gegevensuitwisseling mits dat geen nadelig effect heeft op de afspraken zoals geregeld in deze Overeenkomst.
 
-9. ++*Intellectuele eigendomsrechten, publicatie, geheimhouding*++
+9. *Intellectuele eigendomsrechten, publicatie, geheimhouding*
 
 a. Deelnemer verkrijgt een licentie op het gebruik van het Twiin Afsprakenstelsel inclusief alle onderliggende modellen, begeleidende documenten en hulpmiddelen op basis van de Creative Commons licentievoorwaarden getiteld 'Naamsvermelding-GelijkDelen 4.0 Internationaal'. De volledige licentievoorwaarden zijn beschikbaar via: <http://creativecommons.org/licenses/by-sa/4.0/> .
 
@@ -167,7 +167,7 @@ c. Partijen erkennen het gerechtvaardigde en grote belang bij bescherming van Ve
 
 d. Deze geheimhouding duurt tot vijf (5) jaar na de beëindiging van deze Overeenkomst.
 
-10. ++*Kosten en aansprakelijkheid*++
+10. *Kosten en aansprakelijkheid*
 
 a. Partijen dragen ieder de eigen kosten, zowel van ICT-voorzieningen als voor inzet van medewerkers als overige met de samenwerking samenhangende kosten. Iedere Partij is verantwoordelijk en aansprakelijk voor het eigen handelen en draagt ieder voor zich zorg voor afdoende dekking van de aansprakelijkheid.
 
@@ -177,7 +177,7 @@ c. De beperking en uitsluitingen van aansprakelijkheid in dit artikel gelden ten
 
 d. Partijen stellen elkaar op de hoogte in geval van onderzoek en/of handhaving door een toezichthouder in verband met deze Overeenkomst. Als de medewerking van een andere Partij nodig is in geval van een onderzoek en/of handhaving verplicht deze Partij zich om al het redelijke te doen wat binnen de kaders van deze Overeenkomst verwacht mag worden.
 
-11. ++*Aanvang, duur, beëindiging en gevolgen van beëindiging*++
+11. *Aanvang, duur, beëindiging en gevolgen van beëindiging*
 
 a. De Overeenkomst gaat in op het tijdstip van ondertekenen en geldt voor een periode die eindigt op één januari van eerstvolgende kalenderjaar. Na verloop van de eerste termijn wordt de Overeenkomst telkens met een termijn van twee jaar verlengd.
 
@@ -189,7 +189,7 @@ d. De Overeenkomst kan door elk der Partijen met onmiddellijke ingang worden be�
 
 e. Deelnemer is ook na beëindiging gehouden aan de bewaarplicht van de uitgewisselde informatie en de logging gedurende de wettelijke bewaartermijnen.
 
-12. ++*Overdracht, meldingsplicht en toepasselijk recht*++
+12. *Overdracht, meldingsplicht en toepasselijk recht*
 
 a. De Twiin Organisatie is gerechtigd haar rechten en verplichtingen uit deze Overeenkomst geheel of gedeeltelijk over te dragen. De Twiin Organisatie is tevens gerechtigd deze Overeenkomst door een derde partij over te laten nemen in het kader van de inrichting van stelselregie door VWS en Deelnemer verklaart hierbij reeds nu voor alsdan aan een eventuele overdracht van de Overeenkomst mee te werken.
 
@@ -205,6 +205,7 @@ Aldus opgemaakt en voor akkoord getekend, namens:
 
 \[Statutaire naam Twiin Organisatie\]
 
+| |
 |---|
 | Te \[plaats\] |
 | \[datum ondertekening\] |
@@ -214,6 +215,7 @@ Aldus opgemaakt en voor akkoord getekend, namens:
 
 \[Statutaire naam Deelnemer\]
 
+| |
 |---|
 | Te \[plaats\] |
 | \[datum ondertekening\] |
