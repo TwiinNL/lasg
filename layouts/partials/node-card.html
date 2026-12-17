@@ -1,0 +1,18 @@
+{{- /* Compacte kaart voor elk knooppunt. Context: uid (string) of dict {uid, ignore} */ -}}
+{{- $uid := . -}}{{- $ignore := false -}}
+{{- if reflect.IsMap . }}{{ $uid = .uid }}{{ $ignore = .ignore }}{{ end -}}
+{{- with index hugo.Data.graph.nodes $uid -}}
+<article class="card card--{{ lower .knooppunt }}{{ if eq .status "Vervallen" }} is-vervallen{{ end }}"{{ if $ignore }} data-pagefind-ignore="all"{{ end }}>
+  <a class="card__link" href="{{ relURL (strings.TrimPrefix "/" .url) }}">
+    <header class="card__head">
+      <span class="card__uid">{{ .uid }}{{ with .versie }} · v{{ . }}{{ end }}</span>
+      <span class="badges">{{ partial "node-badge.html" .knooppunt }}{{ with .vereiste }}{{ partial "badge.html" (dict "vocab" "vereiste" "code" .) }}{{ end }}</span>
+    </header>
+    <h3 class="card__title">{{ .title }}</h3>
+    {{ with .samenvatting }}<p class="card__summary">{{ . | replaceRE `\{\{<[^>]*"([A-Z0-9-]+)"[^>]*>\}\}` "$1" | plainify }}</p>{{ end }}
+  </a>
+  <footer class="card__foot">{{ partial "badge.html" (dict "vocab" "status" "code" .status) }}{{ if .in_la }}<span class="badge badge--paars" title="Onderdeel van een landelijke afspraak">Landelijk</span>{{ end }}</footer>
+</article>
+{{- else -}}
+<p class="muted">Onbekend knooppunt <code>{{ $uid }}</code></p>
+{{- end -}}

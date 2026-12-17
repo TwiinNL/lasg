@@ -1,0 +1,61 @@
+{{- /* Relaties & afhankelijkheden voor een knooppunt. Context: uid */ -}}
+{{- $uid := . -}}
+{{- $g := hugo.Data.graph -}}
+{{- $rt := hugo.Data.vocab.relatie.terms -}}
+{{- $out := index $g.outgoing $uid -}}
+{{- $in := index $g.incoming $uid -}}
+{{- $imp := index $g.impact $uid -}}
+{{- $warn := where $g.warnings "uid" $uid -}}
+<section class="kaart__block relaties" id="relaties" data-pagefind-ignore="all">
+  <h2>Relaties en afhankelijkheden</h2>
+  {{ with $warn }}
+  <div class="signal">
+    {{ range . }}<p class="signal__item signal--{{ .code }}">⚠ {{ .tekst }}</p>{{ end }}
+  </div>
+  {{ end }}
+  <div class="rel-cols">
+    <div>
+      <h3>Afhankelijk van / bestaat uit</h3>
+      {{ with $out }}
+      <ul class="rel-list">
+        {{ range . }}{{ $t := index $rt .type }}{{ $n := index $g.nodes .doel }}
+        <li><span class="rel-type">{{ $t.label }}</span>
+          {{ with $n }}<a href="{{ relURL (strings.TrimPrefix "/" .url) }}">{{ .uid }}</a> {{ .title }} {{ partial "node-badge.html" .knooppunt }}{{ end }}
+          {{ with .versie }}<span class="pin{{ if and $n (ne . $n.versie) }} pin--oud{{ end }}" title="Gepinde versie{{ if $n }}; actueel {{ $n.versie }}{{ end }}">v{{ . }}</span>{{ end }}
+          {{ with .toelichting }}<br><span class="muted rel-note">{{ . }}</span>{{ end }}
+        </li>
+        {{ end }}
+      </ul>
+      {{ else }}<p class="muted">Geen.</p>{{ end }}
+    </div>
+    <div>
+      <h3>Gebruikt door / onderdeel van</h3>
+      {{ with $in }}
+      {{ range $type, $t := $rt }}{{ $grp := where $in "type" $type }}{{ with $grp }}
+        {{ if gt (len .) 8 }}<details class="rel-group"><summary><span class="rel-type">{{ $t.inverse }}</span> {{ len . }} items</summary>{{ end }}
+        <ul class="rel-list">
+        {{ range . }}{{ $n := index $g.nodes .bron }}
+        <li><span class="rel-type">{{ $t.inverse }}</span>
+          {{ with $n }}<a href="{{ relURL (strings.TrimPrefix "/" .url) }}">{{ .uid }}</a> {{ .title }} {{ partial "node-badge.html" .knooppunt }}{{ end }}
+          {{ with .versie }}<span class="pin" title="Pint deze versie">pint v{{ . }}</span>{{ end }}
+        </li>
+        {{ end }}
+        </ul>
+        {{ if gt (len .) 8 }}</details>{{ end }}
+      {{ end }}{{ end }}
+      {{ else }}<p class="muted">Geen.</p>{{ end }}
+      {{ with index $g.mentions $uid }}
+      <h3>Genoemd in</h3>
+      <ul class="rel-list">{{ range . }}<li><a href="{{ relURL (strings.TrimPrefix "/" .url) }}">{{ .title }}</a></li>{{ end }}</ul>
+      {{ end }}
+    </div>
+  </div>
+  <div class="impact-box">
+    <h3>Impact bij een inhoudelijke wijziging</h3>
+    {{ with $imp }}
+      <p>{{ len . }} knooppunt(en) geraakt:
+      {{ range $i, $e := . }}{{ if $i }}, {{ end }}{{ with index $g.nodes $e.uid }}<a href="{{ relURL (strings.TrimPrefix "/" .url) }}" title="via {{ delimit $e.pad " → " }}">{{ .uid }}</a>{{ end }}{{ end }}</p>
+    {{ else }}<p class="muted">Geen afhankelijke knooppunten.</p>{{ end }}
+    <p><a class="btn btn--small" href="{{ "impact/" | relURL }}?uid={{ $uid }}">Impactanalyse openen →</a></p>
+  </div>
+</section>

@@ -1,0 +1,36 @@
+{{- /*
+  Gegenereerde eisenlijst uit de index. Context: dict met optionele filters:
+  functie, rol, vereiste, status, toetsingscategorie, toepassing, bundel (UID), zorgtoepassing (UID)
+  Vervallen eisen staan apart (ingeklapt) onderaan.
+*/ -}}
+{{- $f := . -}}
+{{- $g := hugo.Data.graph -}}
+{{- $pages := where site.RegularPages "Section" "eisen" -}}
+{{- range $k := slice "functie" "rol" "toepassing" -}}
+  {{- with index $f $k }}{{ $pages = where $pages (printf "Params.%s" $k) "intersect" (slice .) }}{{ end -}}
+{{- end -}}
+{{- range $k := slice "vereiste" "status" "toetsingscategorie" -}}
+  {{- with index $f $k }}{{ $pages = where $pages (printf "Params.%s" $k) . }}{{ end -}}
+{{- end -}}
+{{- with $f.bundel -}}
+  {{- $members := slice -}}
+  {{- range index $g.outgoing . }}{{ if eq .type "bestaat_uit" }}{{ $members = $members | append .doel }}{{ end }}{{ end -}}
+  {{- $pages = where $pages "Params.uid" "in" $members -}}
+{{- end -}}
+{{- with $f.zorgtoepassing -}}
+  {{- $members := slice -}}
+  {{- range index $g.incoming . }}{{ if eq .type "geldt_voor" }}{{ $members = $members | append .bron }}{{ end }}{{ end -}}
+  {{- $pages = where $pages "Params.uid" "in" $members -}}
+{{- end -}}
+{{- $pages = sort $pages "Params.uid" -}}
+{{- $actief := where $pages "Params.status" "ne" "Vervallen" -}}
+{{- $vervallen := where $pages "Params.status" "Vervallen" -}}
+<div class="eisen-lijst" data-pagefind-ignore="all">
+  <p class="eisen-lijst__meta muted">{{ len $actief }} eisen{{ with $vervallen }}, {{ len . }} vervallen{{ end }} · gegenereerd uit de index{{ with $f.label }} · {{ . }}{{ end }}</p>
+  {{ range $actief }}{{ partial "eis-card.html" (dict "page" . "embed" true) }}{{ end }}
+  {{ with $vervallen }}
+  <details class="eisen-lijst__vervallen"><summary>Vervallen eisen ({{ len . }})</summary>
+    {{ range . }}{{ partial "eis-card.html" (dict "page" . "embed" true) }}{{ end }}
+  </details>
+  {{ end }}
+</div>

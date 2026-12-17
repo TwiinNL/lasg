@@ -1,0 +1,10 @@
+{{ define "main" }}
+<div class="wrap docs">
+  {{ partial "docs-nav.html" . }}
+  <article class="prose docs__body" data-pagefind-body>
+    <div hidden><span data-pagefind-filter="type">Documentatie</span></div>
+    <h1>{{ .Title }}</h1>
+    {{ .Content }}
+  </article>
+</div>
+{{ end }}

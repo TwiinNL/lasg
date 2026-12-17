@@ -1,0 +1,203 @@
+# =============================================================================
+# Gecontroleerde vocabulaires (controlled vocabularies)
+# =============================================================================
+# Eén bron voor: code, label (NL), korte omschrijving en een kleur/categorie
+# voor de UI. Templates en RDF-generatie lezen uitsluitend hieruit, zodat
+# nieuwe waarden op één plek toegevoegd worden.
+#
+# Elk item wordt in RDF behandeld als skos:Concept binnen het bijbehorende
+# skos:ConceptScheme (zie key 'scheme').
+
+soort:
+  scheme: "soort"
+  label: "Soort"
+  terms:
+    VA: { label: "Vertrouwensafspraak", kleur: "groen",  omschrijving: "Afspraak over onderling vertrouwen tussen deelnemers." }
+    PA: { label: "Procesafspraak",      kleur: "blauw",  omschrijving: "Afspraak over het proces/de werkwijze." }
+    TA: { label: "Technische afspraak", kleur: "paars",  omschrijving: "Technisch normatieve afspraak (TA)." }
+    SP: { label: "Specificatie",        kleur: "cyaan",  omschrijving: "Gedetailleerde technische specificatie." }
+    RI: { label: "Richtlijn",           kleur: "oranje", omschrijving: "Richtinggevende, doorgaans informatieve afspraak." }
+
+domein:
+  scheme: "domein"
+  label: "Domein"
+  terms:
+    MSZ: { label: "MSZ", kleur: "blauw",  omschrijving: "Medisch-specialistische zorg." }
+    VVT: { label: "VVT", kleur: "groen",  omschrijving: "Verpleging, Verzorging en Thuiszorg." }
+    HA:  { label: "HA",  kleur: "oranje", omschrijving: "Huisartsenzorg." }
+
+uitwisseling:
+  scheme: "uitwisseling"
+  label: "Uitwisseling"
+  terms:
+    Verwijzing: { label: "Verwijzing", kleur: "paars", omschrijving: "Uitwisseling in het kader van een verwijzing." }
+    Overdracht: { label: "Overdracht", kleur: "cyaan", omschrijving: "Uitwisseling in het kader van een overdracht." }
+
+patroon:
+  scheme: "patroon"
+  label: "Communicatiepatroon"
+  prefix: "P"
+  terms:
+    "Notified Pull": { label: "Notified Pull", kleur: "blauw",  omschrijving: "Versturen van een notificatie gevolgd door gerichte bevraging." }
+    "Pull":          { label: "Pull",          kleur: "groen",  omschrijving: "Gerichte bevraging." }
+    "Indexed Pull":  { label: "Indexed Pull",  kleur: "oranje", omschrijving: "Geïndexeerde bevraging." }
+    "Push":          { label: "Push",          kleur: "paars",  omschrijving: "Versturen." }
+
+functie:
+  scheme: "functie"
+  label: "Generieke functie"
+  prefix: "F"
+  terms:
+    Identificatie:     { label: "Identificatie",     kleur: "grijs" }
+    Authenticatie:     { label: "Authenticatie",     kleur: "grijs" }
+    Autorisatie:       { label: "Autorisatie",       kleur: "grijs" }
+    Behandelrelatie:   { label: "Behandelrelatie",   kleur: "grijs" }
+    Toestemming:       { label: "Toestemming",       kleur: "grijs" }
+    Logging:           { label: "Logging",           kleur: "grijs" }
+    Adressering:       { label: "Adressering",       kleur: "grijs" }
+    Localisatie:       { label: "Localisatie",       kleur: "grijs" }
+    Transparantie:     { label: "Transparantie",     kleur: "grijs" }
+    Netwerkbeveiliging: { label: "Netwerkbeveiliging", kleur: "grijs" }
+    Routering:         { label: "Routering",         kleur: "grijs" }
+
+status:
+  scheme: "status"
+  label: "Status"
+  # Volgorde = levenscyclus; 'rang' bepaalt sortering/lifecycle-positie.
+  terms:
+    Draft:        { label: "Draft",        kleur: "grijs",  rang: 1, omschrijving: "Concept, in bewerking." }
+    Candidate:    { label: "Candidate",    kleur: "geel",   rang: 2, omschrijving: "Kandidaat voor vaststelling." }
+    Trial:        { label: "Trial",        kleur: "geel",   rang: 3, omschrijving: "Beproeving / trial-use." }
+    Normatief:    { label: "Normatief",    kleur: "groen",  rang: 4, omschrijving: "Vastgesteld en verplichtend." }
+    Informative:  { label: "Informative",  kleur: "blauw",  rang: 4, omschrijving: "Informatief, niet verplichtend." }
+    Uitgefaseerd: { label: "Uitgefaseerd", kleur: "oranje", rang: 5, omschrijving: "Wordt uitgefaseerd." }
+    Vervallen:    { label: "Vervallen",    kleur: "rood",   rang: 6, omschrijving: "Niet langer geldig." }
+
+stelsel:
+  scheme: "stelsel"
+  label: "Toepassing in stelsel"
+  terms:
+    MedMij: { label: "MedMij", omschrijving: "MedMij-afsprakenstelsel." }
+    AORTA:  { label: "AORTA",  omschrijving: "AORTA-infrastructuur." }
+    NUTS:   { label: "NUTS",   omschrijving: "Nuts-netwerk." }
+
+
+organisatie:
+  # Organisaties voor auteur, autorisator, beheerder (in register: 'rol')
+  label: "Organisatie"
+  terms:
+    "Working Group TA":    { label: "Working Group TA" }
+    "Working Group TA NP": { label: "Working Group TA NP" }
+    "Twiin":               { label: "Twiin" }
+    "VWS programma LDN":   { label: "VWS programma LDN" }
+
+# =============================================================================
+# LASG-uitbreidingen (PoC): knooppunttypen, eis-attributen en relatietypen
+# =============================================================================
+
+knooppunt:
+  label: "Type"
+  terms:
+    LA:              { label: "Landelijke afspraak", kleur: "paars",  sectie: "register" }
+    Afspraak:        { label: "Afspraak",            kleur: "blauw",  sectie: "afspraken" }
+    Eisenbundel:     { label: "Eisenbundel",         kleur: "cyaan",  sectie: "bundels" }
+    Eis:             { label: "Eis",                 kleur: "groen",  sectie: "eisen" }
+    Zorgtoepassing:  { label: "Zorgtoepassing",      kleur: "oranje", sectie: "zorgtoepassingen" }
+    Extern:          { label: "Externe standaard",   kleur: "grijs",  sectie: "extern" }
+
+soort_afspraak:
+  label: "Soort afspraak"
+  terms:
+    TA: { label: "Technische afspraak",  kleur: "paars" }
+    GF: { label: "Generieke functie",    kleur: "grijs" }
+    CP: { label: "Communicatiepatroon",  kleur: "blauw" }
+    SP: { label: "Specificatie",         kleur: "cyaan" }
+    RI: { label: "Richtlijn",            kleur: "oranje" }
+
+reikwijdte:
+  label: "Reikwijdte"
+  terms:
+    generiek:       { label: "Generiek",        kleur: "groen" }
+    domein:         { label: "Domein",          kleur: "blauw" }
+    zorgtoepassing: { label: "Zorgtoepassing",  kleur: "oranje" }
+
+vereiste:
+  label: "Vereiste"
+  terms:
+    "MOET":        { label: "MOET",        kleur: "rood" }
+    "ZOU MOETEN":  { label: "ZOU MOETEN",  kleur: "oranje" }
+    "MAG":         { label: "MAG",         kleur: "blauw" }
+
+eisrol:
+  label: "Rol"
+  terms:
+    "Twiin Organisatie": { label: "Twiin Organisatie" }
+    "Twiin Deelnemer":   { label: "Twiin Deelnemer" }
+    "GTK":               { label: "GTK" }
+    "GTK Leverancier":   { label: "GTK Leverancier" }
+    "GTK Beheerder":     { label: "GTK Beheerder" }
+
+actor:
+  label: "Actor"
+  terms:
+    "GTK Verzender": { label: "GTK Verzender" }
+    "GTK Ontvanger": { label: "GTK Ontvanger" }
+
+toetsingscategorie:
+  label: "Toetsingscategorie"
+  terms:
+    "Via Twiin": { label: "Via Twiin", kleur: "blauw" }
+    "Geen":      { label: "Geen",      kleur: "grijs" }
+
+toetsingsvorm:
+  label: "Toetsingsvorm"
+  terms:
+    "Externe verklaring": { label: "Externe verklaring" }
+    "Zelfverklaring":     { label: "Zelfverklaring" }
+    "Technisch":          { label: "Technisch" }
+
+niveau:
+  label: "Niveau"
+  terms:
+    "Generiek":   { label: "Generiek" }
+    "Specifiek":  { label: "Specifiek" }
+
+wijzigingssoort:
+  label: "Wijzigingssoort"
+  terms:
+    redactioneel: { label: "Redactioneel", kleur: "grijs",  omschrijving: "Geen inhoudelijke impact; propageert niet." }
+    inhoudelijk:  { label: "Inhoudelijk",  kleur: "oranje", omschrijving: "Inhoudelijke wijziging; afhankelijke items moeten beoordeeld worden." }
+    brekend:      { label: "Brekend",      kleur: "rood",   omschrijving: "Niet-compatibele wijziging; afhankelijke items moeten aangepast worden." }
+
+opvolgingstype:
+  label: "Opvolging"
+  terms:
+    la_herzien:            { label: "LA herzien (vaststelling)" }
+    review_afgeleid:       { label: "Afgeleide eis/afspraak reviewen" }
+    zorgtoepassing_informeren: { label: "Zorgtoepassing / implementatoren informeren" }
+    releasenotes:          { label: "Opnemen in releasenotes" }
+    extern_melden:         { label: "Extern melden (ander stelsel/beheerder)" }
+    pin_bijwerken:         { label: "Versie-pin bijwerken" }
+
+# -----------------------------------------------------------------------------
+# Relatietypen. Opgeslagen op het BRON-item (relaties: [{type, doel, ...}]).
+#   inverse: label voor de berekende omgekeerde richting
+#   rdf:     mapping voor JSON-LD
+#   impact:  wie geraakt wordt als een item wijzigt
+#            bron   = de bron van de relatie wordt geraakt als het DOEL wijzigt
+#            doel   = het doel wordt geraakt als de BRON wijzigt
+#            beide1 = alleen melden, één stap, beide kanten
+#            geen   = informatief
+#   transitief: of de impact verder doorloopt
+# -----------------------------------------------------------------------------
+relatie:
+  label: "Relatietype"
+  terms:
+    bestaat_uit:   { label: "Bestaat uit",    inverse: "Onderdeel van",   rdf: "dcterms:hasPart",       impact: "bron",   transitief: true }
+    vereist:       { label: "Vereist",        inverse: "Vereist door",    rdf: "dcterms:requires",      impact: "bron",   transitief: true }
+    afgeleid_van:  { label: "Afgeleid van",   inverse: "Bron voor",       rdf: "prov:wasDerivedFrom",   impact: "bron",   transitief: true,  review: true }
+    conform:       { label: "Conform",        inverse: "Gebruikt door",   rdf: "dcterms:conformsTo",    impact: "bron",   transitief: true }
+    geldt_voor:    { label: "Geldt voor",     inverse: "Omvat eis",       rdf: "las:geldtVoor",         impact: "doel",   transitief: true }
+    vervangt:      { label: "Vervangt",       inverse: "Vervangen door",  rdf: "dcterms:replaces",      impact: "geen",   transitief: false, migratie: true }
+    samenhang_met: { label: "Samenhang met",  inverse: "Samenhang met",   rdf: "skos:related",          impact: "beide1", transitief: false }
+    verwijst_naar: { label: "Verwijst naar",  inverse: "Genoemd in",      rdf: "dcterms:references",    impact: "geen",   transitief: false }

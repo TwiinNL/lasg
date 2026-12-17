@@ -1,0 +1,265 @@
+# =============================================================================
+# Sveltia CMS-configuratie (GEGENEREERD door scripts/gen_cms_config.py)
+# Bewerk cms/config.template.yml; keuzelijsten komen uit data/vocab.yaml
+# ({{vocab:<naam>}}) zodat er één bron is voor vocabulaires.
+# =============================================================================
+backend:
+  name: github
+  repo: TwiinNL/lasg
+  branch: concept          # wijzigingen landen op 'concept'; PR concept -> main = review/vaststelling
+  commit_messages:
+    create: "Nieuw: {{collection}} {{slug}}"
+    update: "Wijzig: {{collection}} {{slug}}"
+    delete: "Verwijder: {{collection}} {{slug}}"
+site_url: https://twiinnl.github.io/lasg/
+media_folder: static/images/uploads
+public_folder: /images/uploads
+locale: nl
+
+_relaties: &relaties
+  name: relaties
+  label: Relaties
+  label_singular: Relatie
+  widget: list
+  required: false
+  summary: "{{type}} → {{doel}} {{versie}}"
+  hint: "Sla een relatie op bij het item dat afhankelijk is (bron). Omgekeerde richting en impact worden berekend. Doel = UID, bv. TW-F-NB-042 of EXT-NEN7510-1."
+  fields:
+    - { name: type, label: Type, widget: select, options: {{vocab:relatie}} }
+    - { name: doel, label: Doel (UID), widget: string, pattern: ['^(TW|EXT)-[A-Z0-9-]+$', 'Gebruik een UID, bv. TW-F-NB-042'] }
+    - { name: versie, label: Gepinde versie, widget: string, required: false }
+    - { name: toelichting, label: Toelichting, widget: string, required: false }
+
+_wijziging: &wijziging
+  name: wijzigingssoort
+  label: Wijzigingssoort
+  widget: select
+  options: {{vocab:wijzigingssoort}}
+  default: redactioneel
+  hint: "Bepaalt of de wijziging doorwerkt naar afhankelijke items (zie het impactpaneel rechts)."
+
+_opvolging: &opvolging
+  name: opvolging
+  label: Opvolging
+  label_singular: Actie
+  widget: list
+  required: false
+  summary: "{{type}} · {{doel}} · {{eigenaar}} · {{status}}"
+  hint: "Leg vervolgacties vast bij een inhoudelijke wijziging. Het impactpaneel stelt acties voor; CI maakt er issues van."
+  fields:
+    - { name: type, label: Actie, widget: select, options: {{vocab:opvolgingstype}} }
+    - { name: doel, label: Betreft (UID), widget: string, required: false }
+    - { name: eigenaar, label: Eigenaar, widget: string, required: false }
+    - { name: deadline, label: Deadline, widget: datetime, time_format: false, required: false }
+    - { name: status, label: Status, widget: select, options: [open, gereed], default: open }
+
+collections:
+  - name: eisen
+    label: Eisen
+    label_singular: Eis
+    folder: content/eisen
+    path: "{{uid}}/index"
+    slug: "{{uid}}"
+    identifier_field: uid
+    create: true
+    summary: "{{uid}} – {{title}} ({{status}})"
+    sortable_fields: [uid, title, status]
+    view_filters:
+      - { label: Normatief, field: status, pattern: Normatief }
+      - { label: Vervallen, field: status, pattern: Vervallen }
+      - { label: MOET, field: vereiste, pattern: "^MOET$" }
+    fields:
+      - { name: uid, label: ID, widget: string, pattern: ['^TW-[A-Z]+-[A-Z]+-\d{3}$', 'Formaat TW-X-XX-000'] }
+      - { name: title, label: Titel, widget: string }
+      - { name: knooppunt, widget: hidden, default: Eis }
+      - { name: slug, label: Slug, widget: string, hint: "UID in kleine letters, bv. tw-f-nb-055" }
+      - { name: status, label: Status, widget: select, options: {{vocab:status}}, default: Draft }
+      - { name: vereiste, label: Vereiste, widget: select, options: {{vocab:vereiste}} }
+      - { name: omschrijving, label: Omschrijving, widget: text, hint: "Markdown. Verwijs naar een eis met {{< eis-ref \"TW-F-NB-042\" >}}" }
+      - { name: functie, label: Generieke functie, widget: select, multiple: true, options: {{vocab:functie}} }
+      - { name: rol, label: Rol, widget: select, multiple: true, options: {{vocab:eisrol}} }
+      - { name: actor, label: Actor, widget: select, multiple: true, required: false, options: {{vocab:actor}} }
+      - { name: toepassing, label: Toepassing, widget: select, multiple: true, options: ["BgZ Correspondentie"], hint: "Wordt ook als relatie geldt_voor naar de zorgtoepassing vastgelegd." }
+      - { name: toetsingscategorie, label: Toetsingscategorie, widget: select, options: {{vocab:toetsingscategorie}} }
+      - { name: toetsingsvorm, label: Toetsingsvorm, widget: select, required: false, options: {{vocab:toetsingsvorm}} }
+      - { name: niveau, label: Niveau, widget: select, options: {{vocab:niveau}}, default: Generiek }
+      - { name: ingang_stelselversie, label: Vanaf stelselversie, widget: string, default: "2.1.0" }
+      - { name: versie, label: Versie, widget: string, default: "1.0" }
+      - { name: beheerder, label: Beheerder, widget: select, multiple: true, options: {{vocab:organisatie}}, default: [Twiin] }
+      - name: referenties
+        label: Overige referenties
+        widget: list
+        required: false
+        fields: [ { name: titel, widget: string }, { name: link, widget: string } ]
+      - *relaties
+      - *wijziging
+      - *opvolging
+      - { name: body, label: Toelichting, widget: markdown, required: false }
+
+  - name: afspraken
+    label: Afspraken
+    label_singular: Afspraak
+    folder: content/afspraken
+    path: "{{uid}}/index"
+    slug: "{{uid}}"
+    identifier_field: uid
+    create: true
+    summary: "{{uid}} – {{title}} ({{reikwijdte}})"
+    fields:
+      - { name: uid, label: ID, widget: string, pattern: ['^TW-AF-[A-Z]+-\d{3}$', 'Formaat TW-AF-XX-000'] }
+      - { name: title, label: Titel, widget: string }
+      - { name: knooppunt, widget: hidden, default: Afspraak }
+      - { name: slug, label: Slug, widget: string }
+      - { name: soort_afspraak, label: Soort, widget: select, options: {{vocab:soort_afspraak}} }
+      - { name: samenvatting, label: Samenvatting, widget: text }
+      - { name: status, label: Status, widget: select, options: {{vocab:status}}, default: Draft }
+      - { name: reikwijdte, label: Reikwijdte, widget: select, options: {{vocab:reikwijdte}}, default: generiek, hint: "Generiek maar geen onderdeel van een LA? Dan volgt een signalering." }
+      - { name: versie, label: Versie, widget: string }
+      - { name: ingang_stelselversie, label: Vanaf stelselversie, widget: string }
+      - { name: functie, label: Generieke functie, widget: select, multiple: true, required: false, options: {{vocab:functie}} }
+      - { name: beheerder, label: Beheerder, widget: select, multiple: true, options: {{vocab:organisatie}} }
+      - { name: auteur, label: Auteur, widget: select, multiple: true, required: false, options: {{vocab:organisatie}} }
+      - *relaties
+      - *wijziging
+      - *opvolging
+      - { name: body, label: Tekst, widget: markdown }
+
+  - name: bundels
+    label: Eisenbundels
+    label_singular: Eisenbundel
+    folder: content/bundels
+    path: "{{uid}}/index"
+    slug: "{{uid}}"
+    identifier_field: uid
+    create: true
+    summary: "{{uid}} – {{title}}"
+    fields:
+      - { name: uid, label: ID, widget: string, pattern: ['^TW-EB-[A-Z0-9-]+$', 'Formaat TW-EB-...'] }
+      - { name: title, label: Titel, widget: string }
+      - { name: knooppunt, widget: hidden, default: Eisenbundel }
+      - { name: slug, label: Slug, widget: string }
+      - { name: samenvatting, label: Samenvatting, widget: text }
+      - { name: status, label: Status, widget: select, options: {{vocab:status}} }
+      - { name: versie, label: Versie, widget: string }
+      - { name: ingang_stelselversie, label: Vanaf stelselversie, widget: string }
+      - { name: functie, label: Generieke functie, widget: select, multiple: true, options: {{vocab:functie}} }
+      - { name: beheerder, label: Beheerder, widget: select, multiple: true, options: {{vocab:organisatie}} }
+      - *relaties
+      - *wijziging
+      - *opvolging
+      - { name: body, label: Toelichting, widget: markdown, required: false }
+
+  - name: register
+    label: Landelijke afspraken
+    label_singular: Landelijke afspraak
+    folder: content/register
+    path: "{{uid}}/index"
+    slug: "{{uid}}"
+    identifier_field: uid
+    create: true
+    summary: "{{uid}} – {{title}} (v{{versie}}, {{status}})"
+    fields:
+      - { name: uid, label: ID, widget: string, pattern: ['^TW-LA-[A-Z]+-\d{3}$', 'Formaat TW-LA-XX-000'] }
+      - { name: title, label: Titel, widget: string }
+      - { name: knooppunt, widget: hidden, default: LA }
+      - { name: soort, label: Soort, widget: select, options: {{vocab:soort}} }
+      - { name: vorm, label: Vorm, widget: select, options: [enkelvoudig, samengesteld], default: samengesteld }
+      - { name: slug, label: Slug, widget: string }
+      - { name: samenvatting, label: Samenvatting, widget: text }
+      - { name: status, label: Status, widget: select, options: {{vocab:status}} }
+      - { name: versie, label: Versie, widget: string }
+      - { name: ingangsdatum, label: Ingangsdatum, widget: datetime, time_format: false, required: false }
+      - { name: ingang_stelselversie, label: Vanaf stelselversie, widget: string }
+      - { name: domein, label: Domein, widget: select, multiple: true, options: {{vocab:domein}} }
+      - { name: uitwisseling, label: Uitwisseling, widget: select, multiple: true, options: {{vocab:uitwisseling}} }
+      - { name: patroon, label: Communicatiepatroon, widget: select, multiple: true, options: {{vocab:patroon}} }
+      - { name: functie, label: Generieke functie, widget: select, multiple: true, options: {{vocab:functie}} }
+      - { name: voorwaarden, label: Voorwaarden / uitzonderingen, widget: text, required: false }
+      - { name: conformiteitscriteria, label: Conformiteitscriteria, widget: text, required: false }
+      - { name: auteur, label: Auteur, widget: select, multiple: true, options: {{vocab:organisatie}} }
+      - name: autorisator
+        label: Autorisator
+        widget: list
+        fields: [ { name: naam, widget: select, options: {{vocab:organisatie}} }, { name: datum, widget: string } ]
+      - { name: beheerder, label: Beheerder, widget: select, multiple: true, options: {{vocab:organisatie}} }
+      - *relaties
+      - { name: toepassingen, label: Toepassing in stelsel, widget: select, multiple: true, required: false, options: {{vocab:stelsel}} }
+      - name: wijzigingslog
+        label: Wijzigingslog
+        widget: list
+        fields: [ { name: datum, widget: string }, { name: versie, widget: string }, { name: wijziging, widget: string } ]
+      - *wijziging
+      - *opvolging
+      - { name: body, label: Omschrijving, widget: markdown }
+
+  - name: zorgtoepassingen
+    label: Zorgtoepassingen
+    label_singular: Zorgtoepassing
+    folder: content/zorgtoepassingen
+    path: "{{uid}}/index"
+    slug: "{{uid}}"
+    identifier_field: uid
+    create: true
+    summary: "{{uid}} – {{title}}"
+    fields:
+      - { name: uid, label: ID, widget: string, pattern: ['^TW-ZT-[A-Z0-9]+$', 'Formaat TW-ZT-...'] }
+      - { name: title, label: Titel, widget: string }
+      - { name: knooppunt, widget: hidden, default: Zorgtoepassing }
+      - { name: slug, label: Slug, widget: string }
+      - { name: samenvatting, label: Samenvatting, widget: text }
+      - { name: status, label: Status, widget: select, options: {{vocab:status}} }
+      - { name: versie, label: Versie, widget: string }
+      - { name: domein, label: Domein, widget: select, multiple: true, options: {{vocab:domein}} }
+      - { name: patroon, label: Communicatiepatroon, widget: select, multiple: true, options: {{vocab:patroon}} }
+      - { name: beheerder, label: Beheerder, widget: select, multiple: true, options: {{vocab:organisatie}} }
+      - *relaties
+      - *wijziging
+      - *opvolging
+      - { name: body, label: Omschrijving, widget: markdown, required: false }
+
+  - name: extern
+    label: Externe standaarden
+    label_singular: Externe standaard
+    folder: content/extern
+    path: "{{uid}}/index"
+    slug: "{{uid}}"
+    identifier_field: uid
+    create: true
+    summary: "{{uid}} – {{title}} ({{versie}})"
+    fields:
+      - { name: uid, label: ID, widget: string, pattern: ['^EXT-[A-Z0-9-]+$', 'Formaat EXT-...'] }
+      - { name: title, label: Titel, widget: string }
+      - { name: knooppunt, widget: hidden, default: Extern }
+      - { name: slug, label: Slug, widget: string }
+      - { name: samenvatting, label: Samenvatting, widget: text }
+      - { name: status, label: Status, widget: select, options: {{vocab:status}} }
+      - { name: versie, label: Versie, widget: string, hint: "Nieuwe versie? Dan toont de impactanalyse alle items die 'conform' een oudere versie zijn." }
+      - { name: beheerder, label: Beheerder, widget: string }
+      - { name: link, label: Link, widget: string }
+      - *relaties
+      - *wijziging
+      - *opvolging
+
+  - name: afsprakenstelsel
+    label: Afsprakenstelsel (tekst)
+    label_singular: Pagina
+    folder: content/afsprakenstelsel
+    create: true
+    slug: "{{slug}}"
+    sortable_fields: [weight, title]
+    fields:
+      - { name: title, label: Titel, widget: string }
+      - { name: weight, label: Volgorde, widget: number, required: false }
+      - { name: bron, label: Bron (TA200), widget: string, required: false }
+      - name: eisen_filter
+        label: Gegenereerde eisenlijst
+        widget: object
+        required: false
+        collapsed: true
+        hint: "Vul een filter in; de lijst onder de tekst wordt bij elke build uit de index gegenereerd."
+        fields:
+          - { name: functie, label: Functie, widget: select, required: false, options: {{vocab:functie}} }
+          - { name: rol, label: Rol, widget: select, required: false, options: {{vocab:eisrol}} }
+          - { name: vereiste, label: Vereiste, widget: select, required: false, options: {{vocab:vereiste}} }
+          - { name: bundel, label: Eisenbundel (UID), widget: string, required: false }
+      - { name: body, label: Tekst, widget: markdown, hint: "Verwijzen: {{< eis-ref \"TW-F-NB-043\" >}} · kaart: {{< eis \"TW-F-NB-005\" >}} · lijst: {{< eisen bundel=\"TW-EB-NB-TLS\" >}}" }

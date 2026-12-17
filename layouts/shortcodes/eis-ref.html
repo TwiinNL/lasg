@@ -1,0 +1,5 @@
+{{- /* {{< eis-ref "TW-F-NB-043" >}} : inline verwijzing met tooltip; build faalt bij onbekend ID */ -}}
+{{- $uid := .Get 0 -}}
+{{- with index hugo.Data.graph.nodes $uid -}}
+<a class="ref ref--eis" href="{{ relURL (strings.TrimPrefix "/" .url) }}" title="{{ .title }} ({{ .vereiste }}, {{ .status }})">{{ $uid }}</a>
+{{- else -}}{{ errorf "eis-ref %q niet gevonden (in %s)" $uid .Page.File.Path }}{{- end -}}

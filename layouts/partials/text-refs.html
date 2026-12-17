@@ -1,0 +1,10 @@
+{{- /* Rendert een front-matter-string als Markdown en zet eis-ref/ref-node-shortcodes om in links. */ -}}
+{{- $s := . -}}
+{{- $nodes := hugo.Data.graph.nodes -}}
+{{- range findRE `\{\{<\s*(eis-ref|ref-node)\s+"([A-Z0-9-]+)"\s*>\}\}` $s -}}
+  {{- $uid := replaceRE `.*"([A-Z0-9-]+)".*` "$1" . -}}
+  {{- with index $nodes $uid -}}
+    {{- $s = replace $s $ (printf `<a class="ref" href="%s" title="%s">%s</a>` (relURL (strings.TrimPrefix "/" .url)) .title $uid) -}}
+  {{- end -}}
+{{- end -}}
+{{- return ($s | markdownify) -}}

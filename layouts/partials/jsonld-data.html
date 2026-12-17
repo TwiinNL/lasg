@@ -1,0 +1,121 @@
+{{- /*
+  Bouwt het JSON-LD (RDF) object voor een kaart en geeft het als string terug.
+  Gebruikt door head.html (inline <script>) en door single.jsonld (los bestand),
+  zodat er één bron is voor de RDF-representatie.
+
+  Vocabulaires: Dublin Core Terms (dct), ADMS (assets/standaarden),
+  SKOS (gecontroleerde waarden) en schema.org. Eigen termen onder 'la:'.
+*/ -}}
+{{- $p := . -}}
+{{- $ns := site.Params.rdfNamespace -}}
+{{- $id := $p.Permalink -}}
+{{- with $p.Params.permalink }}{{ $id = . }}{{ end -}}
+
+{{- $ctx := dict
+  "dct" "http://purl.org/dc/terms/"
+  "adms" "http://www.w3.org/ns/adms#"
+  "skos" "http://www.w3.org/2004/02/skos/core#"
+  "schema" "https://schema.org/"
+  "owl" "http://www.w3.org/2002/07/owl#"
+  "rdfs" "http://www.w3.org/2000/01/rdf-schema#"
+  "prov" "http://www.w3.org/ns/prov#"
+  "las" $ns
+  "la" $ns -}}
+
+{{- $node := dict
+  "@id" $id
+  "@type" (slice "adms:Asset" "la:Afspraak")
+  "dct:identifier" $p.Params.uid
+  "dct:title" $p.Title
+  "schema:name" $p.Title
+  "schema:url" $id -}}
+
+{{- /* Soort als skos:Concept */ -}}
+{{- with $p.Params.soort -}}
+  {{- $lab := partial "label.html" (dict "vocab" "soort" "code" .) -}}
+  {{- $node = merge $node (dict "dct:type" (dict "@id" (printf "%ssoort-%s" $ns .) "skos:prefLabel" $lab)) -}}
+{{- end -}}
+
+{{- /* Status via adms:status */ -}}
+{{- with $p.Params.status -}}
+  {{- $lab := partial "label.html" (dict "vocab" "status" "code" .) -}}
+  {{- $node = merge $node (dict "adms:status" (dict "@id" (printf "%sstatus-%s" $ns .) "skos:prefLabel" $lab)) -}}
+{{- end -}}
+
+{{- with $p.Params.samenvatting }}{{ $node = merge $node (dict "dct:description" .) }}{{ end -}}
+
+{{- /* Omschrijving (body als platte tekst), voorwaarden/uitzonderingen en
+       conformiteitscriteria als eigen la:-termen. */ -}}
+{{- $oms := trim $p.Plain "\n\r\t " -}}
+{{- with $oms }}{{ $node = merge $node (dict "la:omschrijving" .) }}{{ end -}}
+{{- with $p.Params.voorwaarden }}{{ $node = merge $node (dict "la:voorwaarden" .) }}{{ end -}}
+{{- with $p.Params.conformiteitscriteria }}{{ $node = merge $node (dict "la:conformiteitscriteria" .) }}{{ end -}}
+
+{{- /* Context-lijsten als skos:Concept-arrays onder la:* */ -}}
+{{- $contextMap := slice
+  (dict "field" "domein" "vocab" "domein" "prop" "la:domein")
+  (dict "field" "uitwisseling" "vocab" "uitwisseling" "prop" "la:uitwisseling")
+  (dict "field" "patroon" "vocab" "patroon" "prop" "la:communicatiepatroon")
+  (dict "field" "functie" "vocab" "functie" "prop" "la:generiekeFunctie")
+  (dict "field" "toepassingen" "vocab" "stelsel" "prop" "la:toepassing") -}}
+{{- range $contextMap -}}
+  {{- $vals := index $p.Params .field -}}
+  {{- if $vals -}}
+    {{- $arr := slice -}}
+    {{- $v := . -}}
+    {{- range $vals -}}
+      {{- $lab := partial "label.html" (dict "vocab" $v.vocab "code" .) -}}
+      {{- $arr = $arr | append (dict "@id" (printf "%s%s-%s" $ns $v.vocab .) "skos:prefLabel" $lab) -}}
+    {{- end -}}
+    {{- $node = merge $node (dict $v.prop $arr) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- with $p.Params.auteur }}{{ $node = merge $node (dict "dct:creator" .) }}{{ end -}}
+{{- with $p.Params.beheerder }}{{ $node = merge $node (dict "la:beheerder" .) }}{{ end -}}
+
+{{- /* Autorisator(en) + datum */ -}}
+{{- with $p.Params.autorisator -}}
+  {{- $arr := slice -}}
+  {{- range . -}}
+    {{- $arr = $arr | append (dict "la:organisatie" .naam "dct:date" (string .datum)) -}}
+  {{- end -}}
+  {{- $node = merge $node (dict "la:autorisator" $arr) -}}
+{{- end -}}
+
+{{- with $p.Params.ingangsdatum }}{{ $node = merge $node (dict "dct:issued" (string .) "schema:datePublished" (string .)) }}{{ end -}}
+{{- with $p.Params.vervaldatum }}{{ $node = merge $node (dict "la:vervaldatum" (string .)) }}{{ end -}}
+{{- with $p.Params.ingang_stelselversie }}{{ $node = merge $node (dict "la:ingangStelselversie" (string .)) }}{{ end -}}
+
+{{- /* Getypeerde relaties (LASG) → RDF-predicaat uit vocab.relatie */ -}}
+{{- with $p.Params.relaties -}}
+  {{- $rt := hugo.Data.vocab.relatie.terms -}}
+  {{- $nodes := hugo.Data.graph.nodes -}}
+  {{- range . -}}
+    {{- $code := . -}}{{- $type := "verwijst_naar" -}}
+    {{- if reflect.IsMap . }}{{ $code = .doel }}{{ $type = .type }}{{ end -}}
+    {{- $pred := (index $rt $type).rdf | default "dct:relation" | replaceRE "^dcterms:" "dct:" -}}
+    {{- $target := printf "%safspraak-%s" $ns $code -}}
+    {{- with index $nodes $code }}{{ $target = absURL (strings.TrimPrefix "/" .url) }}{{ end -}}
+    {{- $prev := index $node $pred | default slice -}}
+    {{- $node = merge $node (dict $pred ($prev | append (dict "@id" $target "dct:identifier" $code))) -}}
+  {{- end -}}
+{{- end -}}
+
+{{- /* Verwijzingen binnen + buiten Twiin → dct:references */ -}}
+{{- $refs := slice -}}
+{{- range $p.Params.betreft_twiin }}{{ $refs = $refs | append (dict "@id" .link "dct:title" .titel "la:beheerder" (.beheerder | default "Twiin") "la:scope" "twiin") }}{{ end -}}
+{{- range $p.Params.betreft_extern }}{{ $refs = $refs | append (dict "@id" .link "dct:title" .titel "la:beheerder" (.beheerder | default "") "la:scope" "extern") }}{{ end -}}
+{{- with $refs }}{{ $node = merge $node (dict "dct:references" .) }}{{ end -}}
+
+{{- /* Wijzigingslog → adms:versionNotes-achtige lijst */ -}}
+{{- with $p.Params.wijzigingslog -}}
+  {{- $arr := slice -}}
+  {{- range . -}}
+    {{- $arr = $arr | append (dict "dct:date" (string .datum) "owl:versionInfo" (string .versie) "rdfs:comment" .wijziging) -}}
+  {{- end -}}
+  {{- $node = merge $node (dict "la:wijzigingslog" $arr) -}}
+{{- end -}}
+
+{{- $graph := merge (dict "@context" $ctx) $node -}}
+{{- return (jsonify (dict "indent" "  ") $graph) -}}

@@ -1,0 +1,29 @@
+{{ define "main" }}
+{{- $g := hugo.Data.graph -}}
+<div class="wrap">
+  <header class="page-head"><h1>{{ .Title }}</h1>{{ .Content }}</header>
+  <div class="impact-tool">
+    <form id="imp-form" class="search">
+      <label>Knooppunt <input id="imp-uid" list="imp-uids" placeholder="bv. TW-F-NB-042" required></label>
+      <datalist id="imp-uids">{{ range $uid, $n := $g.nodes }}<option value="{{ $uid }}">{{ $n.title }}</option>{{ end }}</datalist>
+      <label>Wijzigingssoort <select id="imp-soort"><option value="inhoudelijk">Inhoudelijk</option><option value="brekend">Brekend</option><option value="redactioneel">Redactioneel</option></select></label>
+      <button class="btn" type="submit">Analyseer</button>
+    </form>
+    <div id="imp-result" aria-live="polite"><p class="muted">Kies een knooppunt.</p></div>
+  </div>
+
+  <h2>Signaleringen</h2>
+  {{ range $g.warnings }}<p class="signal__item">⚠ <code>{{ .code }}</code> {{ .tekst }}</p>{{ else }}<p class="muted">Geen.</p>{{ end }}
+
+  <h2>Open opvolging</h2>
+  {{ with $g.opvolging }}
+  <table class="log-table"><thead><tr><th>Knooppunt</th><th>Actie</th><th>Doel</th><th>Eigenaar</th><th>Deadline</th><th>Status</th></tr></thead><tbody>
+  {{ range . }}<tr><td>{{ .uid }}</td><td>{{ partial "label.html" (dict "vocab" "opvolgingstype" "code" .type) }}</td><td>{{ .doel }}</td><td>{{ .eigenaar }}</td><td>{{ .deadline }}</td><td>{{ .status | default "open" }}</td></tr>{{ end }}
+  </tbody></table>
+  {{ else }}<p class="muted">Geen opvolgacties vastgelegd. Opvolging wordt in het CMS per wijziging vastgelegd (veld <code>opvolging</code>) en in CI omgezet naar issues.</p>{{ end }}
+</div>
+{{ end }}
+{{ define "scripts" }}
+<script src="{{ "js/impact-core.js" | relURL }}"></script>
+<script src="{{ "js/impact-page.js" | relURL }}"></script>
+{{ end }}

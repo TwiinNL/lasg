@@ -1,0 +1,21 @@
+{{ define "main" }}
+<div class="wrap">
+  <header class="page-head"><h1>{{ .Title }}</h1>{{ .Content }}</header>
+  <div class="register">
+    <aside class="register__filters" id="pf-filters" aria-label="Filters"><noscript><p class="muted">Filteren vereist JavaScript.</p></noscript></aside>
+    <div class="register__main">
+      <form class="search" role="search" id="pf-form">
+        <input type="search" id="pf-search" name="q" placeholder="Zoek op tekst, UID, titel…" autocomplete="off" aria-label="Zoeken">
+      </form>
+      <p class="register__stats" id="pf-stats" aria-live="polite"></p>
+      <div class="card-grid" id="pf-results">
+        {{ range sort (where site.RegularPages "Section" "eisen") "Params.uid" }}{{ partial "node-card.html" .Params.uid }}{{ end }}
+      </div>
+    </div>
+  </div>
+</div>
+{{ end }}
+{{ define "scripts" }}
+<link rel="stylesheet" href="{{ "css/pagefind-overrides.css" | relURL }}">
+<script type="module" src="{{ "js/register.js" | relURL }}"></script>
+{{ end }}

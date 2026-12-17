@@ -1,0 +1,26 @@
+{{- /* Compacte metadata-kaart voor overzichten. Verwacht een index-pagina als context. */ -}}
+{{- $p := . -}}
+<article class="card"
+  data-soort="{{ $p.Params.soort }}"
+  data-status="{{ $p.Params.status }}"
+  data-domein="{{ delimit $p.Params.domein "|" }}"
+  data-uitwisseling="{{ delimit $p.Params.uitwisseling "|" }}"
+  data-patroon="{{ delimit $p.Params.patroon "|" }}"
+  data-functie="{{ delimit $p.Params.functie "|" }}"
+  data-toepassing="{{ delimit $p.Params.toepassingen "|" }}"
+  data-auteur="{{ delimit $p.Params.auteur "|" }}"
+  data-ingang="{{ $p.Params.ingangsdatum }}"
+  data-uid="{{ $p.Params.uid }}">
+  <a class="card__link" href="{{ $p.RelPermalink }}">
+    <header class="card__head">
+      <span class="card__uid">{{ $p.Params.uid }}</span>
+      {{ partial "badge.html" (dict "vocab" "soort" "code" $p.Params.soort) }}
+    </header>
+    <h3 class="card__title">{{ $p.Title }}</h3>
+    {{ with $p.Params.samenvatting }}<p class="card__summary">{{ . }}</p>{{ end }}
+  </a>
+  <footer class="card__foot">
+    {{ partial "badge.html" (dict "vocab" "status" "code" $p.Params.status) }}
+    {{ range $p.Params.domein }}{{ partial "badge.html" (dict "vocab" "domein" "code" .) }}{{ end }}
+  </footer>
+</article>

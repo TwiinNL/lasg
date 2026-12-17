@@ -1,0 +1,18 @@
+{{- /* Register-achtige eis-kaart. Context: dict {page, embed(bool)} */ -}}
+{{- $p := .page -}}{{- $embed := .embed -}}
+<article class="eis-card{{ if eq $p.Params.status "Vervallen" }} is-vervallen{{ end }}" id="{{ $p.Params.uid }}"{{ if $embed }} data-pagefind-ignore="all"{{ end }}>
+  <header class="eis-card__head">
+    <a class="eis-card__uid" href="{{ $p.RelPermalink }}">{{ $p.Params.uid }}</a>
+    <span class="badges">
+      {{ partial "badge.html" (dict "vocab" "vereiste" "code" $p.Params.vereiste) }}
+      {{ partial "badge.html" (dict "vocab" "status" "code" $p.Params.status) }}
+    </span>
+  </header>
+  <h3 class="eis-card__title"><a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a></h3>
+  <div class="eis-card__text">{{ partial "text-refs.html" $p.Params.omschrijving }}</div>
+  <dl class="eis-card__meta">
+    <dt>Rol</dt><dd>{{ delimit $p.Params.rol ", " | default "-" }}{{ with $p.Params.actor }} <span class="muted">(actor: {{ delimit . ", " }})</span>{{ end }}</dd>
+    <dt>Toetsing</dt><dd>{{ $p.Params.toetsingscategorie | default "-" }}{{ with $p.Params.toetsingsvorm }} · {{ . }}{{ end }}</dd>
+    {{ with index hugo.Data.graph.incoming $p.Params.uid }}{{ $parts := where . "type" "bestaat_uit" }}{{ with $parts }}<dt>Onderdeel van</dt><dd>{{ range $i, $e := . }}{{ if $i }}, {{ end }}{{ with index hugo.Data.graph.nodes $e.bron }}<a href="{{ relURL (strings.TrimPrefix "/" .url) }}">{{ .uid }}</a>{{ end }}{{ end }}</dd>{{ end }}{{ end }}
+  </dl>
+</article>

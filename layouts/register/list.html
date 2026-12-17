@@ -1,0 +1,9 @@
+{{ define "main" }}
+<div class="wrap">
+  <header class="page-head">
+    <h1>{{ .Title }}</h1>
+    {{ with .Content }}{{ . }}{{ else }}<p class="page-head__lead">Landelijke afspraken: samengestelde, vastgestelde eenheden met governance. Onderdelen zijn afspraken, eisenbundels en eisen.</p>{{ end }}
+  </header>
+  <div class="card-grid">{{ range sort .Pages "Params.uid" }}{{ partial "card.html" . }}{{ end }}</div>
+</div>
+{{ end }}

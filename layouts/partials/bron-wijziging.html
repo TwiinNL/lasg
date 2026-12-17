@@ -1,0 +1,7 @@
+<section class="kaart__block bron" data-pagefind-ignore="all">
+  <p class="muted">
+    {{ with .Params.bron }}Bron: <a href="{{ . }}" rel="external">{{ . }}</a> · {{ end }}
+    <a href="{{ "admin/" | relURL }}#/collections/{{ .Section }}/entries/{{ .Params.uid }}">Bewerken in CMS</a> ·
+    <a href="{{ site.Params.repo }}/blob/main/content/{{ .File.Path }}" rel="external">Bron in Git</a>
+  </p>
+</section>

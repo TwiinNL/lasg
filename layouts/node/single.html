@@ -1,0 +1,48 @@
+{{ define "main" }}
+{{- $k := .Params.knooppunt -}}
+<article class="kaart" data-pagefind-body>
+  <nav data-pagefind-ignore="all" class="breadcrumb" aria-label="Kruimelpad">
+    <a href="{{ site.Home.RelPermalink }}">Home</a> › <a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a> › <span>{{ .Params.uid }}</span>
+  </nav>
+  <header class="kaart__header">
+    <p class="kaart__uid" data-pagefind-ignore>{{ .Params.uid }}{{ with .Params.versie }} · v{{ . }}{{ end }}</p>
+    <div class="kaart__badges" data-pagefind-ignore>
+      {{ partial "node-badge.html" $k }}
+      {{ with .Params.soort_afspraak }}{{ partial "badge.html" (dict "vocab" "soort_afspraak" "code" .) }}{{ end }}
+      {{ with .Params.reikwijdte }}{{ partial "badge.html" (dict "vocab" "reikwijdte" "code" .) }}{{ end }}
+      {{ partial "badge.html" (dict "vocab" "status" "code" .Params.status) }}
+      {{ with index hugo.Data.graph.nodes .Params.uid }}{{ if .in_la }}<span class="badge badge--paars">Landelijk</span>{{ end }}{{ end }}
+    </div>
+    <h1 class="kaart__title">{{ .Title }}</h1>
+    {{ with .Params.samenvatting }}<p class="kaart__lead">{{ . }}</p>{{ end }}
+  </header>
+  {{ partial "pf-facets.html" . }}
+
+  <section class="kaart__attrs">
+    <h2>Kerngegevens</h2>
+    <dl class="attr-grid">
+      <dt>UID</dt><dd><code>{{ .Params.uid }}</code></dd>
+      <dt>Type</dt><dd>{{ partial "label.html" (dict "vocab" "knooppunt" "code" $k) }}</dd>
+      {{ with .Params.versie }}<dt>Versie</dt><dd>{{ . }}</dd>{{ end }}
+      {{ with .Params.ingang_stelselversie }}<dt>Stelselversie</dt><dd>vanaf {{ . }}</dd>{{ end }}
+      {{ with .Params.functie }}<dt>Functie</dt><dd class="badges">{{ range . }}{{ partial "badge.html" (dict "vocab" "functie" "code" .) }}{{ end }}</dd>{{ end }}
+      {{ with .Params.domein }}<dt>Domein</dt><dd class="badges">{{ range . }}{{ partial "badge.html" (dict "vocab" "domein" "code" .) }}{{ end }}</dd>{{ end }}
+      {{ with .Params.patroon }}<dt>Communicatiepatroon</dt><dd class="badges">{{ range . }}{{ partial "badge.html" (dict "vocab" "patroon" "code" .) }}{{ end }}</dd>{{ end }}
+      {{ with .Params.beheerder }}<dt>Beheerder</dt><dd>{{ delimit . ", " }}</dd>{{ end }}
+      {{ with .Params.link }}<dt>Bron</dt><dd><a href="{{ . }}" rel="external">{{ . }}</a></dd>{{ end }}
+    </dl>
+  </section>
+
+  {{ if .Content }}<section class="kaart__block kaart__body"><h2>Omschrijving</h2>{{ .Content }}</section>{{ end }}
+
+  {{ if eq $k "Eisenbundel" }}
+  <section class="kaart__block"><h2>Eisen in deze bundel</h2>{{ partial "eisen-lijst.html" (dict "bundel" .Params.uid) }}</section>
+  {{ end }}
+  {{ if eq $k "Zorgtoepassing" }}
+  <section class="kaart__block"><h2>Eisen die gelden voor deze toepassing</h2>{{ partial "eisen-lijst.html" (dict "zorgtoepassing" .Params.uid) }}</section>
+  {{ end }}
+
+  {{ partial "relaties.html" .Params.uid }}
+  {{ partial "bron-wijziging.html" . }}
+</article>
+{{ end }}

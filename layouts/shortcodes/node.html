@@ -1,0 +1,4 @@
+{{- /* {{< node "TW-AF-TA-001" >}} : compacte kaart van elk knooppunt */ -}}
+{{- $uid := .Get 0 -}}
+{{- if not (index hugo.Data.graph.nodes $uid) }}{{ errorf "node %q niet gevonden (in %s)" $uid .Page.File.Path }}{{ end -}}
+<div class="card-grid card-grid--inline">{{ partial "node-card.html" (dict "uid" $uid "ignore" true) }}</div>

@@ -1,0 +1,20 @@
+{{ define "main" }}
+<div class="wrap">
+  <header class="page-head"><h1>{{ .Title }}</h1>{{ .Content }}</header>
+  <div class="graph-toolbar">
+    <label>Toon: <select id="g-scope">
+      <option value="all">Alles</option>
+      <option value="noeis">Zonder losse eisen</option>
+      <option value="TW-ZT-BGZC">Afhankelijkheden van BgZ Correspondentie</option>
+      <option value="TW-LA-TA-001">Rond TW-LA-TA-001</option>
+    </select></label>
+    <span class="legend">{{ range $k, $v := hugo.Data.vocab.knooppunt.terms }}<span class="badge badge--{{ $v.kleur }}">{{ $v.label }}</span> {{ end }}</span>
+  </div>
+  <div id="graph" class="graph" role="img" aria-label="Netwerk van knooppunten en relaties"></div>
+  <p class="muted">Pijl = relatie zoals opgeslagen (bron → doel). Klik op een knooppunt om de kaart te openen.</p>
+</div>
+{{ end }}
+{{ define "scripts" }}
+<script src="{{ "js/vendor/cytoscape.min.js" | relURL }}"></script>
+<script src="{{ "js/samenhang.js" | relURL }}"></script>
+{{ end }}

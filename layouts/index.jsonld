@@ -1,0 +1,49 @@
+{{- /*
+  Register-brede catalogus als JSON-LD (DCAT). Naast de per-kaart /la/<slug>/index.jsonld
+  geeft dit het register ALS GEHEEL als linked data: één dcat:Catalog met per kaart een
+  dcat:dataset-verwijzing (stabiele @id = permalink) en een distribution naar de volledige
+  RDF-kaart. Opstap naar een volwaardige DCAT-AP-NL-representatie.
+*/ -}}
+{{- $ns := site.Params.rdfNamespace -}}
+{{- $ctx := dict
+  "dct" "http://purl.org/dc/terms/"
+  "dcat" "http://www.w3.org/ns/dcat#"
+  "adms" "http://www.w3.org/ns/adms#"
+  "skos" "http://www.w3.org/2004/02/skos/core#"
+  "la" $ns -}}
+{{- $cards := where site.RegularPages "Type" "register" -}}
+{{- $datasets := slice -}}
+{{- range (sort $cards "Params.uid") -}}
+  {{- $permalink := .Permalink -}}{{ with .Params.permalink }}{{ $permalink = . }}{{ end -}}
+  {{- $d := dict
+      "@id" $permalink
+      "@type" (slice "adms:Asset" "la:Afspraak")
+      "dct:identifier" .Params.uid
+      "dct:title" .Title -}}
+  {{- with .Params.samenvatting }}{{ $d = merge $d (dict "dct:description" .) }}{{ end -}}
+  {{- with .Params.soort -}}
+    {{- $lab := partial "label.html" (dict "vocab" "soort" "code" .) -}}
+    {{- $d = merge $d (dict "dct:type" (dict "@id" (printf "%ssoort-%s" $ns .) "skos:prefLabel" $lab)) -}}
+  {{- end -}}
+  {{- with .Params.status -}}
+    {{- $lab := partial "label.html" (dict "vocab" "status" "code" .) -}}
+    {{- $d = merge $d (dict "adms:status" (dict "@id" (printf "%sstatus-%s" $ns .) "skos:prefLabel" $lab)) -}}
+  {{- end -}}
+  {{- with .Params.ingangsdatum }}{{ $d = merge $d (dict "dct:issued" (string .)) }}{{ end -}}
+  {{- with .OutputFormats.Get "jsonld" -}}
+    {{- $d = merge $d (dict "dcat:distribution" (dict
+        "@id" .Permalink "@type" "dcat:Distribution"
+        "dct:format" "application/ld+json" "dcat:mediaType" "application/ld+json")) -}}
+  {{- end -}}
+  {{- $datasets = $datasets | append $d -}}
+{{- end -}}
+{{- $catalog := dict
+    "@context" $ctx
+    "@id" site.Home.Permalink
+    "@type" (slice "dcat:Catalog" "la:Register")
+    "dct:title" site.Title
+    "dct:description" "Centrale vindplaats voor de metadata van afspraken binnen het Twiin Landelijk Afsprakenstelsel."
+    "dct:publisher" (dict "skos:prefLabel" "Twiin")
+    "dct:modified" (now.Format "2006-01-02")
+    "dcat:dataset" $datasets -}}
+{{- $catalog | jsonify (dict "indent" "  ") -}}

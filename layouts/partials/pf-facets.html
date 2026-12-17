@@ -1,0 +1,18 @@
+{{- $p := . -}}
+<div hidden data-pagefind-ignore>
+  <span data-pagefind-filter="type">{{ partial "label.html" (dict "vocab" "knooppunt" "code" ($p.Params.knooppunt | default "LA")) }}</span>
+  <span data-pagefind-meta="type">{{ partial "label.html" (dict "vocab" "knooppunt" "code" ($p.Params.knooppunt | default "LA")) }}</span>
+  <span data-pagefind-meta="uid">{{ $p.Params.uid }}</span>
+  {{ with $p.Params.status }}<span data-pagefind-filter="status">{{ . }}</span><span data-pagefind-meta="status">{{ . }}</span>{{ end }}
+  {{ with $p.Params.vereiste }}<span data-pagefind-filter="vereiste">{{ . }}</span><span data-pagefind-meta="vereiste">{{ . }}</span>{{ end }}
+  {{ range $p.Params.functie }}<span data-pagefind-filter="functie">{{ . }}</span>{{ end }}
+  {{ range $p.Params.rol }}<span data-pagefind-filter="rol">{{ . }}</span>{{ end }}
+  {{ range $p.Params.actor }}<span data-pagefind-filter="actor">{{ . }}</span>{{ end }}
+  {{ with $p.Params.toetsingscategorie }}<span data-pagefind-filter="toetsingscategorie">{{ . }}</span>{{ end }}
+  {{ with $p.Params.toetsingsvorm }}<span data-pagefind-filter="toetsingsvorm">{{ . }}</span>{{ end }}
+  {{ with $p.Params.reikwijdte }}<span data-pagefind-filter="reikwijdte">{{ . }}</span>{{ end }}
+  {{ with $p.Params.ingang_stelselversie }}<span data-pagefind-filter="stelselversie">{{ . }}</span>{{ end }}
+  {{- $g := hugo.Data.graph -}}
+  {{ range index $g.incoming $p.Params.uid }}{{ if eq .type "bestaat_uit" }}{{ with index $g.nodes .bron }}<span data-pagefind-filter="onderdeel_van">{{ .uid }} {{ .title }}</span>{{ end }}{{ end }}{{ end }}
+  {{ range index $g.outgoing $p.Params.uid }}{{ if eq .type "geldt_voor" }}{{ with index $g.nodes .doel }}<span data-pagefind-filter="zorgtoepassing">{{ .title }}</span>{{ end }}{{ end }}{{ end }}
+</div>

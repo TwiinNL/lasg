@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://register.twiin.nl/schema/kaart.schema.json",
+  "title": "Twiin LA metadatakaart",
+  "description": "Schema voor de front-matter van een metadatakaart in het Twiin Landelijk afsprakenstelsel | Register. Gecontroleerde waarden voor domein/uitwisseling/patroon/functie/toepassingen worden aanvullend tegen data/vocab.yaml gecontroleerd door scripts/validate_cards.py.",
+  "type": "object",
+  "additionalProperties": true,
+  "required": ["title", "uid", "soort", "slug", "status"],
+  "properties": {
+    "title": { "type": "string", "minLength": 1 },
+    "uid": {
+      "type": "string",
+      "pattern": "^TW-LA-[A-Z]+-[0-9]+$",
+      "description": "TW-LA-[SOORT]-[NUMMER], bv. TW-LA-TA-001."
+    },
+    "soort": {
+      "type": "string",
+      "enum": ["VA", "PA", "TA", "SP", "RI"],
+      "description": "Vertrouwensafspraak | Procesafspraak | Technische afspraak | Specificatie | Richtlijn."
+    },
+    "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "samenvatting": { "type": "string" },
+    "permalink": { "type": "string" },
+    "status": {
+      "type": "string",
+      "enum": ["Draft", "Candidate", "Trial", "Normatief", "Informative", "Uitgefaseerd", "Vervallen"]
+    },
+    "ingangsdatum": { "$ref": "#/$defs/dateOrEmpty" },
+    "ingang_stelselversie": { "type": "string" },
+    "vervaldatum": { "$ref": "#/$defs/dateOrEmpty" },
+    "vervaldatum_stelselversie": { "type": "string" },
+    "domein": { "type": "array", "items": { "type": "string" } },
+    "uitwisseling": { "type": "array", "items": { "type": "string" } },
+    "patroon": { "type": "array", "items": { "type": "string" } },
+    "functie": { "type": "array", "items": { "type": "string" } },
+    "voorwaarden": { "type": "string" },
+    "conformiteitscriteria": { "type": "string" },
+    "auteur": { "type": "array", "items": { "type": "string" } },
+    "autorisator": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["naam"],
+        "properties": {
+          "naam": { "type": "string" },
+          "datum": { "type": "string" }
+        }
+      }
+    },
+    "beheerder": { "type": "array", "items": { "type": "string" } },
+    "betreft_twiin": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "titel": { "type": "string" },
+          "link": { "type": "string" },
+          "beheerder": { "type": "string" }
+        }
+      }
+    },
+    "betreft_extern": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "titel": { "type": "string" },
+          "link": { "type": "string" },
+          "beheerder": { "type": "string" }
+        }
+      }
+    },
+    "relaties": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^TW-LA-[A-Z]+-[0-9]+$" }
+    },
+    "toepassingen": { "type": "array", "items": { "type": "string" } },
+    "wijzigingslog": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["datum", "versie"],
+        "properties": {
+          "datum": { "$ref": "#/$defs/dateOrEmpty" },
+          "versie": { "type": "string" },
+          "wijziging": { "type": "string" }
+        }
+      }
+    },
+    "uitgelicht": { "type": "boolean" },
+    "prioriteit": { "type": "integer" },
+    "draft": { "type": "boolean" }
+  },
+  "$defs": {
+    "dateOrEmpty": {
+      "type": "string",
+      "pattern": "^($|[0-9]{4}-[0-9]{2}-[0-9]{2}$)",
+      "description": "ISO-datum (JJJJ-MM-DD) of leeg."
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{{ define "main" }}
+{{- $permalink := .Permalink -}}
+<article class="kaart" data-pagefind-body>
+  <nav data-pagefind-ignore="all" class="breadcrumb" aria-label="Kruimelpad">
+    <a href="{{ site.Home.RelPermalink }}">Home</a> › <a href="{{ "verkenner/" | relURL }}">Eisen</a> › <span>{{ .Params.uid }}</span>
+  </nav>
+  <header class="kaart__header">
+    <p class="kaart__uid" data-pagefind-ignore>{{ .Params.uid }} · v{{ .Params.versie }}</p>
+    <div class="kaart__badges" data-pagefind-ignore>
+      {{ partial "node-badge.html" "Eis" }}
+      {{ partial "badge.html" (dict "vocab" "vereiste" "code" .Params.vereiste) }}
+      {{ partial "badge.html" (dict "vocab" "status" "code" .Params.status) }}
+    </div>
+    <h1 class="kaart__title">{{ .Title }}</h1>
+    <div class="kaart__lead">{{ partial "text-refs.html" .Params.omschrijving }}</div>
+  </header>
+  {{ partial "pf-facets.html" . }}
+
+  <section class="permalink-box" data-pagefind-ignore="all">
+    <h2>Permalink</h2>
+    <div class="permalink-box__row">
+      <code id="permalink" class="permalink-box__url">{{ $permalink }}</code>
+      <button type="button" class="btn btn--small" data-copy="#permalink">Kopieer</button>
+    </div>
+    <p class="permalink-box__formats">Ook als: {{ with .OutputFormats.Get "markdown" }}<a href="{{ .RelPermalink }}">Markdown</a>{{ end }} · <a href="{{ "graph.json" | relURL }}">graph.json</a></p>
+  </section>
+
+  <section class="kaart__attrs">
+    <h2>Kerngegevens</h2>
+    <dl class="attr-grid">
+      <dt>UID</dt><dd><code>{{ .Params.uid }}</code></dd>
+      <dt>Vereiste</dt><dd>{{ partial "badge.html" (dict "vocab" "vereiste" "code" .Params.vereiste) }}</dd>
+      <dt>Status</dt><dd>{{ partial "badge.html" (dict "vocab" "status" "code" .Params.status) }}</dd>
+      <dt>Functie <span class="tag-prefix">[F]</span></dt><dd class="badges">{{ range .Params.functie }}{{ partial "badge.html" (dict "vocab" "functie" "code" .) }}{{ end }}</dd>
+      <dt>Rol</dt><dd>{{ delimit .Params.rol ", " | default "-" }}</dd>
+      {{ with .Params.actor }}<dt>Actor</dt><dd>{{ delimit . ", " }}</dd>{{ end }}
+      <dt>Toepassing</dt><dd>{{ range index hugo.Data.graph.outgoing .Params.uid }}{{ if eq .type "geldt_voor" }}{{ with index hugo.Data.graph.nodes .doel }}<a href="{{ relURL (strings.TrimPrefix "/" .url) }}">{{ .title }}</a> {{ end }}{{ end }}{{ end }}</dd>
+      <dt>Toetsingscategorie</dt><dd>{{ .Params.toetsingscategorie | default "-" }}</dd>
+      <dt>Toetsingsvorm</dt><dd>{{ .Params.toetsingsvorm | default "-" }}</dd>
+      <dt>Niveau</dt><dd>{{ .Params.niveau | default "-" }}</dd>
+      <dt>Stelselversie</dt><dd>vanaf {{ .Params.ingang_stelselversie }}</dd>
+      <dt>Beheerder</dt><dd>{{ delimit .Params.beheerder ", " }}</dd>
+    </dl>
+  </section>
+
+  {{ if .Content }}<section class="kaart__block kaart__body"><h2>Toelichting</h2>{{ .Content }}</section>{{ end }}
+
+  {{ with .Params.referenties }}
+  <section class="kaart__block"><h2>Overige referenties</h2>
+    <ul class="ref-list">{{ range . }}<li><a href="{{ .link }}" rel="external">{{ .titel }}</a></li>{{ end }}</ul>
+  </section>
+  {{ end }}
+
+  {{ partial "relaties.html" .Params.uid }}
+  {{ partial "bron-wijziging.html" . }}
+</article>
+{{ end }}

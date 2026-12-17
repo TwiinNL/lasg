@@ -1,0 +1,4 @@
+{{- /* {{< eisen functie="Netwerkbeveiliging" rol="GTK" bundel="TW-EB-NB-TLS" >}} : lijst uit de index */ -}}
+{{- $f := dict -}}
+{{- range $k, $v := .Params }}{{ $f = merge $f (dict $k $v) }}{{ end -}}
+{{ partial "eisen-lijst.html" $f }}

@@ -1,0 +1,5 @@
+{{- /* {{< eis "TW-F-NB-005" >}} : eis-kaart inline */ -}}
+{{- $uid := .Get 0 -}}
+{{- with index (where site.RegularPages "Params.uid" $uid) 0 -}}
+{{ partial "eis-card.html" (dict "page" . "embed" true) }}
+{{- else -}}{{ errorf "eis %q niet gevonden (in %s)" $uid .Page.File.Path }}{{- end -}}

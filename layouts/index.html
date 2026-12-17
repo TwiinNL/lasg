@@ -1,0 +1,40 @@
+{{ define "main" }}
+{{- $g := hugo.Data.graph -}}
+<section class="hero">
+  <div class="wrap">
+    <h1>Afsprakenstelsel, eisen en register in één bron</h1>
+    <p class="hero__lead">Proof of concept voor stelselversie {{ site.Params.stelselversie }}: de tekst van het afsprakenstelsel, eisen als register-kaarten, (landelijke) afspraken, zorgtoepassingen en externe standaarden, met getypeerde relaties en impactanalyse.</p>
+    <form class="search hero__search" action="{{ "verkenner/" | relURL }}" role="search">
+      <input type="search" name="q" placeholder="Zoek eis, afspraak of tekst… bv. mTLS, TW-F-NB-043, DNSSEC" aria-label="Zoeken">
+      <button class="btn" type="submit">Zoeken</button>
+    </form>
+  </div>
+</section>
+<div class="wrap">
+  <div class="tiles">
+    {{ range $k := slice "LA" "Afspraak" "Eisenbundel" "Eis" "Zorgtoepassing" "Extern" }}
+      {{ $n := 0 }}{{ range $g.nodes }}{{ if eq .knooppunt $k }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+      {{ $sec := (index hugo.Data.vocab.knooppunt.terms $k).sectie }}
+      <a class="tile" href="{{ (printf "%s/" $sec) | relURL }}"><span class="tile__num">{{ $n }}</span><span class="tile__lab">{{ partial "label.html" (dict "vocab" "knooppunt" "code" $k) }}</span></a>
+    {{ end }}
+  </div>
+
+  <div class="home-cols">
+    <section>
+      <h2>Begin hier</h2>
+      <ul class="ref-list">
+        <li><a href="{{ "afsprakenstelsel/" | relURL }}">Afsprakenstelsel (tekst)</a>: documentatie verwijst naar knooppunten; lijsten worden gegenereerd.</li>
+        <li><a href="{{ "afsprakenstelsel/pve-netwerkbeveiliging/" | relURL }}">PvE Netwerkbeveiliging</a>: voorbeeld van een gegenereerde eisenlijst.</li>
+        <li><a href="{{ "la/tw-la-ta-001/" | relURL }}">TW-LA-TA-001</a>: samengestelde landelijke afspraak met versie-pins.</li>
+        <li><a href="{{ "zorgtoepassingen/tw-zt-bgzc/" | relURL }}">BgZ Correspondentie</a>: zorgtoepassing met afhankelijkheden.</li>
+        <li><a href="{{ "verkenner/?filter=type:Eis" | relURL }}">Eisen-verkenner</a> · <a href="{{ "samenhang/" | relURL }}">Samenhang</a> · <a href="{{ "impact/" | relURL }}">Impact</a> · <a href="{{ "admin/" | relURL }}">Bewerken (Sveltia CMS)</a></li>
+      </ul>
+    </section>
+    <section>
+      <h2>Signaleringen <span class="muted">({{ len $g.warnings }})</span></h2>
+      {{ range $g.warnings }}<p class="signal__item">⚠ {{ .tekst }}</p>{{ else }}<p class="muted">Geen.</p>{{ end }}
+      <p class="muted">Graaf gegenereerd op {{ $g.gegenereerd }}: {{ len $g.nodes }} knooppunten, {{ len $g.edges }} relaties.</p>
+    </section>
+  </div>
+</div>
+{{ end }}

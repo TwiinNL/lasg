@@ -1,0 +1,89 @@
+# =============================================================================
+# LASG (PoC) | Twiin Landelijk afsprakenstelsel: tekst + eisen + register in één
+# Gebaseerd op TwiinNL/register. Bouw: scripts/build.sh
+# =============================================================================
+baseURL = "https://twiinnl.github.io/lasg/"
+defaultContentLanguage = "nl"
+title = "Twiin Landelijk afsprakenstelsel | LASG (PoC)"
+enableRobotsTXT = true
+
+[languages.nl]
+  locale = "nl-NL"
+  label = "Nederlands"
+  weight = 1
+
+[permalinks]
+  register = "/la/:slug/"
+  eisen = "/eisen/:slug/"
+  afspraken = "/afspraken/:slug/"
+  bundels = "/bundels/:slug/"
+  zorgtoepassingen = "/zorgtoepassingen/:slug/"
+  extern = "/extern/:slug/"
+
+[mediaTypes."application/ld+json"]
+  suffixes = ["jsonld"]
+[mediaTypes."text/markdown"]
+  suffixes = ["md"]
+
+[outputFormats.jsonld]
+  mediaType = "application/ld+json"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = true
+[outputFormats.markdown]
+  mediaType = "text/markdown"
+  baseName = "index"
+  isPlainText = true
+  notAlternative = true
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+  section = ["HTML", "RSS"]
+  page = ["HTML", "markdown"]   # elke pagina krijgt ook index.md (zoals nu op afsprakenstelsel.twiin.nl)
+
+[markup]
+  [markup.goldmark.renderer]
+    unsafe = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 3
+
+[params]
+  organisatie = "Twiin"
+  beschrijving = "PoC: afsprakenstelsel, eisen en register van landelijke afspraken in één bron, met relaties en impactanalyse."
+  licentie = "CC BY-SA 4.0"
+  licentieURL = "https://creativecommons.org/licenses/by-sa/4.0/deed.nl"
+  rdfNamespace = "https://register.twiin.nl/la/ns#"
+  stelselversie = "2.1.0 (concept)"
+  repo = "https://github.com/TwiinNL/lasg"
+
+[params.author]
+  name = "Twiin"
+
+[taxonomies]
+
+[menus]
+  [[menus.main]]
+    name = "Afsprakenstelsel"
+    pageRef = "/afsprakenstelsel"
+    weight = 10
+  [[menus.main]]
+    name = "Eisen"
+    pageRef = "/verkenner"
+    weight = 20
+  [[menus.main]]
+    name = "Register"
+    pageRef = "/register"
+    weight = 30
+  [[menus.main]]
+    name = "Samenhang"
+    pageRef = "/samenhang"
+    weight = 40
+  [[menus.main]]
+    name = "Impact"
+    pageRef = "/impact"
+    weight = 50
+  [[menus.main]]
+    name = "Bewerken"
+    url = "admin/"
+    weight = 60

@@ -1,0 +1,6 @@
+{{ define "main" }}
+<div class="wrap">
+  <header class="page-head"><h1>{{ .Title }}</h1>{{ .Content }}</header>
+  {{ partial "eisen-lijst.html" (dict) }}
+</div>
+{{ end }}

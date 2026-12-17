@@ -1,0 +1,9 @@
+public/
+resources/
+.hugo_build.lock
+node_modules/
+.DS_Store
+# gegenereerd in build/CI
+data/graph.json
+static/graph.json
+static/admin/config.yml
