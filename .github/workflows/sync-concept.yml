@@ -1,0 +1,41 @@
+# Houd de CMS-branch 'concept' bij met 'main'.
+# Ontwikkelaars pushen naar main (layout, scripts, imports); het CMS schrijft naar concept.
+# Na elke push naar main wordt main in concept gemerged, zodat het CMS geen verouderde inhoud toont.
+# Bij een conflict faalt deze job en moet iemand handmatig mergen (zie de foutmelding).
+name: Sync concept
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sync-concept
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Merge main -> concept
+        run: |
+          set -eu
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! git ls-remote --exit-code --heads origin concept >/dev/null; then
+            git push origin HEAD:refs/heads/concept
+            exit 0
+          fi
+          git fetch origin concept
+          git switch -c concept origin/concept
+          if git merge --ff-only origin/main 2>/dev/null; then
+            echo "concept fast-forward naar main"
+          elif git merge --no-edit -m "Sync: main -> concept" origin/main; then
+            echo "main in concept gemerged"
+          else
+            git merge --abort || true
+            echo "::error::Conflict bij mergen van main in concept. Los dit lokaal op: git switch concept && git merge main"
+            exit 1
+          fi
+          git push origin concept
